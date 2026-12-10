@@ -1,0 +1,30 @@
+{
+  "id": "2021-6월-나형-29",
+  "year": 2021,
+  "exam": "6월",
+  "subject": "나형",
+  "number": 29,
+  "answer": 15,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2021_6월/2교시_수학_나형_정답표.pdf",
+  "problem_pdf": "2021_6월/2교시_수학_나형_문제지.pdf",
+  "image": "images/2021-6월-나형-29.png",
+  "page": 12,
+  "problem": "집합 $A=\\{1,\\ 2,\\ 3,\\ 4\\}$에 대하여 $A$에서 $A$로의 모든 함수 $f$ 중에서 임의로 하나를 선택할 때, 이 함수가 다음 조건을 만족시킬 확률은 $p$이다. $120p$의 값을 구하시오. [4점]\n(가) $f(1)\\times f(2)\\ge 9$\n(나) 함수 $f$의 치역의 원소의 개수는 3이다.",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "함수의 개수",
+    "확률",
+    "경우의 수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

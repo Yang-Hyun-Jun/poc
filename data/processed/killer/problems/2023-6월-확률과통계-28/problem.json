@@ -1,0 +1,35 @@
+{
+  "id": "2023-6월-확률과 통계-28",
+  "year": 2023,
+  "exam": "6월",
+  "subject": "확률과 통계",
+  "number": 28,
+  "answer": 4,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2023_6월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2023_6월/2교시_수학영역_문제지.pdf",
+  "image": "images/2023-6월-확률과통계-28.png",
+  "page": 11,
+  "problem": "숫자 $1$, $2$, $3$, $4$, $5$ 중에서 서로 다른 $4$개를 택해 일렬로 나열하여 만들 수 있는 모든 네 자리의 자연수 중에서 임의로 하나의 수를 택할 때, 택한 수가 $5$의 배수 또는 $3500$ 이상일 확률은? [4점]",
+  "choices": [
+    "$\\frac{9}{20}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{11}{20}$",
+    "$\\frac{3}{5}$",
+    "$\\frac{13}{20}$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "순열",
+    "확률의 덧셈정리"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

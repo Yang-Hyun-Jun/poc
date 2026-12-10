@@ -1,0 +1,31 @@
+{
+  "id": "2022-6월-공통-20",
+  "year": 2022,
+  "exam": "6월",
+  "subject": "공통",
+  "number": 20,
+  "answer": 8,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2022_6월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2022_6월/2교시_수학영역_문제지.pdf",
+  "image": "images/2022-6월-공통-20.png",
+  "page": 7,
+  "problem": "실수 $a$와 함수 $f(x)=x^3-12x^2+45x+3$에 대하여 함수\n$$g(x)=\\int_a^x \\{f(x)-f(t)\\}\\times\\{f(t)\\}^4\\,dt$$\n가 오직 하나의 극값을 갖도록 하는 모든 $a$의 값의 합을 구하시오. [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "정적분으로 정의된 함수",
+    "극값",
+    "삼차함수",
+    "도함수의 부호"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

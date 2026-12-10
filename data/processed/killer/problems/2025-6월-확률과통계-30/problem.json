@@ -1,0 +1,29 @@
+{
+  "id": "2025-6월-확률과 통계-30",
+  "year": 2025,
+  "exam": "6월",
+  "subject": "확률과 통계",
+  "number": 30,
+  "answer": 108,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2025_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2025_6월/수학영역_문제지.pdf",
+  "image": "images/2025-6월-확률과통계-30.png",
+  "page": 12,
+  "problem": "집합 $X=\\{-2,-1,0,1,2\\}$에 대하여 다음 조건을 만족시키는 함수 $f:X\\to X$의 개수를 구하시오. [4점]\n(가) $X$의 모든 원소 $x$에 대하여 $x+f(x)\\in X$이다.\n(나) $x=-2,\\,-1,\\,0,\\,1$일 때 $f(x)\\ge f(x+1)$이다.",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "함수의 개수",
+    "경우의 수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

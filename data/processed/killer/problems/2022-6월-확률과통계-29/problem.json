@@ -1,0 +1,29 @@
+{
+  "id": "2022-6월-확률과 통계-29",
+  "year": 2022,
+  "exam": "6월",
+  "subject": "확률과 통계",
+  "number": 29,
+  "answer": 48,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2022_6월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2022_6월/2교시_수학영역_문제지.pdf",
+  "image": "images/2022-6월-확률과통계-29.png",
+  "page": 12,
+  "problem": "$1$부터 $6$까지의 자연수가 하나씩 적혀 있는 $6$개의 의자가 있다. 이 $6$개의 의자를 일정한 간격을 두고 원형으로 배열할 때, 서로 이웃한 $2$개의 의자에 적혀 있는 수의 곱이 $12$가 되지 않도록 배열하는 경우의 수를 구하시오.\n(단, 회전하여 일치하는 것은 같은 것으로 본다.) [4점]",
+  "choices": null,
+  "has_figure": true,
+  "figure_description": "6개의 접이식 의자가 일정한 간격으로 원형으로 배열된 그림. 의자 등받이에 숫자 3, 6, 1, 2가 보이고 앞쪽 두 의자는 등받이 뒷면이 보여 숫자가 보이지 않음(배열 예시).",
+  "unit": "확률과통계",
+  "topics": [
+    "원순열",
+    "여사건"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

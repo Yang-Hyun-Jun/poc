@@ -1,0 +1,31 @@
+{
+  "id": "2022-9월-미적분-30",
+  "year": 2022,
+  "exam": "9월",
+  "subject": "미적분",
+  "number": 30,
+  "answer": 115,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2022_9월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2022_9월/2교시_수학영역_문제지.pdf",
+  "image": "images/2022-9월-미적분-30.png",
+  "page": 16,
+  "problem": "최고차항의 계수가 9인 삼차함수 $f(x)$가 다음 조건을 만족시킨다.\n(가) $\\lim_{x\\to 0}\\frac{\\sin(\\pi\\times f(x))}{x}=0$\n(나) $f(x)$의 극댓값과 극솟값의 곱은 5이다.\n함수 $g(x)$는 $0\\le x<1$일 때 $g(x)=f(x)$이고 모든 실수 $x$에 대하여 $g(x+1)=g(x)$이다.\n$g(x)$가 실수 전체의 집합에서 연속일 때, $\\int_{0}^{5}xg(x)\\,dx=\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.) [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "삼각함수의 극한",
+    "삼차함수",
+    "주기함수의 정적분",
+    "연속성"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

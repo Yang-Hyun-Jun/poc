@@ -1,0 +1,30 @@
+{
+  "id": "2026-6월-미적분-29",
+  "year": 2026,
+  "exam": "6월",
+  "subject": "미적분",
+  "number": 29,
+  "answer": 109,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2026_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2026_6월/수학영역_문제지.pdf",
+  "image": "images/2026-6월-미적분-29.png",
+  "page": 16,
+  "problem": "두 정수 $\\alpha$, $\\beta\\ (\\alpha>\\beta)$에 대하여 다음 조건을 만족시키는 수열 $\\{a_n\\}$이 있다.\n\n모든 자연수 $n$에 대하여\n$$a_n=\\alpha\\times\\sin\\frac{n}{2}\\pi+\\beta\\times\\cos\\frac{n}{2}\\pi$$\n이고, $a_1 \\times a_2 \\times a_3 \\times a_4=4$이다.\n\n수열 $\\{a_n\\}$과 $b_1>0$인 등비수열 $\\{b_n\\}$에 대하여\n\n$$\\sum_{n=1}^{\\infty}(a_{4n-2}\\,b_n)=\\sum_{n=1}^{\\infty}(a_{4n-3}\\,b_{2n})=6$$\n\n일 때, $b_1 \\times b_3=\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.) [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "등비급수",
+    "삼각함수의 주기성",
+    "등비수열"
+  ],
+  "ocr_confidence": "high",
+  "notes": "조건 박스는 (가)/(나) 표기 없음",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

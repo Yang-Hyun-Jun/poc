@@ -1,0 +1,37 @@
+{
+  "id": "2025-수능-공통-15",
+  "year": 2025,
+  "exam": "수능",
+  "subject": "공통",
+  "number": 15,
+  "answer": 2,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2025_수능/수학영역_정답표.pdf",
+  "problem_pdf": "2025_수능/수학영역_문제지_홀수형.pdf",
+  "image": "images/2025-수능-공통-15.png",
+  "page": 6,
+  "problem": "상수 $a\\,(a\\ne 3\\sqrt{5})$와 최고차항의 계수가 음수인 이차함수 $f(x)$에 대하여 함수\n$$g(x)=\\begin{cases} x^3+ax^2+15x+7 & (x\\le 0) \\\\ f(x) & (x>0) \\end{cases}$$\n이 다음 조건을 만족시킨다.\n(가) 함수 $g(x)$는 실수 전체의 집합에서 미분가능하다.\n(나) $x$에 대한 방정식 $g'(x)\\times g'(x-4)=0$의 서로 다른 실근의 개수는 4이다.\n$g(-2)+g(2)$의 값은? [4점]",
+  "choices": [
+    "$30$",
+    "$32$",
+    "$34$",
+    "$36$",
+    "$38$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "미분가능성",
+    "구간별 정의 함수",
+    "도함수의 근",
+    "삼차함수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2018-6월-가형-20",
+  "year": 2018,
+  "exam": "6월",
+  "subject": "가형",
+  "number": 20,
+  "answer": 3,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2018_6월/정답표_수학가형.pdf",
+  "problem_pdf": "2018_6월/문제지_수학가형.pdf",
+  "image": "images/2018-6월-가형-20.png",
+  "page": 8,
+  "problem": "양수 $a$와 실수 $b$에 대하여 함수 $f(x)=ae^{3x}+be^{x}$이 다음 조건을 만족시킬 때, $f(0)$의 값은? [4점]\n(가) $x_1<\\ln\\frac{2}{3}<x_2$를 만족시키는 모든 실수 $x_1$, $x_2$에 대하여 $f''(x_1)f''(x_2)<0$이다.\n(나) 구간 $[k, \\infty)$에서 함수 $f(x)$의 역함수가 존재하도록 하는 실수 $k$의 최솟값을 $m$이라 할 때, $f(2m)=-\\frac{80}{9}$이다.",
+  "choices": [
+    "$-15$",
+    "$-12$",
+    "$-9$",
+    "$-6$",
+    "$-3$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "지수함수의 미분",
+    "이계도함수",
+    "변곡점",
+    "역함수 존재 조건"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

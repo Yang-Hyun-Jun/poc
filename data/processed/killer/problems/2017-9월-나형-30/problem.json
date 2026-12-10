@@ -1,0 +1,31 @@
+{
+  "id": "2017-9월-나형-30",
+  "year": 2017,
+  "exam": "9월",
+  "subject": "나형",
+  "number": 30,
+  "answer": 65,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2017_9월/정답표_수학_나형.pdf",
+  "problem_pdf": "2017_9월/수학_나형 문제지.pdf",
+  "image": "images/2017-9월-나형-30.png",
+  "page": 12,
+  "problem": "좌표평면에서 자연수 $n$에 대하여 영역\n\n$$\\left\\{(x,\\ y)\\ \\middle|\\ 0 \\le x \\le n,\\ 0 \\le y \\le \\frac{\\sqrt{x+3}}{2}\\right\\}$$\n\n에 포함되는 정사각형 중에서 다음 조건을 만족시키는 모든 정사각형의 개수를 $f(n)$이라 하자.\n\n(가) 각 꼭짓점의 $x$좌표, $y$좌표가 모두 정수이다.\n(나) 한 변의 길이가 $\\sqrt{5}$ 이하이다.\n\n예를 들어 $f(14)=15$이다. $f(n) \\le 400$을 만족시키는 자연수 $n$의 최댓값을 구하시오. [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "격자점",
+    "정사각형의 개수",
+    "수열의 합",
+    "규칙 찾기"
+  ],
+  "ocr_confidence": "high",
+  "notes": "나형 수열 단원(규칙성·합) 문제로 분류",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

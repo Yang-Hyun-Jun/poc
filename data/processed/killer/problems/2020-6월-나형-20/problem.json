@@ -1,0 +1,36 @@
+{
+  "id": "2020-6월-나형-20",
+  "year": 2020,
+  "exam": "6월",
+  "subject": "나형",
+  "number": 20,
+  "answer": 3,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2020_6월/2교시_수학_나형_정답표.pdf",
+  "problem_pdf": "2020_6월/2교시_수학_나형_문제지.pdf",
+  "image": "images/2020-6월-나형-20.png",
+  "page": 8,
+  "problem": "다음 조건을 만족시키는 모든 다항함수 $f(x)$에 대하여 $f(1)$의 최댓값은? [4점]\n$\\lim_{x\\to\\infty}\\frac{f(x)-4x^3+3x^2}{x^{n+1}+1}=6$, $\\lim_{x\\to 0}\\frac{f(x)}{x^n}=4$인 자연수 $n$이 존재한다.",
+  "choices": [
+    "$12$",
+    "$13$",
+    "$14$",
+    "$15$",
+    "$16$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "함수의 극한",
+    "다항함수의 결정",
+    "극한의 성질"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

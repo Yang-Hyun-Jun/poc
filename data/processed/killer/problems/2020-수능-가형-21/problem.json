@@ -1,0 +1,37 @@
+{
+  "id": "2020-수능-가형-21",
+  "year": 2020,
+  "exam": "수능",
+  "subject": "가형",
+  "number": 21,
+  "answer": 5,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2020_수능/수학_정답표.pdf",
+  "problem_pdf": "2020_수능/수학/수학(가형)_홀.pdf",
+  "image": "images/2020-수능-가형-21.png",
+  "page": 9,
+  "problem": "실수 $t$에 대하여 곡선 $y=e^x$ 위의 점 $(t,\\ e^t)$에서의 접선의 방정식을 $y=f(x)$라 할 때, 함수 $y=|f(x)+k-\\ln x|$가 양의 실수 전체의 집합에서 미분가능하도록 하는 실수 $k$의 최솟값을 $g(t)$라 하자. 두 실수 $a,\\ b\\ (a<b)$에 대하여 $\\int_a^b g(t)\\,dt = m$이라 할 때, <보기>에서 옳은 것만을 있는 대로 고른 것은? [4점]\n\n<보기>\nㄱ. $m<0$이 되도록 하는 두 실수 $a,\\ b\\ (a<b)$가 존재한다.\nㄴ. 실수 $c$에 대하여 $g(c)=0$이면 $g(-c)=0$이다.\nㄷ. $a=\\alpha,\\ b=\\beta\\ (\\alpha<\\beta)$일 때 $m$의 값이 최소이면 $\\frac{1+g'(\\beta)}{1+g'(\\alpha)} < -e^2$이다.",
+  "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "지수함수의 접선",
+    "미분가능성",
+    "절댓값 함수",
+    "정적분의 최소"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

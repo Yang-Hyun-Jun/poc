@@ -1,0 +1,31 @@
+{
+  "id": "2017-수능-가형-30",
+  "year": 2017,
+  "exam": "수능",
+  "subject": "가형",
+  "number": 30,
+  "answer": 216,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2017_수능/정답표_수학.pdf",
+  "problem_pdf": "2017_수능/수학 영역/수학(가형)_홀.pdf",
+  "image": "images/2017-수능-가형-30.png",
+  "page": 12,
+  "problem": "$x>a$에서 정의된 함수 $f(x)$와 최고차항의 계수가 $-1$인 사차함수 $g(x)$가 다음 조건을 만족시킨다. (단, $a$는 상수이다.)\n(가) $x>a$인 모든 실수 $x$에 대하여 $(x-a)f(x)=g(x)$이다.\n(나) 서로 다른 두 실수 $\\alpha, \\beta$에 대하여 함수 $f(x)$는 $x=\\alpha$와 $x=\\beta$에서 동일한 극댓값 $M$을 갖는다. (단, $M>0$)\n(다) 함수 $f(x)$가 극대 또는 극소가 되는 $x$의 개수는 함수 $g(x)$가 극대 또는 극소가 되는 $x$의 개수보다 많다.\n$\\beta-\\alpha=6\\sqrt{3}$일 때, $M$의 최솟값을 구하시오. [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "몫의 미분법",
+    "사차함수",
+    "극값",
+    "함수의 그래프 개형"
+  ],
+  "ocr_confidence": "high",
+  "notes": "f(x)=g(x)/(x-a)는 유리함수이므로 미적분II로 분류",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2017-9월-나형-20",
+  "year": 2017,
+  "exam": "9월",
+  "subject": "나형",
+  "number": 20,
+  "answer": 5,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2017_9월/정답표_수학_나형.pdf",
+  "problem_pdf": "2017_9월/수학_나형 문제지.pdf",
+  "image": "images/2017-9월-나형-20.png",
+  "page": 8,
+  "problem": "삼차함수 $f(x)$가 다음 조건을 만족시킨다.\n\n(가) $x=-2$에서 극댓값을 갖는다.\n(나) $f'(-3)=f'(3)$\n\n<보기>에서 옳은 것만을 있는 대로 고른 것은? [4점]\n\n<보기>\nㄱ. 도함수 $f'(x)$는 $x=0$에서 최솟값을 갖는다.\nㄴ. 방정식 $f(x)=f(2)$는 서로 다른 두 실근을 갖는다.\nㄷ. 곡선 $y=f(x)$ 위의 점 $(-1,\\ f(-1))$에서의 접선은 점 $(2,\\ f(2))$를 지난다.",
+  "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "삼차함수",
+    "극값",
+    "접선의 방정식",
+    "도함수의 대칭성"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

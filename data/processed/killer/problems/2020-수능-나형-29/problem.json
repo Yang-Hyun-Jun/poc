@@ -1,0 +1,30 @@
+{
+  "id": "2020-수능-나형-29",
+  "year": 2020,
+  "exam": "수능",
+  "subject": "나형",
+  "number": 29,
+  "answer": 285,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2020_수능/수학_정답표.pdf",
+  "problem_pdf": "2020_수능/수학/수학(나형)_홀.pdf",
+  "image": "images/2020-수능-나형-29.png",
+  "page": 12,
+  "problem": "세 명의 학생 A, B, C에게 같은 종류의 사탕 6개와 같은 종류의 초콜릿 5개를 다음 규칙에 따라 남김없이 나누어 주는 경우의 수를 구하시오. [4점]\n(가) 학생 A가 받는 사탕의 개수는 1 이상이다.\n(나) 학생 B가 받는 초콜릿의 개수는 1 이상이다.\n(다) 학생 C가 받는 사탕의 개수와 초콜릿의 개수의 합은 1 이상이다.",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "중복조합",
+    "여사건",
+    "경우의 수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2025-6월-미적분-28",
+  "year": 2025,
+  "exam": "6월",
+  "subject": "미적분",
+  "number": 28,
+  "answer": 4,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2025_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2025_6월/수학영역_문제지.pdf",
+  "image": "images/2025-6월-미적분-28.png",
+  "page": 15,
+  "problem": "함수 $f(x)$가\n$$f(x)=\\begin{cases} (x-a-2)^2e^x & (x \\ge a) \\\\ e^{2a}(x-a)+4e^a & (x<a) \\end{cases}$$\n일 때, 실수 $t$에 대하여 $f(x)=t$를 만족시키는 $x$의 최솟값을 $g(t)$라 하자.\n함수 $g(t)$가 $t=12$에서만 불연속일 때, $\\frac{g'(f(a+2))}{g'(f(a+6))}$의 값은? (단, $a$는 상수이다.) [4점]",
+  "choices": [
+    "$6e^4$",
+    "$9e^4$",
+    "$12e^4$",
+    "$8e^6$",
+    "$10e^6$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "역함수의 미분",
+    "지수함수의 미분",
+    "불연속",
+    "극값"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

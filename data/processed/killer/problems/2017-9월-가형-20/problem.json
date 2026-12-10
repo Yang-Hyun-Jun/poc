@@ -1,0 +1,39 @@
+{
+  "id": "2017-9월-가형-20",
+  "year": 2017,
+  "exam": "9월",
+  "subject": "가형",
+  "number": 20,
+  "answer": 4,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2017_9월/정답표_수학_가형.pdf",
+  "problem_pdf": "2017_9월/수학_가형 문제지.pdf",
+  "image": "images/2017-9월-가형-20.png",
+  "page": 8,
+  "problem": "그림과 같이 한 변의 길이가 1인 정사각형 ABCD가 있다. 변 CD 위의 점 E에 대하여 선분 DE를 지름으로 하는 원과 직선 BE가 만나는 점 중 E가 아닌 점을 F라 하자. $\\angle \\mathrm{EBC}=\\theta$라 할 때, 점 E를 포함하지 않는 호 DF를 이등분하는 점과 선분 DF의 중점을 지름의 양 끝점으로 하는 원의 반지름의 길이를 $r(\\theta)$라 하자.\n$\\lim_{\\theta \\to \\frac{\\pi}{4}-} \\frac{r(\\theta)}{\\frac{\\pi}{4}-\\theta}$의 값은? (단, $0<\\theta<\\frac{\\pi}{4}$) [4점]",
+  "choices": [
+    "$\\frac{1}{7}(2-\\sqrt{2})$",
+    "$\\frac{1}{6}(2-\\sqrt{2})$",
+    "$\\frac{1}{5}(2-\\sqrt{2})$",
+    "$\\frac{1}{4}(2-\\sqrt{2})$",
+    "$\\frac{1}{3}(2-\\sqrt{2})$"
+  ],
+  "has_figure": true,
+  "figure_description": "정사각형 ABCD (A 왼쪽 위, D 오른쪽 위, B 왼쪽 아래, C 오른쪽 아래). 변 CD 위의 점 E (C와 D 사이, C에 더 가까움). 선분 BE가 그어져 있고 B에서 $\\angle \\mathrm{EBC}=\\theta$ 표시. 선분 DE를 지름으로 하는 원이 그려져 있으며 정사각형 오른쪽 바깥으로 튀어나옴. 직선 BE의 연장선이 원과 E가 아닌 점 F(E의 오른쪽 약간 위쪽, 정사각형 바깥의 원 위)에서 만남. 선분 DF가 그어져 있음. 호 DF(E를 포함하지 않는 쪽, 오른쪽 호) 위의 이등분점과 선분 DF의 중점을 지름의 양 끝으로 하는 작은 원이 큰 원 안 오른쪽에 그려져 있고, 작은 원의 중심에서 반지름이 점선 호와 함께 표시되어 $r(\\theta)$로 라벨링됨.",
+  "unit": "미적분II",
+  "topics": [
+    "삼각함수의 극한",
+    "도형의 극한",
+    "원의 성질"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "fix",
+  "review_issues": [
+    "figure_description: F는 E의 오른쪽 '아래'가 아니라 오른쪽 약간 위(직선 BE 연장선 위)",
+    "figure_description: E는 C '조금 위'가 아니라 변 CD의 약 1/3 높이(C와 D 사이) — 표현 보정"
+  ],
+  "flags": [],
+  "duplicate_of": null
+}

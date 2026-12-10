@@ -1,0 +1,30 @@
+{
+  "id": "2017-6월-나형-30",
+  "year": 2017,
+  "exam": "6월",
+  "subject": "나형",
+  "number": 30,
+  "answer": 78,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2017_6월/02_정답표_수학.pdf",
+  "problem_pdf": "2017_6월/수학_나형 문제지.pdf",
+  "image": "images/2017-6월-나형-30.png",
+  "page": 12,
+  "problem": "다음 조건을 만족시키는 20 이하의 모든 자연수 $n$의 값의 합을 구하시오. [4점]\n\n$\\log_2(na-a^2)$과 $\\log_2(nb-b^2)$은 같은 자연수이고 $0 < b-a \\le \\frac{n}{2}$인 두 실수 $a,\\ b$가 존재한다.",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "로그",
+    "이차함수",
+    "대칭성"
+  ],
+  "ocr_confidence": "high",
+  "notes": "조건은 상자 안에 제시됨",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

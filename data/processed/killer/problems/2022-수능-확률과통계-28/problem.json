@@ -1,0 +1,35 @@
+{
+  "id": "2022-수능-확률과 통계-28",
+  "year": 2022,
+  "exam": "수능",
+  "subject": "확률과 통계",
+  "number": 28,
+  "answer": 1,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2022_수능/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2022_수능/2교시_수학영역_문제지/수학영역_홀수형.pdf",
+  "image": "images/2022-수능-확률과통계-28.png",
+  "page": 11,
+  "problem": "두 집합 $X=\\{1, 2, 3, 4, 5\\}$, $Y=\\{1, 2, 3, 4\\}$에 대하여 다음 조건을 만족시키는 $X$에서 $Y$로의 함수 $f$의 개수는? [4점]\n\n(가) 집합 $X$의 모든 원소 $x$에 대하여 $f(x)\\ge\\sqrt{x}$이다.\n(나) 함수 $f$의 치역의 원소의 개수는 $3$이다.",
+  "choices": [
+    "$128$",
+    "$138$",
+    "$148$",
+    "$158$",
+    "$168$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "함수의 개수",
+    "경우의 수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

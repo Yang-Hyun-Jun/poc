@@ -1,0 +1,37 @@
+{
+  "id": "2019-9월-가형-20",
+  "year": 2019,
+  "exam": "9월",
+  "subject": "가형",
+  "number": 20,
+  "answer": 3,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2019_9월/2교시_수학가형_정답표.pdf",
+  "problem_pdf": "2019_9월/2교시_수학가형_문제지.pdf",
+  "image": "images/2019-9월-가형-20.png",
+  "page": 8,
+  "problem": "열린 구간 $(0,\\ 2\\pi)$에서 정의된 함수 $f(x)=\\cos x+2x\\sin x$가 $x=\\alpha$와 $x=\\beta$에서 극값을 가진다. <보기>에서 옳은 것만을 있는 대로 고른 것은? (단, $\\alpha<\\beta$) [4점]\n<보기>\nㄱ. $\\tan(\\alpha+\\pi)=-2\\alpha$\nㄴ. $g(x)=\\tan x$라 할 때, $g'(\\alpha+\\pi)<g'(\\beta)$이다.\nㄷ. $\\frac{2(\\beta-\\alpha)}{\\alpha+\\pi-\\beta}<\\sec^2\\alpha$",
+  "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "삼각함수의 미분",
+    "극값",
+    "평균값 정리",
+    "탄젠트 함수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

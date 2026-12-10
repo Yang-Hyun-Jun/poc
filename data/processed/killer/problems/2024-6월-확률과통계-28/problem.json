@@ -1,0 +1,35 @@
+{
+  "id": "2024-6월-확률과 통계-28",
+  "year": 2024,
+  "exam": "6월",
+  "subject": "확률과 통계",
+  "number": 28,
+  "answer": 5,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2024_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2024_6월/수학영역_문제지.pdf",
+  "image": "images/2024-6월-확률과통계-28.png",
+  "page": 11,
+  "problem": "집합 $X=\\{1, 2, 3, 4, 5\\}$에 대하여 다음 조건을 만족시키는 함수 $f:X\\to X$의 개수는? [4점]\n\n(가) $f(1)\\times f(3)\\times f(5)$는 홀수이다.\n(나) $f(2)<f(4)$\n(다) 함수 $f$의 치역의 원소의 개수는 $3$이다.",
+  "choices": [
+    "$128$",
+    "$132$",
+    "$136$",
+    "$140$",
+    "$144$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "함수의 개수",
+    "경우의 수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

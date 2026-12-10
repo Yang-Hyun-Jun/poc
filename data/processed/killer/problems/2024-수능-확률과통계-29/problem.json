@@ -1,0 +1,29 @@
+{
+  "id": "2024-수능-확률과 통계-29",
+  "year": 2024,
+  "exam": "수능",
+  "subject": "확률과 통계",
+  "number": 29,
+  "answer": 196,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2024_수능/수학영역_정답표.pdf",
+  "problem_pdf": "2024_수능/수학영역_문제지.pdf",
+  "image": "images/2024-수능-확률과통계-29.png",
+  "page": 12,
+  "problem": "다음 조건을 만족시키는 $6$ 이하의 자연수 $a$, $b$, $c$, $d$의 모든 순서쌍 $(a,b,c,d)$의 개수를 구하시오. [4점]\n$a\\le c\\le d$이고 $b\\le c\\le d$이다.",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "중복조합",
+    "순서쌍의 개수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

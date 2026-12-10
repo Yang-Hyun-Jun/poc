@@ -1,0 +1,31 @@
+{
+  "id": "2023-6월-공통-20",
+  "year": 2023,
+  "exam": "6월",
+  "subject": "공통",
+  "number": 20,
+  "answer": 13,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2023_6월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2023_6월/2교시_수학영역_문제지.pdf",
+  "image": "images/2023-6월-공통-20.png",
+  "page": 7,
+  "problem": "최고차항의 계수가 2인 이차함수 $f(x)$에 대하여 함수 $g(x)=\\int_{x}^{x+1}|f(t)|\\,dt$는 $x=1$과 $x=4$에서 극소이다. $f(0)$의 값을 구하시오. [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "정적분으로 정의된 함수",
+    "절댓값 함수",
+    "이차함수",
+    "극소"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

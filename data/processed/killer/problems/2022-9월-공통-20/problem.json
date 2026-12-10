@@ -1,0 +1,31 @@
+{
+  "id": "2022-9월-공통-20",
+  "year": 2022,
+  "exam": "9월",
+  "subject": "공통",
+  "number": 20,
+  "answer": 21,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2022_9월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2022_9월/2교시_수학영역_문제지.pdf",
+  "image": "images/2022-9월-공통-20.png",
+  "page": 7,
+  "problem": "함수 $f(x)=\\frac{1}{2}x^3-\\frac{9}{2}x^2+10x$에 대하여 $x$에 대한 방정식\n$$f(x)+|f(x)+x|=6x+k$$\n의 서로 다른 실근의 개수가 4가 되도록 하는 모든 정수 $k$의 값의 합을 구하시오. [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "삼차함수",
+    "절댓값 함수",
+    "방정식의 실근의 개수",
+    "그래프 개형"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2022-수능-미적분-28",
+  "year": 2022,
+  "exam": "수능",
+  "subject": "미적분",
+  "number": 28,
+  "answer": 2,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2022_수능/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2022_수능/2교시_수학영역_문제지/수학영역_홀수형.pdf",
+  "image": "images/2022-수능-미적분-28.png",
+  "page": 15,
+  "problem": "함수 $f(x)=6\\pi(x-1)^2$에 대하여 함수 $g(x)$를\n$$g(x)=3f(x)+4\\cos f(x)$$\n라 하자. $0<x<2$에서 함수 $g(x)$가 극소가 되는 $x$의 개수는? [4점]",
+  "choices": [
+    "$6$",
+    "$7$",
+    "$8$",
+    "$9$",
+    "$10$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "합성함수의 미분",
+    "삼각함수",
+    "극소"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

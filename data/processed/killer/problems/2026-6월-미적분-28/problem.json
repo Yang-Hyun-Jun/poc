@@ -1,0 +1,37 @@
+{
+  "id": "2026-6월-미적분-28",
+  "year": 2026,
+  "exam": "6월",
+  "subject": "미적분",
+  "number": 28,
+  "answer": 1,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2026_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2026_6월/수학영역_문제지.pdf",
+  "image": "images/2026-6월-미적분-28.png",
+  "page": 15,
+  "problem": "실수 전체의 집합에서 이계도함수를 갖는 함수 $f(x)$와 두 상수 $a$, $b$가 다음 조건을 만족시킬 때, $a \\times e^{b}$의 값은? [4점]\n(가) 모든 실수 $x$에 대하여 $\\left(f(x)\\right)^5+\\left(f(x)\\right)^3+ax+b=\\ln\\left(x^2+x+\\frac{5}{2}\\right)$이다.\n(나) $f(-3)f(3)<0$, $f'(2)>0$",
+  "choices": [
+    "$-3e^{-\\frac{4}{3}}$",
+    "$-\\frac{5}{3}e^{-\\frac{4}{3}}$",
+    "$-\\frac{1}{3}e^{-\\frac{4}{3}}$",
+    "$e^{-\\frac{4}{3}}$",
+    "$\\frac{7}{3}e^{-\\frac{4}{3}}$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "합성함수의 미분",
+    "로그함수의 미분",
+    "이계도함수",
+    "함수의 증가·감소"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

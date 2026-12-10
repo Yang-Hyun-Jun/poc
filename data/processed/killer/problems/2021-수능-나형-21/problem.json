@@ -1,0 +1,35 @@
+{
+  "id": "2021-수능-나형-21",
+  "year": 2021,
+  "exam": "수능",
+  "subject": "나형",
+  "number": 21,
+  "answer": 3,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2021_수능/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2021_수능/2교시_수학영역/2교시_수학영역_나형_홀.pdf",
+  "image": "images/2021-수능-나형-21.png",
+  "page": 9,
+  "problem": "수열 $\\{a_{n}\\}$은 $0<a_{1}<1$이고, 모든 자연수 $n$에 대하여 다음 조건을 만족시킨다.\n(가) $a_{2n}=a_{2}\\times a_{n}+1$\n(나) $a_{2n+1}=a_{2}\\times a_{n}-2$\n$a_{7}=2$일 때, $a_{25}$의 값은? [4점]",
+  "choices": [
+    "$78$",
+    "$80$",
+    "$82$",
+    "$84$",
+    "$86$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "귀납적 정의",
+    "수열"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

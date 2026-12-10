@@ -1,0 +1,36 @@
+{
+  "id": "2022-수능-공통-13",
+  "year": 2022,
+  "exam": "수능",
+  "subject": "공통",
+  "number": 13,
+  "answer": 2,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2022_수능/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2022_수능/2교시_수학영역_문제지/수학영역_홀수형.pdf",
+  "image": "images/2022-수능-공통-13.png",
+  "page": 5,
+  "problem": "두 상수 $a$, $b\\ (1<a<b)$에 대하여 좌표평면 위의 두 점 $(a, \\log_2 a)$, $(b, \\log_2 b)$를 지나는 직선의 $y$절편과 두 점 $(a, \\log_4 a)$, $(b, \\log_4 b)$를 지나는 직선의 $y$절편이 같다. 함수 $f(x)=a^{bx}+b^{ax}$에 대하여 $f(1)=40$일 때, $f(2)$의 값은? [4점]",
+  "choices": [
+    "$760$",
+    "$800$",
+    "$840$",
+    "$880$",
+    "$920$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "로그함수",
+    "지수법칙",
+    "직선의 방정식"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2019-9월-가형-30",
+  "year": 2019,
+  "exam": "9월",
+  "subject": "가형",
+  "number": 30,
+  "answer": 30,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2019_9월/2교시_수학가형_정답표.pdf",
+  "problem_pdf": "2019_9월/2교시_수학가형_문제지.pdf",
+  "image": "images/2019-9월-가형-30.png",
+  "page": 12,
+  "problem": "최고차항의 계수가 $\\frac{1}{2}$이고 최솟값이 0인 사차함수 $f(x)$와 함수 $g(x)=2x^{4}e^{-x}$에 대하여 합성함수 $h(x)=(f\\circ g)(x)$가 다음 조건을 만족시킨다.\n(가) 방정식 $h(x)=0$의 서로 다른 실근의 개수는 4이다.\n(나) 함수 $h(x)$는 $x=0$에서 극소이다.\n(다) 방정식 $h(x)=8$의 서로 다른 실근의 개수는 6이다.\n$f'(5)$의 값을 구하시오. (단, $\\lim_{x\\to\\infty}g(x)=0$) [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "합성함수",
+    "지수함수의 미분",
+    "극대·극소",
+    "방정식의 실근 개수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

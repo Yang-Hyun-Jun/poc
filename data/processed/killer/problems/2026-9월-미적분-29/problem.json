@@ -1,0 +1,30 @@
+{
+  "id": "2026-9월-미적분-29",
+  "year": 2026,
+  "exam": "9월",
+  "subject": "미적분",
+  "number": 29,
+  "answer": 91,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2026_9월/수학영역_정답표.pdf",
+  "problem_pdf": "2026_9월/수학영역_문제지.pdf",
+  "image": "images/2026-9월-미적분-29.png",
+  "page": 16,
+  "problem": "첫째항이 양수이고 공비가 유리수인 등비수열 $\\{a_n\\}$에 대하여 급수 $\\sum_{n=1}^{\\infty}a_n$이 수렴하고, 수열 $\\{a_n\\}$이 다음 조건을 만족시킨다.\n(가) $a_1+a_2<10$\n(나) 수열 $\\{a_n\\}$의 정수인 항의 개수는 3이고, 이 세 항의 곱은 216이다.\n$\\sum_{n=1}^{\\infty}a_n=\\frac{q}{p}$일 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.) [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "등비급수",
+    "등비수열",
+    "정수 조건"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

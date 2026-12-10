@@ -1,0 +1,29 @@
+{
+  "id": "2022-9월-확률과 통계-30",
+  "year": 2022,
+  "exam": "9월",
+  "subject": "확률과 통계",
+  "number": 30,
+  "answer": 218,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2022_9월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2022_9월/2교시_수학영역_문제지.pdf",
+  "image": "images/2022-9월-확률과통계-30.png",
+  "page": 12,
+  "problem": "네 명의 학생 $\\mathrm{A}$, $\\mathrm{B}$, $\\mathrm{C}$, $\\mathrm{D}$에게 같은 종류의 사인펜 $14$개를 다음 규칙에 따라 남김없이 나누어 주는 경우의 수를 구하시오. [4점]\n(가) 각 학생은 $1$개 이상의 사인펜을 받는다.\n(나) 각 학생이 받는 사인펜의 개수는 $9$ 이하이다.\n(다) 적어도 한 학생은 짝수 개의 사인펜을 받는다.",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "중복조합",
+    "여사건"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2023-9월-미적분-30",
+  "year": 2023,
+  "exam": "9월",
+  "subject": "미적분",
+  "number": 30,
+  "answer": 283,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2023_9월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2023_9월/2교시_수학영역_문제지.pdf",
+  "image": "images/2023-9월-미적분-30.png",
+  "page": 16,
+  "problem": "최고차항의 계수가 1인 사차함수 $f(x)$와 구간 $(0,\\ \\infty)$에서 $g(x)\\ge 0$인 함수 $g(x)$가 다음 조건을 만족시킨다.\n(가) $x\\le -3$인 모든 실수 $x$에 대하여 $f(x)\\ge f(-3)$이다.\n(나) $x>-3$인 모든 실수 $x$에 대하여 $g(x+3)\\{f(x)-f(0)\\}^{2}=f'(x)$이다.\n$\\int_{4}^{5}g(x)\\,dx=\\frac{q}{p}$일 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.) [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "치환적분",
+    "사차함수",
+    "정적분",
+    "함수의 추론"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

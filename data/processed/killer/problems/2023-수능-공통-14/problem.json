@@ -1,0 +1,37 @@
+{
+  "id": "2023-수능-공통-14",
+  "year": 2023,
+  "exam": "수능",
+  "subject": "공통",
+  "number": 14,
+  "answer": 1,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2023_수능/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2023_수능/2교시_수학영역_문제지.pdf",
+  "image": "images/2023-수능-공통-14.png",
+  "page": 5,
+  "problem": "다항함수 $f(x)$에 대하여 함수 $g(x)$를 다음과 같이 정의한다.\n$$g(x)=\\begin{cases} x & (x<-1\\ \\text{또는}\\ x>1) \\\\ f(x) & (-1\\le x\\le 1)\\end{cases}$$\n함수 $h(x)=\\lim_{t\\to 0+}g(x+t)\\times\\lim_{t\\to 2+}g(x+t)$에 대하여 <보기>에서 옳은 것만을 있는 대로 고른 것은? [4점]\n<보기>\nㄱ. $h(1)=3$\nㄴ. 함수 $h(x)$는 실수 전체의 집합에서 연속이다.\nㄷ. 함수 $g(x)$가 닫힌구간 $[-1,\\ 1]$에서 감소하고 $g(-1)=-2$이면 함수 $h(x)$는 실수 전체의 집합에서 최솟값을 갖는다.",
+  "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "함수의 극한",
+    "연속성",
+    "우극한",
+    "최솟값"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

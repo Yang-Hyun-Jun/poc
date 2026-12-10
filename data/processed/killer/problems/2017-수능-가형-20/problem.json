@@ -1,0 +1,37 @@
+{
+  "id": "2017-수능-가형-20",
+  "year": 2017,
+  "exam": "수능",
+  "subject": "가형",
+  "number": 20,
+  "answer": 5,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2017_수능/정답표_수학.pdf",
+  "problem_pdf": "2017_수능/수학 영역/수학(가형)_홀.pdf",
+  "image": "images/2017-수능-가형-20.png",
+  "page": 8,
+  "problem": "함수 $f(x)=e^{-x}\\int_{0}^{x}\\sin(t^{2})\\,dt$에 대하여 <보기>에서 옳은 것만을 있는 대로 고른 것은? [4점]\n<보기>\nㄱ. $f(\\sqrt{\\pi})>0$\nㄴ. $f'(a)>0$을 만족시키는 $a$가 열린 구간 $(0,\\ \\sqrt{\\pi})$에 적어도 하나 존재한다.\nㄷ. $f'(b)=0$을 만족시키는 $b$가 열린 구간 $(0,\\ \\sqrt{\\pi})$에 적어도 하나 존재한다.",
+  "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "정적분으로 정의된 함수",
+    "곱의 미분법",
+    "평균값 정리",
+    "보기 판단"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

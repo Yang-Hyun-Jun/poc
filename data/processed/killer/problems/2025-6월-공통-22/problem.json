@@ -1,0 +1,30 @@
+{
+  "id": "2025-6월-공통-22",
+  "year": 2025,
+  "exam": "6월",
+  "subject": "공통",
+  "number": 22,
+  "answer": 231,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2025_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2025_6월/수학영역_문제지.pdf",
+  "image": "images/2025-6월-공통-22.png",
+  "page": 8,
+  "problem": "수열 $\\{a_{n}\\}$은\n$$a_{2}=-a_{1}$$\n이고, $n\\ge 2$인 모든 자연수 $n$에 대하여\n$$a_{n+1}=\\begin{cases} a_{n}-\\sqrt{n}\\times a_{\\sqrt{n}} & (\\sqrt{n}\\text{이 자연수이고 }a_{n}>0\\text{인 경우}) \\\\ a_{n}+1 & (\\text{그 외의 경우})\\end{cases}$$\n를 만족시킨다. $a_{15}=1$이 되도록 하는 모든 $a_{1}$의 값의 곱을 구하시오. [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "귀납적 정의",
+    "수열",
+    "경우 나누기"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

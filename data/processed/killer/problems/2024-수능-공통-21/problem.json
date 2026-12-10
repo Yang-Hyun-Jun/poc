@@ -1,0 +1,30 @@
+{
+  "id": "2024-수능-공통-21",
+  "year": 2024,
+  "exam": "수능",
+  "subject": "공통",
+  "number": 21,
+  "answer": 10,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2024_수능/수학영역_정답표.pdf",
+  "problem_pdf": "2024_수능/수학영역_문제지.pdf",
+  "image": "images/2024-수능-공통-21.png",
+  "page": 8,
+  "problem": "양수 $a$에 대하여 $x\\ge -1$에서 정의된 함수 $f(x)$는\n$$f(x)=\\begin{cases} -x^2+6x & (-1\\le x<6) \\\\ a\\log_4(x-5) & (x\\ge 6)\\end{cases}$$\n이다. $t\\ge 0$인 실수 $t$에 대하여 닫힌구간 $[t-1,\\ t+1]$에서의 $f(x)$의 최댓값을 $g(t)$라 하자. 구간 $[0,\\ \\infty)$에서 함수 $g(t)$의 최솟값이 5가 되도록 하는 양수 $a$의 최솟값을 구하시오. [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "로그함수의 그래프",
+    "이차함수",
+    "구간에서의 최댓값"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

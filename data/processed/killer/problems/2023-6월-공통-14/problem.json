@@ -1,0 +1,37 @@
+{
+  "id": "2023-6월-공통-14",
+  "year": 2023,
+  "exam": "6월",
+  "subject": "공통",
+  "number": 14,
+  "answer": 4,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2023_6월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2023_6월/2교시_수학영역_문제지.pdf",
+  "image": "images/2023-6월-공통-14.png",
+  "page": 5,
+  "problem": "실수 전체의 집합에서 연속인 함수 $f(x)$와 최고차항의 계수가 1인 삼차함수 $g(x)$가\n$$g(x)=\\begin{cases} -\\int_{0}^{x}f(t)\\,dt & (x<0) \\\\ \\int_{0}^{x}f(t)\\,dt & (x\\ge 0)\\end{cases}$$\n을 만족시킬 때, <보기>에서 옳은 것만을 있는 대로 고른 것은? [4점]\n<보기>\nㄱ. $f(0)=0$\nㄴ. 함수 $f(x)$는 극댓값을 갖는다.\nㄷ. $2<f(1)<4$일 때, 방정식 $f(x)=x$의 서로 다른 실근의 개수는 3이다.",
+  "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "정적분으로 정의된 함수",
+    "삼차함수",
+    "극값",
+    "방정식의 실근"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

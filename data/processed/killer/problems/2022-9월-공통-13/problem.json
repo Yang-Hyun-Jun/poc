@@ -1,0 +1,36 @@
+{
+  "id": "2022-9월-공통-13",
+  "year": 2022,
+  "exam": "9월",
+  "subject": "공통",
+  "number": 13,
+  "answer": 2,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2022_9월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2022_9월/2교시_수학영역_문제지.pdf",
+  "image": "images/2022-9월-공통-13.png",
+  "page": 5,
+  "problem": "첫째항이 $-45$이고 공차가 $d$인 등차수열 $\\{a_n\\}$이 다음 조건을 만족시키도록 하는 모든 자연수 $d$의 값의 합은? [4점]\n\n(가) $|a_m|=|a_{m+3}|$인 자연수 $m$이 존재한다.\n(나) 모든 자연수 $n$에 대하여 $\\sum_{k=1}^{n} a_k > -100$이다.",
+  "choices": [
+    "$44$",
+    "$48$",
+    "$52$",
+    "$56$",
+    "$60$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "등차수열",
+    "등차수열의 합",
+    "절댓값"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

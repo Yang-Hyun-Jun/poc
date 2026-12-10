@@ -1,0 +1,37 @@
+{
+  "id": "2027-6월-공통-14",
+  "year": 2027,
+  "exam": "6월",
+  "subject": "공통",
+  "number": 14,
+  "answer": 3,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2027_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2027_6월/수학영역_문제지.pdf",
+  "image": "images/2027-6월-공통-14.png",
+  "page": 5,
+  "problem": "양수 $a$와 자연수 $b$에 대하여 $0\\le x\\le 2$일 때 $x$에 대한 방정식\n$$\\left(\\cos(b\\pi x)-\\frac{1}{2}\\right)\\left(a\\cos(b\\pi x)+\\frac{a+2}{2}\\right)=0$$\n의 서로 다른 실근의 개수는 15이다. $a+b$의 값은? [4점]",
+  "choices": [
+    "$6$",
+    "$\\frac{13}{2}$",
+    "$7$",
+    "$\\frac{15}{2}$",
+    "$8$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "코사인 함수의 그래프",
+    "삼각방정식",
+    "주기",
+    "실근의 개수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

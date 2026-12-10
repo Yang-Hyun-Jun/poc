@@ -1,0 +1,37 @@
+{
+  "id": "2022-9월-공통-14",
+  "year": 2022,
+  "exam": "9월",
+  "subject": "공통",
+  "number": 14,
+  "answer": 5,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2022_9월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2022_9월/2교시_수학영역_문제지.pdf",
+  "image": "images/2022-9월-공통-14.png",
+  "page": 5,
+  "problem": "최고차항의 계수가 1이고 $f'(0)=f'(2)=0$인 삼차함수 $f(x)$와 양수 $p$에 대하여 함수 $g(x)$를\n$$g(x)=\\begin{cases} f(x)-f(0) & (x\\le 0) \\\\ f(x+p)-f(p) & (x>0)\\end{cases}$$\n이라 하자. <보기>에서 옳은 것만을 있는 대로 고른 것은? [4점]\n<보기>\nㄱ. $p=1$일 때, $g'(1)=0$이다.\nㄴ. $g(x)$가 실수 전체의 집합에서 미분가능하도록 하는 양수 $p$의 개수는 1이다.\nㄷ. $p\\ge 2$일 때, $\\int_{-1}^{1}g(x)\\,dx\\ge 0$이다.",
+  "choices": [
+    "ㄱ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "삼차함수",
+    "미분가능성",
+    "정적분",
+    "평행이동"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

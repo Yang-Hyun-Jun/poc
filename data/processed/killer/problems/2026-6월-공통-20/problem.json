@@ -1,0 +1,31 @@
+{
+  "id": "2026-6월-공통-20",
+  "year": 2026,
+  "exam": "6월",
+  "subject": "공통",
+  "number": 20,
+  "answer": 85,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2026_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2026_6월/수학영역_문제지.pdf",
+  "image": "images/2026-6월-공통-20.png",
+  "page": 7,
+  "problem": "실수 전체의 집합에서 정의된 함수 $f(x)$가 다음 조건을 만족시킨다.\n\n$0 \\le x < 4$일 때 $f(x)=-x^2+4x$이고, 모든 실수 $x$에 대하여 $f(x+4)=f(x)$이다.\n\n방정식 $f\\left(f(x)\\right)=f(x)$의 0 이상인 모든 실근을 작은 수부터 크기순으로 나열할 때, $n$번째 수를 $a_n$이라 하자.\n다음은 $a_{20}+a_{21}+a_{22}$의 값을 구하는 과정이다.\n\n방정식 $f(x)=x$의 모든 실근이 0, 3이므로 방정식 $f\\left(f(x)\\right)=f(x)$의 실근을 구하는 것은 방정식 $f(x)\\times\\left(f(x)-3\\right)=0$의 실근을 구하는 것과 같다.\n$0 \\le x < 4$일 때, 방정식 $f(x)\\times\\left(f(x)-3\\right)=0$의 모든 실근은 $0,\\ \\boxed{(가)},\\ 3$이므로\n$a_1=0,\\ a_2=\\boxed{(가)},\\ a_3=3$\n이다. 또한 모든 실수 $x$에 대하여 $f(x+4)=f(x)$이므로 세 수열 $\\{a_{3n-2}\\}$, $\\{a_{3n-1}\\}$, $\\{a_{3n}\\}$은 첫째항이 각각 $0,\\ \\boxed{(가)},\\ 3$이고 공차가 모두 $\\boxed{(나)}$인 등차수열이다.\n따라서 $a_{20}+a_{21}+a_{22}=\\boxed{(다)}$이다.\n\n위의 (가), (나), (다)에 알맞은 수를 각각 $p,\\ q,\\ r$이라 할 때, $p+q+r$의 값을 구하시오. [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "등차수열",
+    "주기함수",
+    "합성함수 방정식",
+    "빈칸 추론"
+  ],
+  "ocr_confidence": "high",
+  "notes": "조건과 풀이 과정은 각각 상자 안에 제시됨",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

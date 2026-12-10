@@ -1,0 +1,37 @@
+{
+  "id": "2026-6월-공통-15",
+  "year": 2026,
+  "exam": "6월",
+  "subject": "공통",
+  "number": 15,
+  "answer": 1,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2026_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2026_6월/수학영역_문제지.pdf",
+  "image": "images/2026-6월-공통-15.png",
+  "page": 6,
+  "problem": "상수 $k$와 $f'(0)=6$인 삼차함수 $f(x)$에 대하여 함수\n$$g(x)=\\begin{cases} f(x)+k & (|x|>1) \\\\ -f(x) & (|x|\\le 1)\\end{cases}$$\n이 다음 조건을 만족시킬 때, $k+f\\left(\\frac{1}{2}\\right)$의 값은? [4점]\n(가) 모든 실수 $a$에 대하여 $\\lim_{x\\to a+}\\frac{g(x)-g(a)}{x-a}$의 값이 존재하고 그 값은 0 이하이다.\n(나) $x$에 대한 방정식 $g(x)=t$의 서로 다른 실근의 개수가 2가 되도록 하는 실수 $t$의 최댓값은 13이다.",
+  "choices": [
+    "$\\frac{15}{4}$",
+    "$\\frac{27}{4}$",
+    "$\\frac{39}{4}$",
+    "$\\frac{51}{4}$",
+    "$\\frac{63}{4}$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "삼차함수",
+    "우미분계수",
+    "감소함수",
+    "방정식의 실근 개수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

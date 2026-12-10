@@ -1,0 +1,37 @@
+{
+  "id": "2027-9월-공통-13",
+  "year": 2027,
+  "exam": "9월",
+  "subject": "공통",
+  "number": 13,
+  "answer": 5,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2027_9월/수학영역_정답표.pdf",
+  "problem_pdf": "2027_9월/수학영역_문제지.pdf",
+  "image": "images/2027-9월-공통-13.png",
+  "page": 5,
+  "problem": "최고차항의 계수가 6인 이차함수 $f(x)$가\n$$f(0)=0,\\quad \\int_{0}^{2}f(x)\\,dx=4$$\n를 만족시킨다. <보기>에서 옳은 것만을 있는 대로 고른 것은? [4점]\n<보기>\nㄱ. $\\int_{0}^{2}|f(x)|\\,dx=6$\nㄴ. $g(1)=0$인 일차함수 $g(x)$에 대하여 $\\int_{0}^{2}\\left(f(x)+g(x)\\right)dx=4$이다.\nㄷ. $k>6$인 각각의 실수 $k$에 대하여, $\\int_{0}^{2}\\left(f(x)+h(x)\\right)dx=4$와 $\\int_{0}^{2}|f(x)+h(x)|\\,dx=k$를 동시에 만족시키는 일차함수 $h(x)$가 존재한다.",
+  "choices": [
+    "ㄱ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "정적분",
+    "절댓값 함수의 적분",
+    "이차함수",
+    "일차함수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-6월-확률과 통계-30",
+  "year": 2026,
+  "exam": "6월",
+  "subject": "확률과 통계",
+  "number": 30,
+  "answer": 115,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2026_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2026_6월/수학영역_문제지.pdf",
+  "image": "images/2026-6월-확률과통계-30.png",
+  "page": 12,
+  "problem": "집합 $X=\\{1, 2, 3, 4, 5\\}$에 대하여 다음 조건을 만족시키는 함수 $f:X\\to X$의 개수를 구하시오. [4점]\n\n(가) $x=1, 2, 3, 4$일 때 $f(x+1)+3\\ge f(x)+x$이다.\n(나) $f(2)$의 값은 홀수이다.",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "함수의 개수",
+    "경우의 수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

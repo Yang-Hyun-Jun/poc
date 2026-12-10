@@ -1,0 +1,30 @@
+{
+  "id": "2027-6월-공통-22",
+  "year": 2027,
+  "exam": "6월",
+  "subject": "공통",
+  "number": 22,
+  "answer": 32,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2027_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2027_6월/수학영역_문제지.pdf",
+  "image": "images/2027-6월-공통-22.png",
+  "page": 8,
+  "problem": "수열 $\\{a_{n}\\}$은 $a_{1}=1$, $a_{3}=4$이고, 모든 자연수 $n$에 대하여\n$$a_{2n}=a_{n}+1,$$\n$$a_{4n+3}=a_{4n+1}=a_{n}+4$$\n를 만족시킨다. $a_{k}=10$을 만족시키는 자연수 $k$의 개수를 구하시오. [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "귀납적 정의",
+    "수열",
+    "경우의 수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

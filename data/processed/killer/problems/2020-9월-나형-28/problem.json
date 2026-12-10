@@ -1,0 +1,30 @@
+{
+  "id": "2020-9월-나형-28",
+  "year": 2020,
+  "exam": "9월",
+  "subject": "나형",
+  "number": 28,
+  "answer": 75,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2020_9월/2교시_수학_나형_정답표.pdf",
+  "problem_pdf": "2020_9월/2교시_수학_나형_문제지.pdf",
+  "image": "images/2020-9월-나형-28.png",
+  "page": 11,
+  "problem": "네 양수 $a$, $b$, $c$, $k$가 다음 조건을 만족시킬 때, $k^2$의 값을 구하시오. [4점]\n(가) $3^a=5^b=k^c$\n(나) $\\log c=\\log(2ab)-\\log(2a+b)$",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "지수와 로그",
+    "로그의 성질",
+    "밑변환"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

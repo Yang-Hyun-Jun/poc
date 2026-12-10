@@ -1,0 +1,36 @@
+{
+  "id": "2018-6월-가형-21",
+  "year": 2018,
+  "exam": "6월",
+  "subject": "가형",
+  "number": 21,
+  "answer": 4,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2018_6월/정답표_수학가형.pdf",
+  "problem_pdf": "2018_6월/문제지_수학가형.pdf",
+  "image": "images/2018-6월-가형-21.png",
+  "page": 9,
+  "problem": "최고차항의 계수가 $1$인 사차함수 $f(x)$에 대하여\n\n$$F(x)=\\ln|f(x)|$$\n\n라 하고, 최고차항의 계수가 $1$인 삼차함수 $g(x)$에 대하여\n\n$$G(x)=\\ln|g(x)\\sin x|$$\n\n라 하자.\n\n$$\\lim_{x \\to 1}(x-1)F'(x)=3,\\quad \\lim_{x \\to 0}\\frac{F'(x)}{G'(x)}=\\frac{1}{4}$$\n\n일 때, $f(3)+g(3)$의 값은? [4점]",
+  "choices": [
+    "$57$",
+    "$55$",
+    "$53$",
+    "$51$",
+    "$49$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "로그함수의 미분",
+    "함수의 극한",
+    "다항함수의 인수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

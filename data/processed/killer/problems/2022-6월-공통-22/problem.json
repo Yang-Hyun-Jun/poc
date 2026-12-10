@@ -1,0 +1,30 @@
+{
+  "id": "2022-6월-공통-22",
+  "year": 2022,
+  "exam": "6월",
+  "subject": "공통",
+  "number": 22,
+  "answer": 61,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2022_6월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2022_6월/2교시_수학영역_문제지.pdf",
+  "image": "images/2022-6월-공통-22.png",
+  "page": 8,
+  "problem": "삼차함수 $f(x)$가 다음 조건을 만족시킨다.\n(가) 방정식 $f(x)=0$의 서로 다른 실근의 개수는 2이다.\n(나) 방정식 $f(x-f(x))=0$의 서로 다른 실근의 개수는 3이다.\n$f(1)=4$, $f'(1)=1$, $f'(0)>1$일 때, $f(0)=\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.) [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "삼차함수",
+    "합성함수의 방정식",
+    "실근의 개수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

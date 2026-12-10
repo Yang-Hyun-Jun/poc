@@ -1,0 +1,36 @@
+{
+  "id": "2022-수능-공통-14",
+  "year": 2022,
+  "exam": "수능",
+  "subject": "공통",
+  "number": 14,
+  "answer": 3,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2022_수능/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2022_수능/2교시_수학영역_문제지/수학영역_홀수형.pdf",
+  "image": "images/2022-수능-공통-14.png",
+  "page": 5,
+  "problem": "수직선 위를 움직이는 점 $\\mathrm{P}$의 시각 $t$에서의 위치 $x(t)$가 두 상수 $a$, $b$에 대하여\n\n$$x(t)=t(t-1)(at+b)\\quad (a \\neq 0)$$\n\n이다. 점 $\\mathrm{P}$의 시각 $t$에서의 속도 $v(t)$가 $\\int_{0}^{1}|v(t)|\\,dt=2$를 만족시킬 때, <보기>에서 옳은 것만을 있는 대로 고른 것은? [4점]\n\n<보기>\nㄱ. $\\int_{0}^{1}v(t)\\,dt=0$\nㄴ. $|x(t_1)|>1$인 $t_1$이 열린구간 $(0,\\ 1)$에 존재한다.\nㄷ. $0 \\le t \\le 1$인 모든 $t$에 대하여 $|x(t)|<1$이면 $x(t_2)=0$인 $t_2$가 열린구간 $(0,\\ 1)$에 존재한다.",
+  "choices": [
+    "ㄱ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "속도와 거리",
+    "정적분",
+    "삼차함수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "보기형 문제",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

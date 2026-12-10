@@ -1,0 +1,36 @@
+{
+  "id": "2023-9월-공통-15",
+  "year": 2023,
+  "exam": "9월",
+  "subject": "공통",
+  "number": 15,
+  "answer": 3,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2023_9월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2023_9월/2교시_수학영역_문제지.pdf",
+  "image": "images/2023-9월-공통-15.png",
+  "page": 6,
+  "problem": "수열 $\\{a_{n}\\}$이 다음 조건을 만족시킨다.\n(가) 모든 자연수 $k$에 대하여 $a_{4k}=r^{k}$이다. (단, $r$는 $0<|r|<1$인 상수이다.)\n(나) $a_{1}<0$이고, 모든 자연수 $n$에 대하여\n$$a_{n+1}=\\begin{cases} a_{n}+3 & (|a_{n}|<5) \\\\ -\\frac{1}{2}a_{n} & (|a_{n}|\\ge 5)\\end{cases}$$\n이다.\n$|a_{m}|\\ge 5$를 만족시키는 100 이하의 자연수 $m$의 개수를 $p$라 할 때, $p+a_{1}$의 값은? [4점]",
+  "choices": [
+    "$8$",
+    "$10$",
+    "$12$",
+    "$14$",
+    "$16$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "귀납적 정의",
+    "수열",
+    "역추적"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

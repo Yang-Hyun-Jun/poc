@@ -1,0 +1,36 @@
+{
+  "id": "2023-9월-확률과 통계-28",
+  "year": 2023,
+  "exam": "9월",
+  "subject": "확률과 통계",
+  "number": 28,
+  "answer": 3,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2023_9월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2023_9월/2교시_수학영역_문제지.pdf",
+  "image": "images/2023-9월-확률과통계-28.png",
+  "page": 11,
+  "problem": "$1$부터 $10$까지의 자연수 중에서 임의로 서로 다른 $3$개의 수를 선택한다. 선택된 세 개의 수의 곱이 $5$의 배수이고 합은 $3$의 배수일 확률은? [4점]",
+  "choices": [
+    "$\\dfrac{3}{20}$",
+    "$\\dfrac{1}{6}$",
+    "$\\dfrac{11}{60}$",
+    "$\\dfrac{1}{5}$",
+    "$\\dfrac{13}{60}$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "수학적 확률",
+    "조합",
+    "배수 조건"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

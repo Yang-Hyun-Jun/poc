@@ -1,0 +1,31 @@
+{
+  "id": "2027-9월-공통-21",
+  "year": 2027,
+  "exam": "9월",
+  "subject": "공통",
+  "number": 21,
+  "answer": 12,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2027_9월/수학영역_정답표.pdf",
+  "problem_pdf": "2027_9월/수학영역_문제지.pdf",
+  "image": "images/2027-9월-공통-21.png",
+  "page": 8,
+  "problem": "최고차항의 계수가 1인 삼차함수 $f(x)$가 다음 조건을 만족시킬 때, $f(0)$의 최댓값과 최솟값의 곱을 구하시오. [4점]\n(가) 방정식 $f(x)=0$의 서로 다른 실근의 개수는 2이다.\n(나) $g(x)=\\begin{cases} -f(x) & (f(x)\\ge 0) \\\\ 7f(x) & (f(x)<0)\\end{cases}$ 일 때, 어떤 실수 $a$에 대하여 함수\n$$h(x)=g(x)+|(x-1)(x-a)(x-4+a)|$$\n가 실수 전체의 집합에서 미분가능하다.",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "삼차함수",
+    "미분가능성",
+    "절댓값 함수",
+    "최대·최소"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2021-9월-가형-20",
+  "year": 2021,
+  "exam": "9월",
+  "subject": "가형",
+  "number": 20,
+  "answer": 1,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2021_9월/2교시_수학_가형_정답표.pdf",
+  "problem_pdf": "2021_9월/2교시_수학_가형_문제지.pdf",
+  "image": "images/2021-9월-가형-20.png",
+  "page": 8,
+  "problem": "함수 $f(x)=\\sin(\\pi\\sqrt{x})$에 대하여 함수\n$$g(x)=\\int_{0}^{x}tf(x-t)\\,dt\\quad(x\\ge 0)$$\n이 $x=a$에서 극대인 모든 $a$를 작은 수부터 크기순으로 나열할 때, $n$번째 수를 $a_n$이라 하자. $k^2<a_6<(k+1)^2$인 자연수 $k$의 값은? [4점]",
+  "choices": [
+    "$11$",
+    "$14$",
+    "$17$",
+    "$20$",
+    "$23$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "정적분으로 정의된 함수",
+    "치환적분",
+    "삼각함수의 적분",
+    "극대"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

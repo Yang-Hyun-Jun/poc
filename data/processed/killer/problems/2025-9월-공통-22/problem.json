@@ -1,0 +1,30 @@
+{
+  "id": "2025-9월-공통-22",
+  "year": 2025,
+  "exam": "9월",
+  "subject": "공통",
+  "number": 22,
+  "answer": 8,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2025_9월/수학영역_정답표.pdf",
+  "problem_pdf": "2025_9월/수학영역_문제지.pdf",
+  "image": "images/2025-9월-공통-22.png",
+  "page": 8,
+  "problem": "양수 $k$에 대하여 $a_1=k$인 수열 $\\{a_n\\}$이 다음 조건을 만족시킨다.\n(가) $a_2\\times a_3<0$\n(나) 모든 자연수 $n$에 대하여 $\\left(a_{n+1}-a_n+\\frac{2}{3}k\\right)(a_{n+1}+ka_n)=0$이다.\n$a_5=0$이 되도록 하는 서로 다른 모든 양수 $k$에 대하여 $k^2$의 값의 합을 구하시오. [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "수열의 귀납적 정의",
+    "등차·등비 선택",
+    "경우 분류"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

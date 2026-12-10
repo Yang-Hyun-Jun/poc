@@ -1,0 +1,36 @@
+{
+  "id": "2021-수능-나형-20",
+  "year": 2021,
+  "exam": "수능",
+  "subject": "나형",
+  "number": 20,
+  "answer": 4,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2021_수능/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2021_수능/2교시_수학영역/2교시_수학영역_나형_홀.pdf",
+  "image": "images/2021-수능-나형-20.png",
+  "page": 8,
+  "problem": "실수 $a\\ (a>1)$에 대하여 함수 $f(x)$를\n\n$$f(x)=(x+1)(x-1)(x-a)$$\n\n라 하자. 함수\n\n$$g(x)=x^2\\int_{0}^{x}f(t)\\,dt-\\int_{0}^{x}t^2 f(t)\\,dt$$\n\n가 오직 하나의 극값을 갖도록 하는 $a$의 최댓값은? [4점]",
+  "choices": [
+    "$\\frac{9\\sqrt{2}}{8}$",
+    "$\\frac{3\\sqrt{6}}{4}$",
+    "$\\frac{3\\sqrt{2}}{2}$",
+    "$\\sqrt{6}$",
+    "$2\\sqrt{2}$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "정적분으로 정의된 함수",
+    "극값",
+    "삼차함수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

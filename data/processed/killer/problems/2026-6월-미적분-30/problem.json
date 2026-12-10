@@ -1,0 +1,31 @@
+{
+  "id": "2026-6월-미적분-30",
+  "year": 2026,
+  "exam": "6월",
+  "subject": "미적분",
+  "number": 30,
+  "answer": 25,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2026_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2026_6월/수학영역_문제지.pdf",
+  "image": "images/2026-6월-미적분-30.png",
+  "page": 16,
+  "problem": "최고차항의 계수가 1인 삼차함수 $f(x)$에 대하여 함수\n$$g(x)=\\left|f\\left(\\frac{2}{1+e^{-x}}\\right)\\right|$$\n가 실수 전체의 집합에서 미분가능하고 다음 조건을 만족시킨다.\n(가) 함수 $g(x)$는 $x=0$에서 극소이고, $g(0)>0$이다.\n(나) $g'(\\ln 3)<0$, $|g'(-\\ln 3)|=\\frac{3}{8}g(-\\ln 3)$\n$g(0)$의 최솟값을 $\\frac{q}{p}$라 할 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.) [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "합성함수의 미분",
+    "지수함수",
+    "미분가능성",
+    "절댓값 함수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

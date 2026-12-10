@@ -1,0 +1,36 @@
+{
+  "id": "2022-9월-미적분-28",
+  "year": 2022,
+  "exam": "9월",
+  "subject": "미적분",
+  "number": 28,
+  "answer": 1,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2022_9월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2022_9월/2교시_수학영역_문제지.pdf",
+  "image": "images/2022-9월-미적분-28.png",
+  "page": 15,
+  "problem": "좌표평면에서 원점을 중심으로 하고 반지름의 길이가 2인 원 $C$와 두 점 $\\mathrm{A}(2,\\ 0)$, $\\mathrm{B}(0,\\ -2)$가 있다. 원 $C$ 위에 있고 $x$좌표가 음수인 점 P에 대하여 $\\angle\\mathrm{PAB}=\\theta$라 하자.\n점 $\\mathrm{Q}(0,\\ 2\\cos\\theta)$에서 직선 BP에 내린 수선의 발을 R라 하고, 두 점 P와 R 사이의 거리를 $f(\\theta)$라 할 때, $\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}} f(\\theta)\\,d\\theta$의 값은? [4점]",
+  "choices": [
+    "$\\frac{2\\sqrt{3}-3}{2}$",
+    "$\\sqrt{3}-1$",
+    "$\\frac{3\\sqrt{3}-3}{2}$",
+    "$\\frac{2\\sqrt{3}-1}{2}$",
+    "$\\frac{4\\sqrt{3}-3}{2}$"
+  ],
+  "has_figure": true,
+  "figure_description": "좌표평면에 원점 O를 중심으로 하는 반지름 2인 원 $C$가 있다. 점 A$(2,0)$는 원과 x축 양의 방향 교점, 점 B$(0,-2)$는 원과 y축 음의 방향 교점이다. 점 P는 원 위의 제2사분면 쪽(x좌표 음수, x축보다 약간 위)에 있다. 선분 PA, 선분 AB가 그려져 있고, 점 B와 P를 지나는 직선 BP가 원 밖으로 연장되어 그려져 있다(왼쪽 위로부터 B를 지나 아래로). 점 Q, R은 그림에 표시되어 있지 않다.",
+  "unit": "미적분II",
+  "topics": [
+    "삼각함수의 정적분",
+    "원주각",
+    "도형과 삼각함수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

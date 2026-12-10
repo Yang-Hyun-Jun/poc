@@ -1,0 +1,37 @@
+{
+  "id": "2024-수능-공통-14",
+  "year": 2024,
+  "exam": "수능",
+  "subject": "공통",
+  "number": 14,
+  "answer": 1,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2024_수능/수학영역_정답표.pdf",
+  "problem_pdf": "2024_수능/수학영역_문제지.pdf",
+  "image": "images/2024-수능-공통-14.png",
+  "page": 5,
+  "problem": "두 자연수 $a$, $b$에 대하여 함수 $f(x)$는\n\n$$f(x)=\\begin{cases} 2x^3-6x+1 & (x \\le 2) \\\\ a(x-2)(x-b)+9 & (x>2) \\end{cases}$$\n\n이다. 실수 $t$에 대하여 함수 $y=f(x)$의 그래프와 직선 $y=t$가 만나는 점의 개수를 $g(t)$라 하자.\n\n$$g(k)+\\lim_{t \\to k-}g(t)+\\lim_{t \\to k+}g(t)=9$$\n\n를 만족시키는 실수 $k$의 개수가 $1$이 되도록 하는 두 자연수 $a$, $b$의 순서쌍 $(a,\\ b)$에 대하여 $a+b$의 최댓값은? [4점]",
+  "choices": [
+    "$51$",
+    "$52$",
+    "$53$",
+    "$54$",
+    "$55$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "삼차함수",
+    "구간별로 정의된 함수",
+    "교점의 개수",
+    "함수의 극한"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

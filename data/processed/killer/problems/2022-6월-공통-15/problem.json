@@ -1,0 +1,37 @@
+{
+  "id": "2022-6월-공통-15",
+  "year": 2022,
+  "exam": "6월",
+  "subject": "공통",
+  "number": 15,
+  "answer": 2,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2022_6월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2022_6월/2교시_수학영역_문제지.pdf",
+  "image": "images/2022-6월-공통-15.png",
+  "page": 6,
+  "problem": "$-1\\le t\\le 1$인 실수 $t$에 대하여 $x$에 대한 방정식\n$$\\left(\\sin\\frac{\\pi x}{2}-t\\right)\\left(\\cos\\frac{\\pi x}{2}-t\\right)=0$$\n의 실근 중에서 집합 $\\{x\\mid 0\\le x<4\\}$에 속하는 가장 작은 값을 $\\alpha(t)$, 가장 큰 값을 $\\beta(t)$라 하자. <보기>에서 옳은 것만을 있는 대로 고른 것은? [4점]\n<보기>\nㄱ. $-1\\le t<0$인 모든 실수 $t$에 대하여 $\\alpha(t)+\\beta(t)=5$이다.\nㄴ. $\\{t\\mid \\beta(t)-\\alpha(t)=\\beta(0)-\\alpha(0)\\}=\\left\\{t\\,\\middle|\\,0\\le t\\le\\frac{\\sqrt{2}}{2}\\right\\}$\nㄷ. $\\alpha(t_{1})=\\alpha(t_{2})$인 두 실수 $t_{1}$, $t_{2}$에 대하여 $t_{2}-t_{1}=\\frac{1}{2}$이면 $t_{1}\\times t_{2}=\\frac{1}{3}$이다.",
+  "choices": [
+    "ㄱ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "삼각함수의 그래프",
+    "삼각방정식",
+    "대칭성",
+    "보기 판단"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

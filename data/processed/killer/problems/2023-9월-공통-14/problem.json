@@ -1,0 +1,36 @@
+{
+  "id": "2023-9월-공통-14",
+  "year": 2023,
+  "exam": "9월",
+  "subject": "공통",
+  "number": 14,
+  "answer": 5,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2023_9월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2023_9월/2교시_수학영역_문제지.pdf",
+  "image": "images/2023-9월-공통-14.png",
+  "page": 5,
+  "problem": "최고차항의 계수가 $1$이고 $f(0)=0$, $f(1)=0$인 삼차함수 $f(x)$에 대하여 함수 $g(t)$를\n\n$$g(t)=\\int_{t}^{t+1}f(x)\\,dx-\\int_{0}^{1}|f(x)|\\,dx$$\n\n라 할 때, <보기>에서 옳은 것만을 있는 대로 고른 것은? [4점]\n\n<보기>\nㄱ. $g(0)=0$이면 $g(-1)<0$이다.\nㄴ. $g(-1)>0$이면 $f(k)=0$을 만족시키는 $k<-1$인 실수 $k$가 존재한다.\nㄷ. $g(-1)>1$이면 $g(0)<-1$이다.",
+  "choices": [
+    "ㄱ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "정적분으로 정의된 함수",
+    "삼차함수",
+    "절댓값 함수의 정적분"
+  ],
+  "ocr_confidence": "high",
+  "notes": "보기형 문제",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

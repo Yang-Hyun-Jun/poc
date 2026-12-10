@@ -1,0 +1,37 @@
+{
+  "id": "2018-9월-나형-20",
+  "year": 2018,
+  "exam": "9월",
+  "subject": "나형",
+  "number": 20,
+  "answer": 3,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2018_9월/수학(나형)_답안지.pdf",
+  "problem_pdf": "2018_9월/수학(나형)_문제지.pdf",
+  "image": "images/2018-9월-나형-20.png",
+  "page": 8,
+  "problem": "삼차함수 $f(x)$와 실수 $t$에 대하여 곡선 $y=f(x)$와 직선 $y=-x+t$의 교점의 개수를 $g(t)$라 하자. <보기>에서 옳은 것만을 있는 대로 고른 것은? [4점]\n\n<보기>\nㄱ. $f(x)=x^3$이면 함수 $g(t)$는 상수함수이다.\nㄴ. 삼차함수 $f(x)$에 대하여, $g(1)=2$이면 $g(t)=3$인 $t$가 존재한다.\nㄷ. 함수 $g(t)$가 상수함수이면, 삼차함수 $f(x)$의 극값은 존재하지 않는다.",
+  "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "삼차함수",
+    "교점의 개수",
+    "극값",
+    "도함수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2027-수능-미적분-28",
+  "year": 2027,
+  "exam": "수능",
+  "subject": "미적분",
+  "number": 28,
+  "answer": 4,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2027_수능/수학영역_정답표.pdf",
+  "problem_pdf": "2027_수능/수학영역_문제지.pdf",
+  "image": "images/2027-수능-미적분-28.png",
+  "page": 15,
+  "problem": "역함수를 갖는 함수 $f(x)=axe^{-bx}+x\\ (0<a<e^2,\\ b>0)$과 실수 전체의 집합에서 미분가능한 함수 $g(x)$에 대하여 다음 조건이 성립한다.\n\n(가) 모든 실수 $x$에 대하여 $f\\left(x-g(x)\\right)=x$이다.\n(나) $g(x)=\\frac{1}{b}$인 양수 $x$의 개수는 1이다.\n\n$g(k)=\\frac{1}{b}$인 양수 $k$에 대하여 $f(k)=k+1$일 때, $g(k)+g'(k+1)$의 값은? (단, $\\lim_{x\\to\\infty} xe^{-x}=0$이고, $a$와 $b$는 상수이다.) [4점]",
+  "choices": [
+    "$\\frac{e^2-e-1}{2(e+1)}$",
+    "$\\frac{e(e-1)}{2(e+1)}$",
+    "$\\frac{e^2-5}{2(e-1)}$",
+    "$\\frac{(e+1)(e-2)}{2(e-1)}$",
+    "$\\frac{e^2-3}{2(e-1)}$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "역함수의 미분",
+    "지수함수의 미분",
+    "합성함수",
+    "극값"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2017-수능-나형-20",
+  "year": 2017,
+  "exam": "수능",
+  "subject": "나형",
+  "number": 20,
+  "answer": 5,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2017_수능/정답표_수학.pdf",
+  "problem_pdf": "2017_수능/수학 영역/수학(나형)_홀.pdf",
+  "image": "images/2017-수능-나형-20.png",
+  "page": 8,
+  "problem": "최고차항의 계수가 양수인 삼차함수 $f(x)$가 다음 조건을 만족시킨다.\n\n(가) 함수 $f(x)$는 $x=0$에서 극댓값, $x=k$에서 극솟값을 가진다. (단, $k$는 상수이다.)\n(나) $1$보다 큰 모든 실수 $t$에 대하여 $$\\int_{0}^{t}|f'(x)|\\,dx=f(t)+f(0)$$ 이다.\n\n<보기>에서 옳은 것만을 있는 대로 고른 것은? [4점]\n\n<보기>\nㄱ. $\\int_{0}^{k}f'(x)\\,dx<0$\nㄴ. $0<k \\le 1$\nㄷ. 함수 $f(x)$의 극솟값은 $0$이다.",
+  "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "삼차함수",
+    "극대와 극소",
+    "절댓값 함수의 정적분"
+  ],
+  "ocr_confidence": "high",
+  "notes": "보기형 문제",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

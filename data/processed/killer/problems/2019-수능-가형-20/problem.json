@@ -1,0 +1,37 @@
+{
+  "id": "2019-수능-가형-20",
+  "year": 2019,
+  "exam": "수능",
+  "subject": "가형",
+  "number": 20,
+  "answer": 5,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2019_수능/수학영역_정답표.pdf",
+  "problem_pdf": "2019_수능/수학영역/수학(가형)_홀.pdf",
+  "image": "images/2019-수능-가형-20.png",
+  "page": 8,
+  "problem": "점 $\\left(-\\frac{\\pi}{2},\\ 0\\right)$에서 곡선 $y=\\sin x\\,(x>0)$에 접선을 그어 접점의 $x$좌표를 작은 수부터 크기순으로 모두 나열할 때, $n$번째 수를 $a_{n}$이라 하자. 모든 자연수 $n$에 대하여 <보기>에서 옳은 것만을 있는 대로 고른 것은? [4점]\n<보기>\nㄱ. $\\tan a_{n}=a_{n}+\\frac{\\pi}{2}$\nㄴ. $\\tan a_{n+2}-\\tan a_{n}>2\\pi$\nㄷ. $a_{n+1}+a_{n+2}>a_{n}+a_{n+3}$",
+  "choices": [
+    "ㄱ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "삼각함수의 미분",
+    "접선의 방정식",
+    "그래프 해석",
+    "보기 판단"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

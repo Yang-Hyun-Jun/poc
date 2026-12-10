@@ -1,0 +1,36 @@
+{
+  "id": "2019-9월-나형-20",
+  "year": 2019,
+  "exam": "9월",
+  "subject": "나형",
+  "number": 20,
+  "answer": 3,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2019_9월/2교시_수학나형_정답표.pdf",
+  "problem_pdf": "2019_9월/2교시_수학나형_문제지.pdf",
+  "image": "images/2019-9월-나형-20.png",
+  "page": 8,
+  "problem": "상자 A와 상자 B에 각각 6개의 공이 들어 있다. 동전 1개를 사용하여 다음 시행을 한다.\n\n동전을 한 번 던져\n앞면이 나오면 상자 A에서 공 1개를 꺼내어 상자 B에 넣고,\n뒷면이 나오면 상자 B에서 공 1개를 꺼내어 상자 A에 넣는다.\n\n위의 시행을 6번 반복할 때, 상자 B에 들어 있는 공의 개수가 6번째 시행 후 처음으로 8이 될 확률은? [4점]",
+  "choices": [
+    "$\\frac{1}{64}$",
+    "$\\frac{3}{64}$",
+    "$\\frac{5}{64}$",
+    "$\\frac{7}{64}$",
+    "$\\frac{9}{64}$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "독립시행의 확률",
+    "경우의 수",
+    "경로 세기"
+  ],
+  "ocr_confidence": "high",
+  "notes": "시행 규칙은 상자 안에 제시됨",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

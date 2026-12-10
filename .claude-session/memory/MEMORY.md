@@ -1,0 +1,1 @@
+- [문항 생성 프로젝트 방향](project-item-generation-direction.md) — 스키마 추출→모티프 DB(5개 키)→소재 변형 씨드→Open Optimization

@@ -1,0 +1,30 @@
+{
+  "id": "2017-수능-나형-29",
+  "year": 2017,
+  "exam": "수능",
+  "subject": "나형",
+  "number": 29,
+  "answer": 62,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2017_수능/정답표_수학.pdf",
+  "problem_pdf": "2017_수능/수학 영역/수학(나형)_홀.pdf",
+  "image": "images/2017-수능-나형-29.png",
+  "page": 12,
+  "problem": "확률변수 $X$는 평균이 $m$, 표준편차가 5인 정규분포를 따르고, 확률변수 $X$의 확률밀도함수 $f(x)$가 다음 조건을 만족시킨다.\n(가) $f(10)>f(20)$\n(나) $f(4)<f(22)$\n$m$이 자연수일 때 $\\mathrm{P}(17\\le X\\le 18)=a$이다. $1000a$의 값을 오른쪽 표준정규분포표를 이용하여 구하시오. [4점]\n| $z$ | $\\mathrm{P}(0\\le Z\\le z)$ |\n|---|---|\n| 0.6 | 0.226 |\n| 0.8 | 0.288 |\n| 1.0 | 0.341 |\n| 1.2 | 0.385 |\n| 1.4 | 0.419 |",
+  "choices": null,
+  "has_figure": true,
+  "figure_description": "표준정규분포표: $z$ = 0.6, 0.8, 1.0, 1.2, 1.4 에 대하여 $\\mathrm{P}(0\\le Z\\le z)$ = 0.226, 0.288, 0.341, 0.385, 0.419.",
+  "unit": "확률과통계",
+  "topics": [
+    "정규분포",
+    "확률밀도함수의 대칭성",
+    "표준화"
+  ],
+  "ocr_confidence": "high",
+  "notes": "표준정규분포표는 problem 본문에 표 형태로 포함",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2025-9월-공통-20",
+  "year": 2025,
+  "exam": "9월",
+  "subject": "공통",
+  "number": 20,
+  "answer": 15,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2025_9월/수학영역_정답표.pdf",
+  "problem_pdf": "2025_9월/수학영역_문제지.pdf",
+  "image": "images/2025-9월-공통-20.png",
+  "page": 7,
+  "problem": "닫힌구간 $[0,\\ 2\\pi]$에서 정의된 함수\n$$f(x)=\\begin{cases} \\sin x - 1 & (0 \\le x < \\pi) \\\\ -\\sqrt{2}\\sin x - 1 & (\\pi \\le x \\le 2\\pi) \\end{cases}$$\n가 있다. $0 \\le t \\le 2\\pi$인 실수 $t$에 대하여 $x$에 대한 방정식 $f(x)=f(t)$의 서로 다른 실근의 개수가 3이 되도록 하는 모든 $t$의 값의 합은 $\\frac{q}{p}\\pi$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.) [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "삼각함수의 그래프",
+    "방정식의 실근의 개수",
+    "사인함수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

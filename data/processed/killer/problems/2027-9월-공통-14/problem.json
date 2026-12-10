@@ -1,0 +1,36 @@
+{
+  "id": "2027-9월-공통-14",
+  "year": 2027,
+  "exam": "9월",
+  "subject": "공통",
+  "number": 14,
+  "answer": 5,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2027_9월/수학영역_정답표.pdf",
+  "problem_pdf": "2027_9월/수학영역_문제지.pdf",
+  "image": "images/2027-9월-공통-14.png",
+  "page": 5,
+  "problem": "실수 전체의 집합에서 정의된 함수\n\n$$f(x)=\\begin{cases} 5 & (x\\text{가 자연수가 아닌 경우}) \\\\ \\frac{1}{x} & (x\\text{가 자연수인 경우}) \\end{cases}$$\n\n에 대하여, $\\sum_{k=1}^{n}\\frac{f\\left(\\sqrt[3]{k}\\right)}{5f(k)}$의 값이 자연수가 되도록 하는 $300$ 이하의 자연수 $n$의 개수는? [4점]",
+  "choices": [
+    "$135$",
+    "$144$",
+    "$153$",
+    "$162$",
+    "$171$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "거듭제곱근",
+    "시그마",
+    "수열의 합"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

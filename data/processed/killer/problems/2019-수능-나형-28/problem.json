@@ -1,0 +1,30 @@
+{
+  "id": "2019-수능-나형-28",
+  "year": 2019,
+  "exam": "수능",
+  "subject": "나형",
+  "number": 28,
+  "answer": 12,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2019_수능/수학영역_정답표.pdf",
+  "problem_pdf": "2019_수능/수학영역/수학(나형)_홀.pdf",
+  "image": "images/2019-수능-나형-28.png",
+  "page": 11,
+  "problem": "숫자 1, 2, 3, 4가 하나씩 적혀 있는 흰 공 4개와 숫자 4, 5, 6이 하나씩 적혀 있는 검은 공 3개가 있다. 이 7개의 공을 임의로 일렬로 나열할 때, 같은 숫자가 적혀 있는 공이 서로 이웃하지 않게 나열될 확률은 $\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.) [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "순열",
+    "여사건의 확률",
+    "이웃하지 않는 배열"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

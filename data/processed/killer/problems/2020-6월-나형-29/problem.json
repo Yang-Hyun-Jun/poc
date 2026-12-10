@@ -1,0 +1,30 @@
+{
+  "id": "2020-6월-나형-29",
+  "year": 2020,
+  "exam": "6월",
+  "subject": "나형",
+  "number": 29,
+  "answer": 84,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2020_6월/2교시_수학_나형_정답표.pdf",
+  "problem_pdf": "2020_6월/2교시_수학_나형_문제지.pdf",
+  "image": "images/2020-6월-나형-29.png",
+  "page": 12,
+  "problem": "다음 조건을 만족시키는 음이 아닌 정수 $x_{1}$, $x_{2}$, $x_{3}$의 모든 순서쌍 $(x_{1},\\ x_{2},\\ x_{3})$의 개수를 구하시오. [4점]\n(가) $n=1,\\ 2$일 때, $x_{n+1}-x_{n}\\ge 2$이다.\n(나) $x_{3}\\le 10$",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "중복조합",
+    "순서쌍의 개수",
+    "경우의 수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

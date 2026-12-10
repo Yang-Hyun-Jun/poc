@@ -1,0 +1,30 @@
+{
+  "id": "2019-9월-가형-28",
+  "year": 2019,
+  "exam": "9월",
+  "subject": "가형",
+  "number": 28,
+  "answer": 89,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2019_9월/2교시_수학가형_정답표.pdf",
+  "problem_pdf": "2019_9월/2교시_수학가형_문제지.pdf",
+  "image": "images/2019-9월-가형-28.png",
+  "page": 11,
+  "problem": "방정식 $a+b+c=9$를 만족시키는 음이 아닌 정수 $a$, $b$, $c$의 모든 순서쌍 $(a, b, c)$ 중에서 임의로 한 개를 선택할 때, 선택한 순서쌍 $(a, b, c)$가\n$$a<2\\ \\text{또는}\\ b<2$$\n를 만족시킬 확률은 $\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.) [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "중복조합",
+    "확률의 덧셈정리",
+    "여사건"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

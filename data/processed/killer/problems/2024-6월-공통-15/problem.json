@@ -1,0 +1,36 @@
+{
+  "id": "2024-6월-공통-15",
+  "year": 2024,
+  "exam": "6월",
+  "subject": "공통",
+  "number": 15,
+  "answer": 2,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2024_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2024_6월/수학영역_문제지.pdf",
+  "image": "images/2024-6월-공통-15.png",
+  "page": 6,
+  "problem": "자연수 $k$에 대하여 다음 조건을 만족시키는 수열 $\\{a_{n}\\}$이 있다.\n$a_{1}=k$이고, 모든 자연수 $n$에 대하여\n$$a_{n+1}=\\begin{cases} a_{n}+2n-k & (a_{n}\\le 0) \\\\ a_{n}-2n-k & (a_{n}>0)\\end{cases}$$\n이다.\n$a_{3}\\times a_{4}\\times a_{5}\\times a_{6}<0$이 되도록 하는 모든 $k$의 값의 합은? [4점]",
+  "choices": [
+    "$10$",
+    "$14$",
+    "$18$",
+    "$22$",
+    "$26$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "귀납적 정의",
+    "수열",
+    "경우 나누기"
+  ],
+  "ocr_confidence": "high",
+  "notes": "조건은 상자 안에 제시됨",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2026-수능-공통-21",
+  "year": 2026,
+  "exam": "수능",
+  "subject": "공통",
+  "number": 21,
+  "answer": 65,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2026_수능/수학영역_정답표.pdf",
+  "problem_pdf": "2026_수능/수학영역_문제지.pdf",
+  "image": "images/2026-수능-공통-21.png",
+  "page": 8,
+  "problem": "최고차항의 계수가 양수인 삼차함수 $f(x)$와 실수 $t$에 대하여 함수\n$$g(x)=\\begin{cases} -f(x) & (x<t) \\\\ f(x) & (x\\ge t)\\end{cases}$$\n는 실수 전체의 집합에서 연속이고 다음 조건을 만족시킨다.\n(가) 모든 실수 $a$에 대하여 $\\lim_{x\\to a+}\\frac{g(x)}{x(x-2)}$의 값이 존재한다.\n(나) $\\lim_{x\\to m+}\\frac{g(x)}{x(x-2)}$의 값이 음수가 되도록 하는 자연수 $m$의 집합은 $\\left\\{g(-1),\\ -\\frac{7}{2}g(1)\\right\\}$이다.\n$g(-5)$의 값을 구하시오. (단, $g(-1)\\ne-\\frac{7}{2}g(1)$) [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "함수의 극한",
+    "연속성",
+    "삼차함수",
+    "우극한"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

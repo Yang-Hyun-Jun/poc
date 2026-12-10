@@ -1,0 +1,36 @@
+{
+  "id": "2021-6월-가형-21",
+  "year": 2021,
+  "exam": "6월",
+  "subject": "가형",
+  "number": 21,
+  "answer": 4,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2021_6월/2교시_수학_가형_정답표.pdf",
+  "problem_pdf": "2021_6월/2교시_수학_가형_문제지.pdf",
+  "image": "images/2021-6월-가형-21.png",
+  "page": 9,
+  "problem": "수열 $\\{a_n\\}$의 일반항은\n\n$$a_n=\\log_2\\sqrt{\\frac{2(n+1)}{n+2}}$$\n\n이다. $\\sum_{k=1}^{m}a_k$의 값이 $100$ 이하의 자연수가 되도록 하는 모든 자연수 $m$의 값의 합은? [4점]",
+  "choices": [
+    "$150$",
+    "$154$",
+    "$158$",
+    "$162$",
+    "$166$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "로그의 성질",
+    "수열의 합",
+    "로그 값이 자연수일 조건"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

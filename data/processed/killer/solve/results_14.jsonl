@@ -1,0 +1,15 @@
+{"id": "2021-9월-가형-21", "final_answer": 2, "confidence": "high", "notes": "k=1,2,3,6 (4개). k=1~79 수치 검증 일치."}
+{"id": "2024-6월-공통-13", "final_answer": 1, "confidence": "high", "notes": ""}
+{"id": "2026-9월-공통-22", "final_answer": 73, "confidence": "high", "notes": "넓이 65/8, 신발끈 공식으로 검산."}
+{"id": "2018-6월-나형-30", "final_answer": 243, "confidence": "high", "notes": ""}
+{"id": "2021-9월-나형-30", "final_answer": 105, "confidence": "high", "notes": "a=2, f=c(x-1)(x-3)(x+1)."}
+{"id": "2024-6월-공통-22", "final_answer": 380, "confidence": "high", "notes": "a=-2, k=-4,-3,-1. 정수 a 전수 탐색으로 유일성 확인."}
+{"id": "2026-수능-공통-15", "final_answer": 4, "confidence": "high", "notes": "k=4, h(3)=7/2, 합 15/2."}
+{"id": "2018-6월-가형-21", "final_answer": 4, "confidence": "high", "notes": "f=x(x-1)^3, g=x^3, 합 51."}
+{"id": "2020-수능-가형-30", "final_answer": 64, "confidence": "high", "notes": ""}
+{"id": "2023-9월-미적분-29", "final_answer": 3, "confidence": "high", "notes": ""}
+{"id": "2026-6월-미적분-28", "final_answer": 1, "confidence": "high", "notes": "a=-2/3, b=ln(9/2)-4/3, a e^b=-3e^{-4/3}."}
+{"id": "2018-9월-나형-28", "final_answer": 28, "confidence": "high", "notes": ""}
+{"id": "2022-6월-확률과 통계-29", "final_answer": 48, "confidence": "high", "notes": "전수 탐색으로 48 확인."}
+{"id": "2024-수능-확률과 통계-28", "final_answer": 4, "confidence": "high", "notes": "3/35"}
+{"id": "2027-6월-확률과 통계-30", "final_answer": 780, "confidence": "high", "notes": "전수 탐색으로 780 확인."}

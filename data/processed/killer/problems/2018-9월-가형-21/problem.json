@@ -1,0 +1,36 @@
+{
+  "id": "2018-9월-가형-21",
+  "year": 2018,
+  "exam": "9월",
+  "subject": "가형",
+  "number": 21,
+  "answer": 2,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2018_9월/수학(가형)_정답표.pdf",
+  "problem_pdf": "2018_9월/수학(가형)_문제지.pdf",
+  "image": "images/2018-9월-가형-21.png",
+  "page": 9,
+  "problem": "수열 $\\{a_n\\}$이\n$$a_1=-1,\\quad a_n=2-\\frac{1}{2^{n-2}}\\ \\ (n\\ge 2)$$\n이다. 구간 $[-1,\\ 2)$에서 정의된 함수 $f(x)$가 모든 자연수 $n$에 대하여\n$$f(x)=\\sin(2^n\\pi x)\\ \\ (a_n\\le x\\le a_{n+1})$$\n이다. $-1<\\alpha<0$인 실수 $\\alpha$에 대하여 $\\int_{\\alpha}^{t}f(x)\\,dx=0$을 만족시키는 $t\\,(0<t<2)$의 값의 개수가 103일 때, $\\log_2(1-\\cos(2\\pi\\alpha))$의 값은? [4점]",
+  "choices": [
+    "$-48$",
+    "$-50$",
+    "$-52$",
+    "$-54$",
+    "$-56$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "삼각함수의 정적분",
+    "정적분으로 정의된 함수",
+    "등비수열"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

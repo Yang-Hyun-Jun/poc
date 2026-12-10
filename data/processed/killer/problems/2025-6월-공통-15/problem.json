@@ -1,0 +1,37 @@
+{
+  "id": "2025-6월-공통-15",
+  "year": 2025,
+  "exam": "6월",
+  "subject": "공통",
+  "number": 15,
+  "answer": 2,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2025_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2025_6월/수학영역_문제지.pdf",
+  "image": "images/2025-6월-공통-15.png",
+  "page": 6,
+  "problem": "최고차항의 계수가 1인 삼차함수 $f(x)$와 상수 $k\\,(k\\ge 0)$에 대하여 함수\n$$g(x)=\\begin{cases} 2x-k & (x\\le k) \\\\ f(x) & (x>k) \\end{cases}$$\n가 다음 조건을 만족시킨다.\n(가) 함수 $g(x)$는 실수 전체의 집합에서 증가하고 미분가능하다.\n(나) 모든 실수 $x$에 대하여\n$\\int_{0}^{x}g(t)\\{|t(t-1)|+t(t-1)\\}\\,dt\\ge 0$이고\n$\\int_{3}^{x}g(t)\\{|(t-1)(t+2)|-(t-1)(t+2)\\}\\,dt\\ge 0$이다.\n$g(k+1)$의 최솟값은? [4점]",
+  "choices": [
+    "$4-\\sqrt{6}$",
+    "$5-\\sqrt{6}$",
+    "$6-\\sqrt{6}$",
+    "$7-\\sqrt{6}$",
+    "$8-\\sqrt{6}$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "정적분으로 정의된 함수",
+    "미분가능성",
+    "절댓값 함수",
+    "삼차함수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

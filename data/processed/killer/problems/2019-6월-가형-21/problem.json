@@ -1,0 +1,37 @@
+{
+  "id": "2019-6월-가형-21",
+  "year": 2019,
+  "exam": "6월",
+  "subject": "가형",
+  "number": 21,
+  "answer": 4,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2019_6월/2교시_수학가형_정답표.pdf",
+  "problem_pdf": "2019_6월/2교시_수학가형_문제지.pdf",
+  "image": "images/2019-6월-가형-21.png",
+  "page": 9,
+  "problem": "열린 구간 $\\left(-\\frac{\\pi}{2},\\ \\frac{3\\pi}{2}\\right)$에서 정의된 함수\n\n$$f(x)=\\begin{cases} 2\\sin^3 x & \\left(-\\frac{\\pi}{2}<x<\\frac{\\pi}{4}\\right) \\\\ \\cos x & \\left(\\frac{\\pi}{4} \\le x<\\frac{3\\pi}{2}\\right) \\end{cases}$$\n\n가 있다. 실수 $t$에 대하여 다음 조건을 만족시키는 모든 실수 $k$의 개수를 $g(t)$라 하자.\n\n(가) $-\\frac{\\pi}{2}<k<\\frac{3\\pi}{2}$\n(나) 함수 $\\sqrt{|f(x)-t|}$는 $x=k$에서 미분가능하지 않다.\n\n함수 $g(t)$에 대하여 합성함수 $(h \\circ g)(t)$가 실수 전체의 집합에서 연속이 되도록 하는 최고차항의 계수가 $1$인 사차함수 $h(x)$가 있다. $g\\left(\\frac{\\sqrt{2}}{2}\\right)=a$, $g(0)=b$, $g(-1)=c$라 할 때, $h(a+5)-h(b+3)+c$의 값은? [4점]",
+  "choices": [
+    "$96$",
+    "$97$",
+    "$98$",
+    "$99$",
+    "$100$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "삼각함수의 미분",
+    "미분가능성",
+    "합성함수의 연속",
+    "구간별로 정의된 함수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "(나)의 '미분가능하지 않다'에 밑줄 강조",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

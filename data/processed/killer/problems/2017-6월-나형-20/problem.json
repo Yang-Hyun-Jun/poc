@@ -1,0 +1,35 @@
+{
+  "id": "2017-6월-나형-20",
+  "year": 2017,
+  "exam": "6월",
+  "subject": "나형",
+  "number": 20,
+  "answer": 5,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2017_6월/02_정답표_수학.pdf",
+  "problem_pdf": "2017_6월/수학_나형 문제지.pdf",
+  "image": "images/2017-6월-나형-20.png",
+  "page": 8,
+  "problem": "첫째항이 $a$인 수열 $\\{a_n\\}$은 모든 자연수 $n$에 대하여\n$$a_{n+1}=\\begin{cases} a_n+(-1)^n\\times 2 & (n\\text{이 3의 배수가 아닌 경우}) \\\\ a_n+1 & (n\\text{이 3의 배수인 경우}) \\end{cases}$$\n를 만족시킨다. $a_{15}=43$일 때, $a$의 값은? [4점]",
+  "choices": [
+    "$35$",
+    "$36$",
+    "$37$",
+    "$38$",
+    "$39$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "수열의 귀납적 정의",
+    "규칙성"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

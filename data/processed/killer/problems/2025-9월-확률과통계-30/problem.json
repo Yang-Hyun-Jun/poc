@@ -1,0 +1,29 @@
+{
+  "id": "2025-9월-확률과 통계-30",
+  "year": 2025,
+  "exam": "9월",
+  "subject": "확률과 통계",
+  "number": 30,
+  "answer": 93,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2025_9월/수학영역_정답표.pdf",
+  "problem_pdf": "2025_9월/수학영역_문제지.pdf",
+  "image": "images/2025-9월-확률과통계-30.png",
+  "page": 12,
+  "problem": "흰 공 $4$개와 검은 공 $4$개를 세 명의 학생 $\\mathrm{A}$, $\\mathrm{B}$, $\\mathrm{C}$에게 다음 규칙에 따라 남김없이 나누어 주는 경우의 수를 구하시오. (단, 같은 색 공끼리는 서로 구별하지 않고, 공을 받지 못하는 학생이 있을 수 있다.) [4점]\n\n(가) 학생 $\\mathrm{A}$가 받는 공의 개수는 $0$ 이상 $2$ 이하이다.\n(나) 학생 $\\mathrm{B}$가 받는 공의 개수는 $2$ 이상이다.",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "중복조합",
+    "경우의 수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

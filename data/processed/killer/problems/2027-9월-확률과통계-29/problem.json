@@ -1,0 +1,30 @@
+{
+  "id": "2027-9월-확률과 통계-29",
+  "year": 2027,
+  "exam": "9월",
+  "subject": "확률과 통계",
+  "number": 29,
+  "answer": 190,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2027_9월/수학영역_정답표.pdf",
+  "problem_pdf": "2027_9월/수학영역_문제지.pdf",
+  "image": "images/2027-9월-확률과통계-29.png",
+  "page": 12,
+  "problem": "다음 조건을 만족시키는 자연수 $a$, $b$, $c$, $d$의 모든 순서쌍 $(a,b,c,d)$의 개수를 구하시오. [4점]\n(가) $a+b+c+d=14$\n(나) $10a\\ge d$이고 $c<d^2$이다.",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "중복조합",
+    "여사건",
+    "순서쌍의 개수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

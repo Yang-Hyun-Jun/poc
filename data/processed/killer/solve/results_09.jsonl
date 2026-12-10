@@ -1,0 +1,15 @@
+{"id": "2020-9월-나형-28", "final_answer": 75, "confidence": "high", "notes": ""}
+{"id": "2023-9월-공통-15", "final_answer": 3, "confidence": "high", "notes": "a_1=-14, p=26, p+a_1=12"}
+{"id": "2026-6월-공통-14", "final_answer": 2, "confidence": "high", "notes": ""}
+{"id": "2017-9월-나형-28", "final_answer": 19, "confidence": "high", "notes": ""}
+{"id": "2020-수능-나형-28", "final_answer": 7, "confidence": "high", "notes": ""}
+{"id": "2023-수능-공통-14", "final_answer": 1, "confidence": "high", "notes": "ㄷ: (x+2)f(x) on [-1,1) strictly decreasing, infimum 3f(1) not attained"}
+{"id": "2026-6월-공통-21", "final_answer": 42, "confidence": "high", "notes": ""}
+{"id": "2017-수능-가형-20", "final_answer": 5, "confidence": "high", "notes": ""}
+{"id": "2020-6월-가형-28", "final_answer": 40, "confidence": "high", "notes": "a=4/5; numerically verified"}
+{"id": "2022-수능-미적분-30", "final_answer": 143, "confidence": "high", "notes": ""}
+{"id": "2025-9월-미적분-29", "final_answer": 57, "confidence": "high", "notes": ""}
+{"id": "2017-9월-가형-28", "final_answer": 196, "confidence": "high", "notes": ""}
+{"id": "2021-9월-가형-29", "final_answer": 168, "confidence": "high", "notes": "brute-force verified"}
+{"id": "2024-6월-확률과 통계-29", "final_answer": 25, "confidence": "high", "notes": "brute-force verified"}
+{"id": "2026-수능-확률과 통계-28", "final_answer": 2, "confidence": "high", "notes": "3/16; brute-force verified over 6^4 outcomes"}

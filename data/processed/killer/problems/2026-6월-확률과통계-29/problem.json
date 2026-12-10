@@ -1,0 +1,29 @@
+{
+  "id": "2026-6월-확률과 통계-29",
+  "year": 2026,
+  "exam": "6월",
+  "subject": "확률과 통계",
+  "number": 29,
+  "answer": 44,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2026_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2026_6월/수학영역_문제지.pdf",
+  "image": "images/2026-6월-확률과통계-29.png",
+  "page": 12,
+  "problem": "한 개의 주사위를 세 번 던져서 나오는 눈의 수를 차례로 $a$, $b$, $c$라 할 때, $a+b=8$ 또는 $b\\ge c$일 확률은 $\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.) [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "확률의 덧셈정리",
+    "경우의 수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

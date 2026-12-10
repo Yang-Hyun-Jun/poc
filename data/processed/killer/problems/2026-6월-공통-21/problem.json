@@ -1,0 +1,31 @@
+{
+  "id": "2026-6월-공통-21",
+  "year": 2026,
+  "exam": "6월",
+  "subject": "공통",
+  "number": 21,
+  "answer": 42,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2026_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2026_6월/수학영역_문제지.pdf",
+  "image": "images/2026-6월-공통-21.png",
+  "page": 8,
+  "problem": "함수 $f(x)=(x-1)(x-2)$와 최고차항의 계수가 1인 사차함수 $g(x)$가 다음 조건을 만족시킨다.\n모든 실수 $a$에 대하여 $\\lim_{x\\to a}\\frac{g(x)\\times|f(x)|}{f(x)}$의 값과 $\\lim_{x\\to a}\\frac{|g(x)-f(x)|}{g(x)}$의 값이 모두 존재한다.\n$g(-1)$의 값을 구하시오. [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "함수의 극한",
+    "극한의 존재",
+    "사차함수",
+    "절댓값 함수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2018-6월-나형-30",
+  "year": 2018,
+  "exam": "6월",
+  "subject": "나형",
+  "number": 30,
+  "answer": 243,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2018_6월/정답표_수학나형.pdf",
+  "problem_pdf": "2018_6월/문제지_수학나형.pdf",
+  "image": "images/2018-6월-나형-30.png",
+  "page": 12,
+  "problem": "최고차항의 계수가 1인 삼차함수 $f(x)$와 최고차항의 계수가 2인 이차함수 $g(x)$가 다음 조건을 만족시킨다.\n\n(가) $f(\\alpha)=g(\\alpha)$이고 $f'(\\alpha)=g'(\\alpha)=-16$인 실수 $\\alpha$가 존재한다.\n(나) $f'(\\beta)=g'(\\beta)=16$인 실수 $\\beta$가 존재한다.\n\n$g(\\beta+1)-f(\\beta+1)$의 값을 구하시오. [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "삼차함수",
+    "이차함수",
+    "미분계수",
+    "접하는 조건"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

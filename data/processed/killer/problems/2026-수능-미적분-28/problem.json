@@ -1,0 +1,37 @@
+{
+  "id": "2026-수능-미적분-28",
+  "year": 2026,
+  "exam": "수능",
+  "subject": "미적분",
+  "number": 28,
+  "answer": 5,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2026_수능/수학영역_정답표.pdf",
+  "problem_pdf": "2026_수능/수학영역_문제지.pdf",
+  "image": "images/2026-수능-미적분-28.png",
+  "page": 15,
+  "problem": "함수\n$$f(x)=\\frac{1}{2}x^2-x+\\ln(1+x)$$\n와 양수 $t$에 대하여 점 $(s, f(s))\\ (s>0)$에서 $y$축에 내린 수선의 발과 곡선 $y=f(x)$ 위의 점 $(s, f(s))$에서의 접선이 $y$축과 만나는 점 사이의 거리가 $t$가 되도록 하는 $s$의 값을 $g(t)$라 하자. $\\int_{\\frac{1}{2}}^{\\frac{27}{4}}g(t)\\,dt$의 값은? [4점]",
+  "choices": [
+    "$\\frac{161}{12}+\\ln 3$",
+    "$\\frac{40}{3}+\\ln 3$",
+    "$\\frac{53}{4}+\\ln 2$",
+    "$\\frac{79}{6}+\\ln 2$",
+    "$\\frac{157}{12}+\\ln 2$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "역함수의 적분",
+    "접선",
+    "로그함수의 미분",
+    "치환적분"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

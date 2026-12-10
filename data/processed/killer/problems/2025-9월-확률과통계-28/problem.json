@@ -1,0 +1,35 @@
+{
+  "id": "2025-9월-확률과 통계-28",
+  "year": 2025,
+  "exam": "9월",
+  "subject": "확률과 통계",
+  "number": 28,
+  "answer": 4,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2025_9월/수학영역_정답표.pdf",
+  "problem_pdf": "2025_9월/수학영역_문제지.pdf",
+  "image": "images/2025-9월-확률과통계-28.png",
+  "page": 11,
+  "problem": "집합 $X=\\{1, 2, 3, 4\\}$에 대하여 $f:X\\to X$인 모든 함수 $f$ 중에서 임의로 하나를 선택하는 시행을 한다. 이 시행에서 선택한 함수 $f$가 다음 조건을 만족시킬 때, $f(4)$가 짝수일 확률은? [4점]\n\n$a\\in X$, $b\\in X$에 대하여\n$a$가 $b$의 약수이면 $f(a)$는 $f(b)$의 약수이다.",
+  "choices": [
+    "$\\dfrac{9}{19}$",
+    "$\\dfrac{8}{15}$",
+    "$\\dfrac{3}{5}$",
+    "$\\dfrac{27}{40}$",
+    "$\\dfrac{19}{25}$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "조건부확률",
+    "함수의 개수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

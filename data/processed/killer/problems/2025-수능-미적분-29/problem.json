@@ -1,0 +1,31 @@
+{
+  "id": "2025-수능-미적분-29",
+  "year": 2025,
+  "exam": "수능",
+  "subject": "미적분",
+  "number": 29,
+  "answer": 25,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2025_수능/수학영역_정답표.pdf",
+  "problem_pdf": "2025_수능/수학영역_문제지_홀수형.pdf",
+  "image": "images/2025-수능-미적분-29.png",
+  "page": 16,
+  "problem": "등비수열 $\\{a_n\\}$이\n$$\\sum_{n=1}^{\\infty}(|a_n|+a_n)=\\frac{40}{3},\\quad \\sum_{n=1}^{\\infty}(|a_n|-a_n)=\\frac{20}{3}$$\n을 만족시킨다. 부등식\n$$\\lim_{n\\to\\infty}\\sum_{k=1}^{2n}\\left((-1)^{\\frac{k(k+1)}{2}}\\times a_{m+k}\\right)>\\frac{1}{700}$$\n을 만족시키는 모든 자연수 $m$의 값의 합을 구하시오. [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "등비급수",
+    "급수의 수렴",
+    "절댓값",
+    "부호 규칙"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

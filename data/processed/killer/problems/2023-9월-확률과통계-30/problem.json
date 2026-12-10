@@ -1,0 +1,30 @@
+{
+  "id": "2023-9월-확률과 통계-30",
+  "year": 2023,
+  "exam": "9월",
+  "subject": "확률과 통계",
+  "number": 30,
+  "answer": 260,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2023_9월/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2023_9월/2교시_수학영역_문제지.pdf",
+  "image": "images/2023-9월-확률과통계-30.png",
+  "page": 12,
+  "problem": "집합 $X=\\{1, 2, 3, 4, 5\\}$와 함수 $f:X\\to X$에 대하여 함수 $f$의 치역을 $A$, 합성함수 $f\\circ f$의 치역을 $B$라 할 때, 다음 조건을 만족시키는 함수 $f$의 개수를 구하시오. [4점]\n\n(가) $n(A)\\le 3$\n(나) $n(A)=n(B)$\n(다) 집합 $X$의 모든 원소 $x$에 대하여 $f(x)\\ne x$이다.",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "확률과통계",
+  "topics": [
+    "함수의 개수",
+    "합성함수",
+    "경우의 수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

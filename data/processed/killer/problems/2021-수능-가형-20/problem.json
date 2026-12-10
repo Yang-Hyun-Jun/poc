@@ -1,0 +1,36 @@
+{
+  "id": "2021-수능-가형-20",
+  "year": 2021,
+  "exam": "수능",
+  "subject": "가형",
+  "number": 20,
+  "answer": 5,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2021_수능/2교시_수학영역_정답표.pdf",
+  "problem_pdf": "2021_수능/2교시_수학영역/2교시_수학영역_가형_홀.pdf",
+  "image": "images/2021-수능-가형-20.png",
+  "page": 8,
+  "problem": "함수 $f(x)=\\pi\\sin 2\\pi x$에 대하여 정의역이 실수 전체의 집합이고 치역이 집합 $\\{0,\\ 1\\}$인 함수 $g(x)$와 자연수 $n$이 다음 조건을 만족시킬 때, $n$의 값은? [4점]\n함수 $h(x)=f(nx)g(x)$는 실수 전체의 집합에서 연속이고\n$$\\int_{-1}^{1}h(x)\\,dx=2,\\quad \\int_{-1}^{1}xh(x)\\,dx=-\\frac{1}{32}$$\n이다.",
+  "choices": [
+    "$8$",
+    "$10$",
+    "$12$",
+    "$14$",
+    "$16$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "삼각함수의 적분",
+    "부분적분",
+    "함수의 연속"
+  ],
+  "ocr_confidence": "high",
+  "notes": "조건은 상자 안에 제시됨",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

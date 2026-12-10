@@ -1,0 +1,30 @@
+{
+  "id": "2027-수능-공통-22",
+  "year": 2027,
+  "exam": "수능",
+  "subject": "공통",
+  "number": 22,
+  "answer": 98,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2027_수능/수학영역_정답표.pdf",
+  "problem_pdf": "2027_수능/수학영역_문제지.pdf",
+  "image": "images/2027-수능-공통-22.png",
+  "page": 8,
+  "problem": "모든 항이 양수인 수열 $\\{a_{n}\\}$이 있다. 모든 자연수 $n$에 대하여\n$$a_{n}=a_{n+6}=a_{n+9}$$\n이고, 다음 조건이 성립한다.\n(가) $3a_{5}+2a_{6}+3a_{10}=11$\n(나) $\\sum_{k=1}^{20}a_{k}=26$, $\\sum_{k=1}^{35}\\log_{2}a_{k}=-10$\n$\\sum_{k=1}^{40}\\frac{1}{a_{k}a_{k+1}}$의 값을 구하시오. [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "주기수열",
+    "시그마",
+    "로그의 성질"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

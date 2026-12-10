@@ -1,0 +1,31 @@
+{
+  "id": "2017-6월-가형-29",
+  "year": 2017,
+  "exam": "6월",
+  "subject": "가형",
+  "number": 29,
+  "answer": 15,
+  "type": "short",
+  "score": 4,
+  "answer_src": "2017_6월/02_정답표_수학.pdf",
+  "problem_pdf": "2017_6월/수학_가형 문제지.pdf",
+  "image": "images/2017-6월-가형-29.png",
+  "page": 12,
+  "problem": "양의 실수 전체의 집합에서 이계도함수를 갖는 함수 $f(t)$에 대하여 좌표평면 위를 움직이는 점 P의 시각 $t\\ (t \\ge 1)$에서의 위치 $(x,\\ y)$가\n$$\\begin{cases} x = 2\\ln t \\\\ y = f(t) \\end{cases}$$\n이다. 점 P가 점 $(0,\\ f(1))$로부터 움직인 거리가 $s$가 될 때 시각 $t$는 $t = \\frac{s + \\sqrt{s^2+4}}{2}$이고, $t=2$일 때 점 P의 속도는 $\\left(1,\\ \\frac{3}{4}\\right)$이다. 시각 $t=2$일 때 점 P의 가속도를 $\\left(-\\frac{1}{2},\\ a\\right)$라 할 때, $60a$의 값을 구하시오. [4점]",
+  "choices": null,
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "평면 운동",
+    "속도와 가속도",
+    "움직인 거리",
+    "로그함수의 미분"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

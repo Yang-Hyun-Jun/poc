@@ -1,0 +1,37 @@
+{
+  "id": "2025-9월-공통-13",
+  "year": 2025,
+  "exam": "9월",
+  "subject": "공통",
+  "number": 13,
+  "answer": 4,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2025_9월/수학영역_정답표.pdf",
+  "problem_pdf": "2025_9월/수학영역_문제지.pdf",
+  "image": "images/2025-9월-공통-13.png",
+  "page": 5,
+  "problem": "함수\n$$f(x)=\\begin{cases} -x^2-2x+6 & (x<0) \\\\ -x^2+2x+6 & (x \\ge 0) \\end{cases}$$\n의 그래프가 $x$축과 만나는 서로 다른 두 점을 $\\mathrm{P}$, $\\mathrm{Q}$라 하고, 상수 $k\\ (k>4)$에 대하여 직선 $x=k$가 $x$축과 만나는 점을 $\\mathrm{R}$이라 하자. 곡선 $y=f(x)$와 선분 $\\mathrm{PQ}$로 둘러싸인 부분의 넓이를 $A$, 곡선 $y=f(x)$와 직선 $x=k$ 및 선분 $\\mathrm{QR}$로 둘러싸인 부분의 넓이를 $B$라 하자. $A=2B$일 때, $k$의 값은? (단, 점 $\\mathrm{P}$의 $x$좌표는 음수이다.) [4점]",
+  "choices": [
+    "$\\frac{9}{2}$",
+    "$5$",
+    "$\\frac{11}{2}$",
+    "$6$",
+    "$\\frac{13}{2}$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "정적분의 활용",
+    "넓이",
+    "구간별 함수",
+    "이차함수"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

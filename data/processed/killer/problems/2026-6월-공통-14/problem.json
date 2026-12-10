@@ -1,0 +1,37 @@
+{
+  "id": "2026-6월-공통-14",
+  "year": 2026,
+  "exam": "6월",
+  "subject": "공통",
+  "number": 14,
+  "answer": 2,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2026_6월/수학영역_정답표.pdf",
+  "problem_pdf": "2026_6월/수학영역_문제지.pdf",
+  "image": "images/2026-6월-공통-14.png",
+  "page": 5,
+  "problem": "$\\overline{\\mathrm{AB}}=2\\sqrt{7}$인 삼각형 $\\mathrm{ABC}$에서 선분 $\\mathrm{BC}$의 중점을 $\\mathrm{P}$, 선분 $\\mathrm{BC}$를 $5:1$로 내분하는 점을 $\\mathrm{Q}$라 하자.\n\n$$\\overline{\\mathrm{AQ}}=3\\sqrt{2},\\ \\sin(\\angle \\mathrm{QAP}):\\sin(\\angle \\mathrm{APQ})=\\sqrt{2}:3$$\n\n일 때, 삼각형 $\\mathrm{ABC}$의 외접원의 넓이는? [4점]",
+  "choices": [
+    "$\\frac{85}{9}\\pi$",
+    "$\\frac{88}{9}\\pi$",
+    "$\\frac{91}{9}\\pi$",
+    "$\\frac{94}{9}\\pi$",
+    "$\\frac{97}{9}\\pi$"
+  ],
+  "has_figure": true,
+  "figure_description": "삼각형 ABC: A가 위쪽 꼭짓점, B가 왼쪽 아래, C가 오른쪽 아래, 밑변 BC는 수평. 밑변 BC 위에 왼쪽부터 P(BC의 중점), Q(BC를 5:1로 내분하는 점, C에 가까움)가 있고, 선분 AP와 AQ가 그어져 있다.",
+  "unit": "대수",
+  "topics": [
+    "사인법칙",
+    "코사인법칙",
+    "외접원",
+    "내분점"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

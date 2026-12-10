@@ -1,0 +1,604 @@
+[
+ {
+  "year": 2017,
+  "exam": "수능",
+  "title": "5008711 2017 수학 문제 및 정답 2016-11-19 569546 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2017_수능/수학 영역.zip",
+  "boardSeq": "5008711"
+ },
+ {
+  "year": 2017,
+  "exam": "수능",
+  "title": "5008711 2017 수학 문제 및 정답 2016-11-19 569546 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2017_수능/정답표_수학.pdf",
+  "boardSeq": "5008711"
+ },
+ {
+  "year": 2017,
+  "exam": "6월",
+  "title": "5005810 2017 6월 수학 모의평가 문제 및 정답 2016-06-02 &nbsp; &nbsp; &nbsp; 105034",
+  "file": "data/raw/kice/2017_6월/수학_가형 문제지.pdf",
+  "boardSeq": "5005810"
+ },
+ {
+  "year": 2017,
+  "exam": "6월",
+  "title": "5005810 2017 6월 수학 모의평가 문제 및 정답 2016-06-02 &nbsp; &nbsp; &nbsp; 105034",
+  "file": "data/raw/kice/2017_6월/수학_나형 문제지.pdf",
+  "boardSeq": "5005810"
+ },
+ {
+  "year": 2017,
+  "exam": "6월",
+  "title": "5005810 2017 6월 수학 모의평가 문제 및 정답 2016-06-02 &nbsp; &nbsp; &nbsp; 105034",
+  "file": "data/raw/kice/2017_6월/02_정답표_수학.pdf",
+  "boardSeq": "5005810"
+ },
+ {
+  "year": 2017,
+  "exam": "9월",
+  "title": "5007014 2017 9월 수학 모의평가 문제 및 정답 2016-09-01 &nbsp; &nbsp; &nbsp; &nbsp; 124330",
+  "file": "data/raw/kice/2017_9월/수학_가형 문제지.pdf",
+  "boardSeq": "5007014"
+ },
+ {
+  "year": 2017,
+  "exam": "9월",
+  "title": "5007014 2017 9월 수학 모의평가 문제 및 정답 2016-09-01 &nbsp; &nbsp; &nbsp; &nbsp; 124330",
+  "file": "data/raw/kice/2017_9월/수학_나형 문제지.pdf",
+  "boardSeq": "5007014"
+ },
+ {
+  "year": 2017,
+  "exam": "9월",
+  "title": "5007014 2017 9월 수학 모의평가 문제 및 정답 2016-09-01 &nbsp; &nbsp; &nbsp; &nbsp; 124330",
+  "file": "data/raw/kice/2017_9월/정답표_수학_가형.pdf",
+  "boardSeq": "5007014"
+ },
+ {
+  "year": 2017,
+  "exam": "9월",
+  "title": "5007014 2017 9월 수학 모의평가 문제 및 정답 2016-09-01 &nbsp; &nbsp; &nbsp; &nbsp; 124330",
+  "file": "data/raw/kice/2017_9월/정답표_수학_나형.pdf",
+  "boardSeq": "5007014"
+ },
+ {
+  "year": 2018,
+  "exam": "수능",
+  "title": "5019794 2018 수학 문제 및 정답 2017-11-24 264851 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2018_수능/수학.zip",
+  "boardSeq": "5019794"
+ },
+ {
+  "year": 2018,
+  "exam": "수능",
+  "title": "5019794 2018 수학 문제 및 정답 2017-11-24 264851 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2018_수능/정답표_수학.pdf",
+  "boardSeq": "5019794"
+ },
+ {
+  "year": 2018,
+  "exam": "6월",
+  "title": "5013301 2018 6월 수학 모의평가 문제 및 정답 2017-06-02 &nbsp; &nbsp; &nbsp; &nbsp; 91346",
+  "file": "data/raw/kice/2018_6월/문제지_수학가형.pdf",
+  "boardSeq": "5013301"
+ },
+ {
+  "year": 2018,
+  "exam": "6월",
+  "title": "5013301 2018 6월 수학 모의평가 문제 및 정답 2017-06-02 &nbsp; &nbsp; &nbsp; &nbsp; 91346",
+  "file": "data/raw/kice/2018_6월/문제지_수학나형.pdf",
+  "boardSeq": "5013301"
+ },
+ {
+  "year": 2018,
+  "exam": "6월",
+  "title": "5013301 2018 6월 수학 모의평가 문제 및 정답 2017-06-02 &nbsp; &nbsp; &nbsp; &nbsp; 91346",
+  "file": "data/raw/kice/2018_6월/정답표_수학가형.pdf",
+  "boardSeq": "5013301"
+ },
+ {
+  "year": 2018,
+  "exam": "6월",
+  "title": "5013301 2018 6월 수학 모의평가 문제 및 정답 2017-06-02 &nbsp; &nbsp; &nbsp; &nbsp; 91346",
+  "file": "data/raw/kice/2018_6월/정답표_수학나형.pdf",
+  "boardSeq": "5013301"
+ },
+ {
+  "year": 2018,
+  "exam": "9월",
+  "title": "5014607 2018 9월 수학 모의평가 문제 및 정답 2017-09-07 &nbsp; &nbsp; &nbsp; &nbsp; 82550",
+  "file": "data/raw/kice/2018_9월/수학(가형)_문제지.pdf",
+  "boardSeq": "5014607"
+ },
+ {
+  "year": 2018,
+  "exam": "9월",
+  "title": "5014607 2018 9월 수학 모의평가 문제 및 정답 2017-09-07 &nbsp; &nbsp; &nbsp; &nbsp; 82550",
+  "file": "data/raw/kice/2018_9월/수학(가형)_정답표.pdf",
+  "boardSeq": "5014607"
+ },
+ {
+  "year": 2018,
+  "exam": "9월",
+  "title": "5014607 2018 9월 수학 모의평가 문제 및 정답 2017-09-07 &nbsp; &nbsp; &nbsp; &nbsp; 82550",
+  "file": "data/raw/kice/2018_9월/수학(나형)_답안지.pdf",
+  "boardSeq": "5014607"
+ },
+ {
+  "year": 2018,
+  "exam": "9월",
+  "title": "5014607 2018 9월 수학 모의평가 문제 및 정답 2017-09-07 &nbsp; &nbsp; &nbsp; &nbsp; 82550",
+  "file": "data/raw/kice/2018_9월/수학(나형)_문제지.pdf",
+  "boardSeq": "5014607"
+ },
+ {
+  "year": 2019,
+  "exam": "수능",
+  "title": "5031123 2019 수학 문제 및 정답 2018-11-16 258289 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2019_수능/수학영역.zip",
+  "boardSeq": "5031123"
+ },
+ {
+  "year": 2019,
+  "exam": "수능",
+  "title": "5031123 2019 수학 문제 및 정답 2018-11-16 258289 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2019_수능/수학영역_정답표.pdf",
+  "boardSeq": "5031123"
+ },
+ {
+  "year": 2019,
+  "exam": "6월",
+  "title": "5023284 2019 6월 수학 모의평가 문제 및 정답 2018-06-08 &nbsp; &nbsp; &nbsp; &nbsp; 80626",
+  "file": "data/raw/kice/2019_6월/2교시_수학가형_문제지.pdf",
+  "boardSeq": "5023284"
+ },
+ {
+  "year": 2019,
+  "exam": "6월",
+  "title": "5023284 2019 6월 수학 모의평가 문제 및 정답 2018-06-08 &nbsp; &nbsp; &nbsp; &nbsp; 80626",
+  "file": "data/raw/kice/2019_6월/2교시_수학가형_정답표.pdf",
+  "boardSeq": "5023284"
+ },
+ {
+  "year": 2019,
+  "exam": "6월",
+  "title": "5023284 2019 6월 수학 모의평가 문제 및 정답 2018-06-08 &nbsp; &nbsp; &nbsp; &nbsp; 80626",
+  "file": "data/raw/kice/2019_6월/2교시_수학나형_문제지.pdf",
+  "boardSeq": "5023284"
+ },
+ {
+  "year": 2019,
+  "exam": "6월",
+  "title": "5023284 2019 6월 수학 모의평가 문제 및 정답 2018-06-08 &nbsp; &nbsp; &nbsp; &nbsp; 80626",
+  "file": "data/raw/kice/2019_6월/2교시_수학나형_정답표.pdf",
+  "boardSeq": "5023284"
+ },
+ {
+  "year": 2019,
+  "exam": "9월",
+  "title": "5024245 2019 9월 수학 모의평가 문제 및 정답 2018-09-06 &nbsp; &nbsp; &nbsp; &nbsp; 75265",
+  "file": "data/raw/kice/2019_9월/2교시_수학가형_문제지.pdf",
+  "boardSeq": "5024245"
+ },
+ {
+  "year": 2019,
+  "exam": "9월",
+  "title": "5024245 2019 9월 수학 모의평가 문제 및 정답 2018-09-06 &nbsp; &nbsp; &nbsp; &nbsp; 75265",
+  "file": "data/raw/kice/2019_9월/2교시_수학가형_정답표.pdf",
+  "boardSeq": "5024245"
+ },
+ {
+  "year": 2019,
+  "exam": "9월",
+  "title": "5024245 2019 9월 수학 모의평가 문제 및 정답 2018-09-06 &nbsp; &nbsp; &nbsp; &nbsp; 75265",
+  "file": "data/raw/kice/2019_9월/2교시_수학나형_문제지.pdf",
+  "boardSeq": "5024245"
+ },
+ {
+  "year": 2019,
+  "exam": "9월",
+  "title": "5024245 2019 9월 수학 모의평가 문제 및 정답 2018-09-06 &nbsp; &nbsp; &nbsp; &nbsp; 75265",
+  "file": "data/raw/kice/2019_9월/2교시_수학나형_정답표.pdf",
+  "boardSeq": "5024245"
+ },
+ {
+  "year": 2020,
+  "exam": "수능",
+  "title": "5045860 2020 수학 문제 및 정답 2019-11-15 340032 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2020_수능/수학.zip",
+  "boardSeq": "5045860"
+ },
+ {
+  "year": 2020,
+  "exam": "수능",
+  "title": "5045860 2020 수학 문제 및 정답 2019-11-15 340032 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2020_수능/수학_정답표.pdf",
+  "boardSeq": "5045860"
+ },
+ {
+  "year": 2020,
+  "exam": "6월",
+  "title": "5037374 2020 6월 수학 모의평가 문제 및 정답 2019-06-05 &nbsp; &nbsp; &nbsp; &nbsp; 70491",
+  "file": "data/raw/kice/2020_6월/2교시_수학_가형_문제지.pdf",
+  "boardSeq": "5037374"
+ },
+ {
+  "year": 2020,
+  "exam": "6월",
+  "title": "5037374 2020 6월 수학 모의평가 문제 및 정답 2019-06-05 &nbsp; &nbsp; &nbsp; &nbsp; 70491",
+  "file": "data/raw/kice/2020_6월/2교시_수학_가형_정답표.pdf",
+  "boardSeq": "5037374"
+ },
+ {
+  "year": 2020,
+  "exam": "6월",
+  "title": "5037374 2020 6월 수학 모의평가 문제 및 정답 2019-06-05 &nbsp; &nbsp; &nbsp; &nbsp; 70491",
+  "file": "data/raw/kice/2020_6월/2교시_수학_나형_문제지.pdf",
+  "boardSeq": "5037374"
+ },
+ {
+  "year": 2020,
+  "exam": "6월",
+  "title": "5037374 2020 6월 수학 모의평가 문제 및 정답 2019-06-05 &nbsp; &nbsp; &nbsp; &nbsp; 70491",
+  "file": "data/raw/kice/2020_6월/2교시_수학_나형_정답표.pdf",
+  "boardSeq": "5037374"
+ },
+ {
+  "year": 2020,
+  "exam": "9월",
+  "title": "5038443 2020 9월 수학 모의평가 문제 및 정답 2019-09-05 &nbsp; &nbsp; &nbsp; &nbsp; 66174",
+  "file": "data/raw/kice/2020_9월/2교시_수학_가형_문제지.pdf",
+  "boardSeq": "5038443"
+ },
+ {
+  "year": 2020,
+  "exam": "9월",
+  "title": "5038443 2020 9월 수학 모의평가 문제 및 정답 2019-09-05 &nbsp; &nbsp; &nbsp; &nbsp; 66174",
+  "file": "data/raw/kice/2020_9월/2교시_수학_가형_정답표.pdf",
+  "boardSeq": "5038443"
+ },
+ {
+  "year": 2020,
+  "exam": "9월",
+  "title": "5038443 2020 9월 수학 모의평가 문제 및 정답 2019-09-05 &nbsp; &nbsp; &nbsp; &nbsp; 66174",
+  "file": "data/raw/kice/2020_9월/2교시_수학_나형_문제지.pdf",
+  "boardSeq": "5038443"
+ },
+ {
+  "year": 2020,
+  "exam": "9월",
+  "title": "5038443 2020 9월 수학 모의평가 문제 및 정답 2019-09-05 &nbsp; &nbsp; &nbsp; &nbsp; 66174",
+  "file": "data/raw/kice/2020_9월/2교시_수학_나형_정답표.pdf",
+  "boardSeq": "5038443"
+ },
+ {
+  "year": 2021,
+  "exam": "수능",
+  "title": "5061634 2021 수학 문제 및 정답 2020-12-04 213624 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2021_수능/2교시_수학영역.zip",
+  "boardSeq": "5061634"
+ },
+ {
+  "year": 2021,
+  "exam": "수능",
+  "title": "5061634 2021 수학 문제 및 정답 2020-12-04 213624 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2021_수능/2교시_수학영역_정답표.pdf",
+  "boardSeq": "5061634"
+ },
+ {
+  "year": 2021,
+  "exam": "6월",
+  "title": "5049917 2021 6월 수학 모의평가 문제 및 정답 2020-06-19 &nbsp; &nbsp; &nbsp; &nbsp; 82347",
+  "file": "data/raw/kice/2021_6월/2교시_수학_가형_문제지.pdf",
+  "boardSeq": "5049917"
+ },
+ {
+  "year": 2021,
+  "exam": "6월",
+  "title": "5049917 2021 6월 수학 모의평가 문제 및 정답 2020-06-19 &nbsp; &nbsp; &nbsp; &nbsp; 82347",
+  "file": "data/raw/kice/2021_6월/2교시_수학_가형_정답표.pdf",
+  "boardSeq": "5049917"
+ },
+ {
+  "year": 2021,
+  "exam": "6월",
+  "title": "5049917 2021 6월 수학 모의평가 문제 및 정답 2020-06-19 &nbsp; &nbsp; &nbsp; &nbsp; 82347",
+  "file": "data/raw/kice/2021_6월/2교시_수학_나형_문제지.pdf",
+  "boardSeq": "5049917"
+ },
+ {
+  "year": 2021,
+  "exam": "6월",
+  "title": "5049917 2021 6월 수학 모의평가 문제 및 정답 2020-06-19 &nbsp; &nbsp; &nbsp; &nbsp; 82347",
+  "file": "data/raw/kice/2021_6월/2교시_수학_나형_정답표.pdf",
+  "boardSeq": "5049917"
+ },
+ {
+  "year": 2021,
+  "exam": "9월",
+  "title": "5050887 2021 9월 수학 모의평가 문제 및 정답 2020-09-17 &nbsp; &nbsp; &nbsp; &nbsp; 85890",
+  "file": "data/raw/kice/2021_9월/2교시_수학_가형_문제지.pdf",
+  "boardSeq": "5050887"
+ },
+ {
+  "year": 2021,
+  "exam": "9월",
+  "title": "5050887 2021 9월 수학 모의평가 문제 및 정답 2020-09-17 &nbsp; &nbsp; &nbsp; &nbsp; 85890",
+  "file": "data/raw/kice/2021_9월/2교시_수학_가형_정답표.pdf",
+  "boardSeq": "5050887"
+ },
+ {
+  "year": 2021,
+  "exam": "9월",
+  "title": "5050887 2021 9월 수학 모의평가 문제 및 정답 2020-09-17 &nbsp; &nbsp; &nbsp; &nbsp; 85890",
+  "file": "data/raw/kice/2021_9월/2교시_수학_나형_문제지.pdf",
+  "boardSeq": "5050887"
+ },
+ {
+  "year": 2021,
+  "exam": "9월",
+  "title": "5050887 2021 9월 수학 모의평가 문제 및 정답 2020-09-17 &nbsp; &nbsp; &nbsp; &nbsp; 85890",
+  "file": "data/raw/kice/2021_9월/2교시_수학_나형_정답표.pdf",
+  "boardSeq": "5050887"
+ },
+ {
+  "year": 2022,
+  "exam": "수능",
+  "title": "5070165 2022 수학 문제 및 정답 2021-11-22 295218 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2022_수능/2교시_수학영역_문제지.zip",
+  "boardSeq": "5070165"
+ },
+ {
+  "year": 2022,
+  "exam": "수능",
+  "title": "5070165 2022 수학 문제 및 정답 2021-11-22 295218 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2022_수능/2교시_수학영역_정답표.pdf",
+  "boardSeq": "5070165"
+ },
+ {
+  "year": 2022,
+  "exam": "6월",
+  "title": "5063573 2022 6월 수학 모의평가 문제 및 정답 2021-06-03 &nbsp; &nbsp; 148982",
+  "file": "data/raw/kice/2022_6월/2교시_수학영역_문제지.pdf",
+  "boardSeq": "5063573"
+ },
+ {
+  "year": 2022,
+  "exam": "6월",
+  "title": "5063573 2022 6월 수학 모의평가 문제 및 정답 2021-06-03 &nbsp; &nbsp; 148982",
+  "file": "data/raw/kice/2022_6월/2교시_수학영역_정답표.pdf",
+  "boardSeq": "5063573"
+ },
+ {
+  "year": 2022,
+  "exam": "9월",
+  "title": "5064694 2022 9월 수학 모의평가 문제 및 정답 2021-09-03 &nbsp; &nbsp; 128980",
+  "file": "data/raw/kice/2022_9월/2교시_수학영역_문제지.pdf",
+  "boardSeq": "5064694"
+ },
+ {
+  "year": 2022,
+  "exam": "9월",
+  "title": "5064694 2022 9월 수학 모의평가 문제 및 정답 2021-09-03 &nbsp; &nbsp; 128980",
+  "file": "data/raw/kice/2022_9월/2교시_수학영역_정답표.pdf",
+  "boardSeq": "5064694"
+ },
+ {
+  "year": 2023,
+  "exam": "수능",
+  "title": "5080828 2023 수학 문제 및 정답 2022-11-21 260940 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2023_수능/2교시_수학영역_문제지.pdf",
+  "boardSeq": "5080828"
+ },
+ {
+  "year": 2023,
+  "exam": "수능",
+  "title": "5080828 2023 수학 문제 및 정답 2022-11-21 260940 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2023_수능/2교시_수학영역_정답표.pdf",
+  "boardSeq": "5080828"
+ },
+ {
+  "year": 2023,
+  "exam": "6월",
+  "title": "5076593 2023 6월 수학 모의평가 문제 및 정답 2022-06-10 &nbsp; &nbsp; 91652",
+  "file": "data/raw/kice/2023_6월/2교시_수학영역_문제지.pdf",
+  "boardSeq": "5076593"
+ },
+ {
+  "year": 2023,
+  "exam": "6월",
+  "title": "5076593 2023 6월 수학 모의평가 문제 및 정답 2022-06-10 &nbsp; &nbsp; 91652",
+  "file": "data/raw/kice/2023_6월/2교시_수학영역_정답표.pdf",
+  "boardSeq": "5076593"
+ },
+ {
+  "year": 2023,
+  "exam": "9월",
+  "title": "5077482 2023 9월 수학 모의평가 문제 및 정답 2022-09-02 &nbsp; &nbsp; 86010",
+  "file": "data/raw/kice/2023_9월/2교시_수학영역_문제지.pdf",
+  "boardSeq": "5077482"
+ },
+ {
+  "year": 2023,
+  "exam": "9월",
+  "title": "5077482 2023 9월 수학 모의평가 문제 및 정답 2022-09-02 &nbsp; &nbsp; 86010",
+  "file": "data/raw/kice/2023_9월/2교시_수학영역_정답표.pdf",
+  "boardSeq": "5077482"
+ },
+ {
+  "year": 2024,
+  "exam": "수능",
+  "title": "5086092 2024 수학 문제 및 정답 2023-11-20 323288 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2024_수능/수학영역_문제지.pdf",
+  "boardSeq": "5086092"
+ },
+ {
+  "year": 2024,
+  "exam": "수능",
+  "title": "5086092 2024 수학 문제 및 정답 2023-11-20 323288 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2024_수능/수학영역_정답표.pdf",
+  "boardSeq": "5086092"
+ },
+ {
+  "year": 2024,
+  "exam": "6월",
+  "title": "5084522 2024 6월 수학 모의평가 문제 및 정답 2023-06-02 &nbsp; &nbsp; 65265",
+  "file": "data/raw/kice/2024_6월/수학영역_문제지.pdf",
+  "boardSeq": "5084522"
+ },
+ {
+  "year": 2024,
+  "exam": "6월",
+  "title": "5084522 2024 6월 수학 모의평가 문제 및 정답 2023-06-02 &nbsp; &nbsp; 65265",
+  "file": "data/raw/kice/2024_6월/수학영역_정답표.pdf",
+  "boardSeq": "5084522"
+ },
+ {
+  "year": 2024,
+  "exam": "9월",
+  "title": "5085156 2024 9월 수학 모의평가 문제 및 정답 2023-09-08 &nbsp; &nbsp; 66202",
+  "file": "data/raw/kice/2024_9월/수학영역_문제지.pdf",
+  "boardSeq": "5085156"
+ },
+ {
+  "year": 2024,
+  "exam": "9월",
+  "title": "5085156 2024 9월 수학 모의평가 문제 및 정답 2023-09-08 &nbsp; &nbsp; 66202",
+  "file": "data/raw/kice/2024_9월/수학영역_정답표.pdf",
+  "boardSeq": "5085156"
+ },
+ {
+  "year": 2025,
+  "exam": "수능",
+  "title": "5089363 2025 수학 문제 및 정답 2024-11-18 286162 &nbsp; &nbsp; &nbsp;",
+  "file": "data/raw/kice/2025_수능/수학영역_문제지_홀수형.pdf",
+  "boardSeq": "5089363"
+ },
+ {
+  "year": 2025,
+  "exam": "수능",
+  "title": "5089363 2025 수학 문제 및 정답 2024-11-18 286162 &nbsp; &nbsp; &nbsp;",
+  "file": "data/raw/kice/2025_수능/수학영역_문제지_짝수형.pdf",
+  "boardSeq": "5089363"
+ },
+ {
+  "year": 2025,
+  "exam": "수능",
+  "title": "5089363 2025 수학 문제 및 정답 2024-11-18 286162 &nbsp; &nbsp; &nbsp;",
+  "file": "data/raw/kice/2025_수능/수학영역_정답표.pdf",
+  "boardSeq": "5089363"
+ },
+ {
+  "year": 2025,
+  "exam": "6월",
+  "title": "5086962 2025 6월 수학 문제 및 정답 2024-06-07 &nbsp; &nbsp; 53486",
+  "file": "data/raw/kice/2025_6월/수학영역_문제지.pdf",
+  "boardSeq": "5086962"
+ },
+ {
+  "year": 2025,
+  "exam": "6월",
+  "title": "5086962 2025 6월 수학 문제 및 정답 2024-06-07 &nbsp; &nbsp; 53486",
+  "file": "data/raw/kice/2025_6월/수학영역_정답표.pdf",
+  "boardSeq": "5086962"
+ },
+ {
+  "year": 2025,
+  "exam": "9월",
+  "title": "5087696 2025 9월 수학 문제 및 정답 2024-09-06 &nbsp; &nbsp; 46387",
+  "file": "data/raw/kice/2025_9월/수학영역_문제지.pdf",
+  "boardSeq": "5087696"
+ },
+ {
+  "year": 2025,
+  "exam": "9월",
+  "title": "5087696 2025 9월 수학 문제 및 정답 2024-09-06 &nbsp; &nbsp; 46387",
+  "file": "data/raw/kice/2025_9월/수학영역_정답표.pdf",
+  "boardSeq": "5087696"
+ },
+ {
+  "year": 2026,
+  "exam": "수능",
+  "title": "5093800 2026 수학 문제 및 정답 2025-11-17 231067 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2026_수능/수학영역_문제지.pdf",
+  "boardSeq": "5093800"
+ },
+ {
+  "year": 2026,
+  "exam": "수능",
+  "title": "5093800 2026 수학 문제 및 정답 2025-11-17 231067 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2026_수능/수학영역_정답표.pdf",
+  "boardSeq": "5093800"
+ },
+ {
+  "year": 2026,
+  "exam": "6월",
+  "title": "5090183 2026 6월 수학 문제 및 정답 2025-06-07 &nbsp; &nbsp; 40854",
+  "file": "data/raw/kice/2026_6월/수학영역_문제지.pdf",
+  "boardSeq": "5090183"
+ },
+ {
+  "year": 2026,
+  "exam": "6월",
+  "title": "5090183 2026 6월 수학 문제 및 정답 2025-06-07 &nbsp; &nbsp; 40854",
+  "file": "data/raw/kice/2026_6월/수학영역_정답표.pdf",
+  "boardSeq": "5090183"
+ },
+ {
+  "year": 2026,
+  "exam": "9월",
+  "title": "5091404 2026 9월 수학 문제 및 정답 2025-09-06 &nbsp; &nbsp; 41755",
+  "file": "data/raw/kice/2026_9월/수학영역_문제지.pdf",
+  "boardSeq": "5091404"
+ },
+ {
+  "year": 2026,
+  "exam": "9월",
+  "title": "5091404 2026 9월 수학 문제 및 정답 2025-09-06 &nbsp; &nbsp; 41755",
+  "file": "data/raw/kice/2026_9월/수학영역_정답표.pdf",
+  "boardSeq": "5091404"
+ },
+ {
+  "year": 2027,
+  "exam": "수능",
+  "title": "5101282 2027 수학 문제 및 정답 2026-11-24 17057 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2027_수능/수학영역_문제지.pdf",
+  "boardSeq": "5101282"
+ },
+ {
+  "year": 2027,
+  "exam": "수능",
+  "title": "5101282 2027 수학 문제 및 정답 2026-11-24 17057 &nbsp; &nbsp;",
+  "file": "data/raw/kice/2027_수능/수학영역_정답표.pdf",
+  "boardSeq": "5101282"
+ },
+ {
+  "year": 2027,
+  "exam": "6월",
+  "title": "5095397 2027 6월 수학 문제 및 정답 2026-06-07 &nbsp; &nbsp; 23551",
+  "file": "data/raw/kice/2027_6월/수학영역_문제지.pdf",
+  "boardSeq": "5095397"
+ },
+ {
+  "year": 2027,
+  "exam": "6월",
+  "title": "5095397 2027 6월 수학 문제 및 정답 2026-06-07 &nbsp; &nbsp; 23551",
+  "file": "data/raw/kice/2027_6월/수학영역_정답표.pdf",
+  "boardSeq": "5095397"
+ },
+ {
+  "year": 2027,
+  "exam": "9월",
+  "title": "5096542 2027 9월 수학 문제 및 정답 2026-09-05 &nbsp; &nbsp; 12877",
+  "file": "data/raw/kice/2027_9월/수학영역_문제지.pdf",
+  "boardSeq": "5096542"
+ },
+ {
+  "year": 2027,
+  "exam": "9월",
+  "title": "5096542 2027 9월 수학 문제 및 정답 2026-09-05 &nbsp; &nbsp; 12877",
+  "file": "data/raw/kice/2027_9월/수학영역_정답표.pdf",
+  "boardSeq": "5096542"
+ }
+]

@@ -1,0 +1,36 @@
+{
+  "id": "2017-수능-가형-21",
+  "year": 2017,
+  "exam": "수능",
+  "subject": "가형",
+  "number": 21,
+  "answer": 4,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2017_수능/정답표_수학.pdf",
+  "problem_pdf": "2017_수능/수학 영역/수학(가형)_홀.pdf",
+  "image": "images/2017-수능-가형-21.png",
+  "page": 9,
+  "problem": "닫힌 구간 $[0,\\ 1]$에서 증가하는 연속함수 $f(x)$가\n$$\\int_0^1 f(x)\\,dx = 2,\\quad \\int_0^1 |f(x)|\\,dx = 2\\sqrt{2}$$\n를 만족시킨다. 함수 $F(x)$가\n$$F(x) = \\int_0^x |f(t)|\\,dt \\quad (0 \\le x \\le 1)$$\n일 때, $\\int_0^1 f(x)F(x)\\,dx$의 값은? [4점]",
+  "choices": [
+    "$4-\\sqrt{2}$",
+    "$2+\\sqrt{2}$",
+    "$5-\\sqrt{2}$",
+    "$1+2\\sqrt{2}$",
+    "$2+2\\sqrt{2}$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "정적분으로 정의된 함수",
+    "절댓값 함수의 적분",
+    "치환적분"
+  ],
+  "ocr_confidence": "high",
+  "notes": "일반 연속함수 적분(가형 미적분II 출제)",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

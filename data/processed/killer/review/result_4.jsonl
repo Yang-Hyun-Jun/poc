@@ -1,0 +1,57 @@
+{"id": "2017-9월-가형-20", "status": "fix", "issues": ["figure_description: F는 E의 오른쪽 '아래'가 아니라 오른쪽 약간 위(직선 BE 연장선 위)", "figure_description: E는 C '조금 위'가 아니라 변 CD의 약 1/3 높이(C와 D 사이) — 표현 보정"], "corrected": {"figure_description": "정사각형 ABCD (A 왼쪽 위, D 오른쪽 위, B 왼쪽 아래, C 오른쪽 아래). 변 CD 위의 점 E (C와 D 사이, C에 더 가까움). 선분 BE가 그어져 있고 B에서 $\\angle \\mathrm{EBC}=\\theta$ 표시. 선분 DE를 지름으로 하는 원이 그려져 있으며 정사각형 오른쪽 바깥으로 튀어나옴. 직선 BE의 연장선이 원과 E가 아닌 점 F(E의 오른쪽 약간 위쪽, 정사각형 바깥의 원 위)에서 만남. 선분 DF가 그어져 있음. 호 DF(E를 포함하지 않는 쪽, 오른쪽 호) 위의 이등분점과 선분 DF의 중점을 지름의 양 끝으로 하는 작은 원이 큰 원 안 오른쪽에 그려져 있고, 작은 원의 중심에서 반지름이 점선 호와 함께 표시되어 $r(\\theta)$로 라벨링됨."}}
+{"id": "2017-수능-가형-30", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2018-9월-가형-21", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2019-6월-가형-20", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2019-9월-가형-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2020-6월-가형-21", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2020-수능-가형-20", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2021-6월-가형-28", "status": "fix", "issues": ["figure_description: 선분 BA는 B에서 '왼쪽 위'가 아니라 오른쪽 위로 뻗음"], "corrected": {"figure_description": "수평 선분 BC(길이 2, 점선 표시 '2')와 B에서 오른쪽 위로 뻗은 선분 BA(길이 1, 점선 표시 '1'), ∠ABC=θ가 B에 표시. BC의 중점 M. M에서 AB에 내린 수선의 발 H(직각 표시). 중심 M, 반지름 MH인 원의 호가 그려져 있고(H에서 접하며 BC 위까지 내려옴), 이 호가 선분 AM과 만나는 점 D(A 근처). 선분 HC와 선분 DM의 교점 E. 삼각형 MEH(회색, g(θ))와 삼각형 CDE(회색, f(θ))가 칠해져 있다."}}
+{"id": "2021-9월-가형-29", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2021-수능-가형-30", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2022-6월-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2022-9월-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2022-수능-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2023-6월-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2023-9월-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2023-수능-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2024-6월-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2024-9월-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2024-수능-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2025-6월-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2025-9월-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2025-수능-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2026-6월-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2026-9월-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2026-수능-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2027-6월-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2027-9월-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2027-수능-공통-22", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2017-9월-나형-20", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2017-수능-나형-21", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2018-6월-나형-29", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2018-수능-나형-20", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2019-6월-나형-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2019-9월-나형-30", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2020-6월-나형-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2020-9월-나형-30", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2021-6월-나형-20", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2021-9월-나형-21", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2021-수능-나형-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2022-9월-미적분-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2023-6월-미적분-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2023-수능-미적분-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2024-9월-미적분-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2025-6월-미적분-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2025-수능-미적분-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2026-9월-미적분-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2027-6월-미적분-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2027-수능-미적분-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2022-9월-확률과 통계-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2023-6월-확률과 통계-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2023-수능-확률과 통계-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2024-9월-확률과 통계-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2025-6월-확률과 통계-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2025-수능-확률과 통계-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2026-9월-확률과 통계-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2027-6월-확률과 통계-28", "status": "ok", "issues": [], "corrected": {}}
+{"id": "2027-수능-확률과 통계-28", "status": "ok", "issues": [], "corrected": {}}

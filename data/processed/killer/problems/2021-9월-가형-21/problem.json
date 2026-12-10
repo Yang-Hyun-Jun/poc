@@ -1,0 +1,37 @@
+{
+  "id": "2021-9월-가형-21",
+  "year": 2021,
+  "exam": "9월",
+  "subject": "가형",
+  "number": 21,
+  "answer": 2,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2021_9월/2교시_수학_가형_정답표.pdf",
+  "problem_pdf": "2021_9월/2교시_수학_가형_문제지.pdf",
+  "image": "images/2021-9월-가형-21.png",
+  "page": 9,
+  "problem": "닫힌구간 $[-2\\pi,\\ 2\\pi]$에서 정의된 두 함수\n$$f(x)=\\sin kx+2,\\quad g(x)=3\\cos 12x$$\n에 대하여 다음 조건을 만족시키는 자연수 $k$의 개수는? [4점]\n실수 $a$가 두 곡선 $y=f(x)$, $y=g(x)$의 교점의 $y$좌표이면\n$$\\{x\\mid f(x)=a\\}\\subset\\{x\\mid g(x)=a\\}$$\n이다.",
+  "choices": [
+    "$3$",
+    "$4$",
+    "$5$",
+    "$6$",
+    "$7$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "대수",
+  "topics": [
+    "삼각함수의 그래프",
+    "주기",
+    "교점",
+    "집합의 포함관계"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2025-수능-미적분-28",
+  "year": 2025,
+  "exam": "수능",
+  "subject": "미적분",
+  "number": 28,
+  "answer": 2,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2025_수능/수학영역_정답표.pdf",
+  "problem_pdf": "2025_수능/수학영역_문제지_홀수형.pdf",
+  "image": "images/2025-수능-미적분-28.png",
+  "page": 15,
+  "problem": "실수 전체의 집합에서 미분가능한 함수 $f(x)$의 도함수 $f'(x)$가\n$$f'(x)=-x+e^{1-x^2}$$\n이다. 양수 $t$에 대하여 곡선 $y=f(x)$ 위의 점 $(t,\\ f(t))$에서의 접선과 곡선 $y=f(x)$ 및 $y$축으로 둘러싸인 부분의 넓이를 $g(t)$라 하자. $g(1)+g'(1)$의 값은? [4점]",
+  "choices": [
+    "$\\frac{1}{2}e+\\frac{1}{2}$",
+    "$\\frac{1}{2}e+\\frac{2}{3}$",
+    "$\\frac{1}{2}e+\\frac{5}{6}$",
+    "$\\frac{2}{3}e+\\frac{1}{2}$",
+    "$\\frac{2}{3}e+\\frac{2}{3}$"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분II",
+  "topics": [
+    "정적분과 넓이",
+    "접선",
+    "지수함수의 미분",
+    "정적분으로 정의된 함수의 미분"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}

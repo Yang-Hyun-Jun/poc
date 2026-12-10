@@ -1,0 +1,36 @@
+{
+  "id": "2027-수능-공통-13",
+  "year": 2027,
+  "exam": "수능",
+  "subject": "공통",
+  "number": 13,
+  "answer": 2,
+  "type": "choice",
+  "score": 4,
+  "answer_src": "2027_수능/수학영역_정답표.pdf",
+  "problem_pdf": "2027_수능/수학영역_문제지.pdf",
+  "image": "images/2027-수능-공통-13.png",
+  "page": 5,
+  "problem": "실수 $t$와 다항함수 $f(x)$에 대하여 함수 $g(t)$를\n$$g(t)=\\int_0^2 \\left|f(x)-t\\right|\\,dx$$\n라 하자. <보기>에서 옳은 것만을 있는 대로 고른 것은? [4점]\n\n<보기>\nㄱ. $f(x)=-x+1$일 때, $g(0)=1$이다.\nㄴ. $f(x)=x^2-4x$일 때, $g(-3)=\\int_0^1 f(x)\\,dx-\\int_1^2 f(x)\\,dx$이다.\nㄷ. $f(x)=x^2(x-4)$일 때, $g(\\alpha)=\\int_0^1 f(x)\\,dx-\\int_1^2 f(x)\\,dx$이면 $\\alpha<f(1)$이다. (단, $\\alpha$는 실수이다.)",
+  "choices": [
+    "ㄱ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "has_figure": false,
+  "figure_description": null,
+  "unit": "미적분I",
+  "topics": [
+    "정적분",
+    "절댓값 함수의 적분",
+    "정적분과 넓이"
+  ],
+  "ocr_confidence": "high",
+  "notes": "",
+  "review_status": "ok",
+  "review_issues": [],
+  "flags": [],
+  "duplicate_of": null
+}
