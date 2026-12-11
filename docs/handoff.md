@@ -112,3 +112,11 @@ cd ~/Workspace/celetial && claude --resume
 
 - 경로(사용자 이름 `hjyang`, 폴더 `~/Workspace/celetial`)가 같아야 `--resume` 목록에 나타납니다.
 - 경로가 다르면 새 세션에서 이 문서(`docs/handoff.md`)를 먼저 읽게 하면 됩니다.
+
+## 2-2. 닫힌 최적화용 검수 체크리스트 (2026-12-11)
+
+- 범위: 미적분I·미적분II·대수. 그림과 빈칸형은 만들지 않는다(사용자 결정).
+- 문서: `docs/checklist_v1.md`, 뷰어: `data/processed/killer/checklist/checklist_v1.html`
+- 하드 59(위반 1개면 불합격) / 소프트 43(상·중·하). 항목마다 점검 질문, 통과·위반 기준, 근거, 기출 준수율.
+- 만든 과정: 킬러 기출 343문항에서 관행 관찰 763개 추출(`tools/checklist/mine.py`) + 시대인재 피드백 41개 유형 → v0(`checklist_v0.py`) → 기출 343문항 검증(`validate.py`) → v1(`checklist_v1.py`, 변경 이력 CHANGES) → 범위 기출 262문항 하드 재검증(`validate_v1.py`): 위반 1, 경계 13 → 경계 반영.
+- 다음: 체크리스트를 판정 에이전트 프롬프트로 바꾸고, 수정 에이전트와 반복하는 닫힌 최적화 루프를 만든다.
