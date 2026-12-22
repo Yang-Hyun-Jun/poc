@@ -75,7 +75,7 @@ def ctx(bp, combo, full):
 {fmt_items(bp['banned_hidden'], ('원문', '해석된꼴'))}
 """
     if full:
-        s += "\n## 미적분I 킬러 기출의 숨은 조건 전체 (표면이 겹치면 안 된다)\n" + fmt_items(all_items("숨은 조건"), ("원문", "해석된꼴"))
+        s += f"\n## {SUBJ.NAME} 킬러 기출의 숨은 조건 전체 (표면이 겹치면 안 된다)\n" + fmt_items(all_items("숨은 조건"), ("원문", "해석된꼴"))
     return s
 
 
@@ -297,6 +297,11 @@ def report():
                 avg = lambda k: sum(s[k] for s in ps) / len(ps)
                 good = sum(1 for s in ps if s["성립가능성"] and not s["논리겹침_금지"] and s["낯섦"] >= 4 and s["표면겹침_DB"] <= 2 and s["어울림"] >= 4)
                 print(f" {m}: 낯섦 {avg('낯섦'):.2f} 겹침DB {avg('표면겹침_DB'):.2f} 겹침금지 {avg('표면겹침_금지'):.2f} 어울림 {avg('어울림'):.2f} 생각 {avg('생각요구'):.2f} 성립 {sum(s['성립가능성'] for s in ps)}/{len(ps)} 합격 {good}")
+
+
+# 과목명 치환(프롬프트 템플릿 안의 __SUBJ__)
+for _n in ['HID_DEF', 'CAND_FMT', 'GEN', 'CRITIC', 'REVISE', 'IDEAS', 'SELECT', 'ELAB', 'EVAL']:
+    globals()[_n] = globals()[_n].replace('__SUBJ__', SUBJ.NAME)
 
 
 if __name__ == "__main__":

@@ -1,11 +1,11 @@
-"""미적분I 킬러 문항 관계형 DB(SQLite) 구축.
+"""킬러 문항 관계형 DB(SQLite) 구축. 과목은 환경변수 SUBJECT(기본 calc1, tools/subjects.py).
 
 입력
-- schema_v03/input_*.jsonl, all.jsonl          : 문항 메타와 스키마 추출 결과
-- schema_v03/similarity/hybrid/summaries.jsonl : 항목별 논리 요약
-- schema_v03/similarity/hybrid/judgments.jsonl : 후보 쌍 논리 유사도 판정 (v1.1)
+- <스키마폴더>/input_*.jsonl, all.jsonl          : 문항 메타와 스키마 추출 결과
+- <스키마폴더>/similarity/hybrid/summaries.jsonl : 항목별 논리 요약
+- <스키마폴더>/similarity/hybrid/judgments.jsonl : 후보 쌍 논리 유사도 판정 (v1.1)
 
-출력: data/processed/killer/schema_v03/calc1_killer.sqlite
+출력: <스키마폴더>/<과목>_killer.sqlite
 
 테이블
 - problems           문항 1행. 메타 + 유형/끝 상태/출력 + 원본 스키마 JSON(raw_json)
@@ -15,13 +15,13 @@
 - similarity         다른 문항 항목 사이의 논리 유사도 판정 (파생↔파생, 숨은↔숨은). 판정되지 않은 쌍은 후보에서 빠진 쌍
 - problem_edges(view) 문항 쌍 단위로 집계한 유사 연결
 
-사용: python3 tools/db/build_db.py
+사용: [SUBJECT=calc2] python3 tools/db/build_db.py
 """
 import json, sqlite3, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-SD = ROOT / "data/processed/killer/schema_v03"; SIM = SD / "similarity"
-DB = SD / "calc1_killer.sqlite"
+import sys; sys.path.insert(0, str(ROOT / "tools")); import subjects as SUBJ
+SD, SIM, DB = SUBJ.SD, SUBJ.SIM, SUBJ.DB
 
 DDL = """
 CREATE TABLE problems(
@@ -75,8 +75,8 @@ def main():
     if DB.exists(): DB.unlink()
     con = sqlite3.connect(DB); con.executescript(DDL)
     meta = {}
-    for i in range(9):
-        for l in open(SD / f"input_{i}.jsonl"):
+    for f_in in SUBJ.inputs():
+        for l in open(f_in):
             p = json.loads(l); meta[p["id"]] = p
     summ = {json.loads(l)["key"]: json.loads(l) for l in open(SIM / "hybrid/summaries.jsonl")}
 

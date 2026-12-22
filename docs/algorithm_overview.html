@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>킬러 문항 생성 알고리즘</title>
+<meta name="claude:search" content="수능 수학 킬러 문항을 만드는 파이프라인을 한 장으로 설명하는 페이지. 과목 준비, 드래프트 플로우 다섯 단계, 체크리스트 그룹별 닫힌 최적화가 어떤 입력을 받고 언제 무엇을 평가하고 고치는지 흐름도와 표로 보여 준다. 실제 문항 하나의 경로와 비용, 알려진 문제도 담았다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;600&family=Noto+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1613);--ink:light-dark(#10201c,#e8efe9);--mute:light-dark(#4d5d58,#9fb0aa);--line:light-dark(#d6dfdb,#263532);--g:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--soft:light-dark(#f2f7ef,#14211d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight","Noto Sans KR",system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,50px)}
+h2{font-size:clamp(24px,3.2vw,34px);margin-top:.2em}
+h3{font-size:19px;margin-top:1.4em}
+p{max-width:70ch}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.hero{background:var(--g);color:#fff}
+.hero p{color:#d5e6df}
+.lead{font-size:18px}
+.nums{display:flex;flex-wrap:wrap;gap:12px 40px;margin:20px 0 8px}
+.nums div{font-size:14px;color:var(--lime)}
+.nums b{display:block;font:700 clamp(26px,3.4vw,38px)/1.1 "Inter Tight","Noto Sans KR",sans-serif;color:#fff}
+figure{margin:22px 0 0}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px;max-width:80ch}
+.hero figcaption{color:#b9d1c8}
+svg{width:100%;height:auto;display:block}
+.nav{display:flex;gap:6px 18px;flex-wrap:wrap;padding:14px max(5vw,16px);border-bottom:1px solid var(--line);font-size:15px}
+.nav a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--coral)}
+.alt{background:var(--soft)}
+.steps{display:grid;gap:14px;margin-top:18px}
+.step{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.step .k{font:700 30px/1 "Inter Tight",sans-serif;color:var(--g)}
+:root[data-theme=dark] .step .k{color:var(--lime)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .step .k{color:var(--lime)}}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px 24px;margin-top:8px}
+.row div{font-size:15px}
+.row b{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:4px;background:var(--lime);color:#173b2c;margin-right:6px}
+.tag.c{background:var(--coral);color:#fff}
+.tag.n{background:transparent;border:1px solid var(--line);color:var(--mute)}
+table{border-collapse:collapse;width:100%;font-size:15px;margin-top:10px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+.scroll{overflow-x:auto}
+.ev{display:grid;gap:0;margin-top:16px}
+.ev div{display:grid;grid-template-columns:150px minmax(0,1fr) 120px;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.ev i{font-style:normal;font-weight:600}
+.bar{height:22px;background:var(--g);border-radius:3px;color:#fff;font-size:13px;padding:2px 8px;white-space:nowrap}
+.bars div{display:grid;grid-template-columns:160px minmax(0,1fr);gap:12px;align-items:center;margin:8px 0;font-size:15px}
+.ex{border-left:4px solid var(--g);padding:4px 0 4px 16px;margin:14px 0}
+.warn{border-left:4px solid var(--coral)}
+code{font-size:14px;overflow-wrap:anywhere}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}
+.step{grid-template-columns:44px minmax(0,1fr)}.ev div{grid-template-columns:minmax(0,1fr)}.bars div{grid-template-columns:110px minmax(0,1fr)}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+<div class="in">
+<h1>기출 한 문항에서 새 킬러 문항 6개를 만든다</h1>
+<p class="lead">기출 킬러를 분해해 둔 DB를 참고해 낯선 장치(파생 대상과 숨은 조건)를 만들고, 문항으로 조립한 뒤, 체크리스트 그룹마다 판정하고 고친다. 모든 단계는 LLM 에이전트 호출이고, 정답의 수학 검증은 아직 없다.</p>
+<div class="nums">
+<div><b>약 1시간</b>베이스 1개 → 문항 6개</div>
+<div><b>$53~63</b>6개 합계 (API 환산)</div>
+<div><b>약 140회</b>LLM 호출 (드래프트 50 + 최적화 90)</div>
+<div><b>8 / 12</b>최종 문항 중 하드 위반 없음</div>
+</div>
+<figure>
+<svg viewBox="0 0 1000 250" role="img" aria-label="과목 준비로 DB를 만들고, 베이스 기출 하나로 드래프트 다섯 단계를 거쳐 6개를 만든 뒤, 그룹 네 개를 차례로 판정·수정하고 최종 판정한다.">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e6f5c8"/></marker></defs>
+<g font-family="Inter,Noto Sans KR,sans-serif" fill="#fff">
+<rect x="10" y="60" width="200" height="130" rx="8" fill="#0b5c4f" stroke="#e6f5c8" stroke-dasharray="5 4"/>
+<text x="110" y="88" text-anchor="middle" font-weight="700" font-size="17">0 과목 준비</text>
+<text x="110" y="114" text-anchor="middle" font-size="13" fill="#d5e6df">기출 스키마 추출</text>
+<text x="110" y="134" text-anchor="middle" font-size="13" fill="#d5e6df">논리 유사도 판정</text>
+<text x="110" y="154" text-anchor="middle" font-size="13" fill="#d5e6df">→ 과목 DB</text>
+<text x="110" y="178" text-anchor="middle" font-size="12" fill="#e6f5c8">과목당 한 번</text>
+<line x1="212" y1="125" x2="262" y2="125" stroke="#e6f5c8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="266" y="30" width="380" height="190" rx="8" fill="#0b5c4f"/>
+<text x="456" y="56" text-anchor="middle" font-weight="700" font-size="17">드래프트 플로우 (베이스 1개)</text>
+<g font-size="13">
+<rect x="282" y="74" width="66" height="96" rx="6" fill="#e6f5c8"/><text x="315" y="100" text-anchor="middle" fill="#173b2c" font-weight="700">①</text><text x="315" y="122" text-anchor="middle" fill="#173b2c">파생</text><text x="315" y="140" text-anchor="middle" fill="#173b2c">대상</text><text x="315" y="160" text-anchor="middle" fill="#173b2c" font-size="12">6개</text>
+<rect x="354" y="74" width="66" height="96" rx="6" fill="#e6f5c8"/><text x="387" y="100" text-anchor="middle" fill="#173b2c" font-weight="700">②</text><text x="387" y="122" text-anchor="middle" fill="#173b2c">미지</text><text x="387" y="140" text-anchor="middle" fill="#173b2c">대상</text>
+<rect x="426" y="74" width="66" height="96" rx="6" fill="#ff6f59"/><text x="459" y="100" text-anchor="middle" font-weight="700">③</text><text x="459" y="122" text-anchor="middle">숨은</text><text x="459" y="140" text-anchor="middle">조건</text><text x="459" y="160" text-anchor="middle" font-size="12">채점·선택</text>
+<rect x="498" y="74" width="66" height="96" rx="6" fill="#e6f5c8"/><text x="531" y="100" text-anchor="middle" fill="#173b2c" font-weight="700">④</text><text x="531" y="122" text-anchor="middle" fill="#173b2c">쌍</text>
+<rect x="570" y="74" width="66" height="96" rx="6" fill="#e6f5c8"/><text x="603" y="100" text-anchor="middle" fill="#173b2c" font-weight="700">⑤</text><text x="603" y="122" text-anchor="middle" fill="#173b2c">조립</text><text x="603" y="160" text-anchor="middle" fill="#173b2c" font-size="12">드래프트 6</text>
+</g>
+<text x="456" y="200" text-anchor="middle" font-size="12" fill="#d5e6df">약 35분 · 50회 호출 · $31~36</text>
+<line x1="648" y1="125" x2="690" y2="125" stroke="#e6f5c8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="694" y="30" width="296" height="190" rx="8" fill="#0b5c4f"/>
+<text x="842" y="56" text-anchor="middle" font-weight="700" font-size="17">닫힌 최적화 (1회)</text>
+<g font-size="13">
+<rect x="708" y="74" width="54" height="64" rx="6" fill="#e6f5c8"/><text x="735" y="102" text-anchor="middle" fill="#173b2c" font-weight="700">G1</text><text x="735" y="122" text-anchor="middle" fill="#173b2c" font-size="11">수학 구조</text>
+<rect x="768" y="74" width="54" height="64" rx="6" fill="#e6f5c8"/><text x="795" y="102" text-anchor="middle" fill="#173b2c" font-weight="700">G2</text><text x="795" y="122" text-anchor="middle" fill="#173b2c" font-size="11">교육과정</text>
+<rect x="828" y="74" width="54" height="64" rx="6" fill="#ff6f59"/><text x="855" y="102" text-anchor="middle" font-weight="700">G3</text><text x="855" y="122" text-anchor="middle" font-size="11">조건 설계</text>
+<rect x="888" y="74" width="54" height="64" rx="6" fill="#e6f5c8"/><text x="915" y="102" text-anchor="middle" fill="#173b2c" font-weight="700">G4</text><text x="915" y="122" text-anchor="middle" fill="#173b2c" font-size="11">발문·표기</text>
+<rect x="948" y="74" width="32" height="64" rx="6" fill="#fff"/><text x="964" y="111" text-anchor="middle" fill="#173b2c" font-size="11">최종</text>
+<text x="842" y="164" text-anchor="middle" fill="#d5e6df" font-size="12">그룹마다 판정 2번 → 수정 1번</text>
+<text x="842" y="184" text-anchor="middle" fill="#d5e6df" font-size="12">최종 판정은 기록만</text>
+</g>
+<text x="842" y="210" text-anchor="middle" font-size="12" fill="#d5e6df">12~18분 · 약 90회 · $22~27</text>
+</g>
+</svg>
+<figcaption>산호색은 결과를 가장 크게 좌우하는 두 곳입니다. ③은 드래프트 플로우에서 유일하게 후보를 고르는 단계이고, G3은 최적화에서 문항을 가장 많이 바꾸는 그룹입니다.</figcaption>
+</figure>
+</div>
+</header>
+
+<nav class="nav scroll" aria-label="섹션">
+<a href="#prep">0 과목 준비</a><a href="#terms">용어</a><a href="#draft">드래프트 플로우</a><a href="#opt">닫힌 최적화</a><a href="#eval">평가가 일어나는 곳</a><a href="#trace">문항 하나의 경로</a><a href="#cost">비용·시간</a><a href="#issues">알려진 문제</a>
+</nav>
+
+<section class="band" id="terms">
+<div class="in">
+<h2>먼저 용어 네 개</h2>
+<p>모든 단계가 기출 문항을 아래 네 칸으로 나눠 보는 관점(스키마 v0.3) 위에 서 있습니다. 예시는 2027 수능 미적분 30번입니다.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>칸</th><th>뜻</th><th>2027 수능 미적분 30에서</th></tr></thead>
+<tbody>
+<tr><td><b>미지 대상</b></td><td>학생이 결정해야 하는 함수·수열·상수</td><td>미분가능한 함수 f(x)</td></tr>
+<tr><td><b>파생 대상</b></td><td>미지 대상을 특정 방식으로 비춰 보여 주는 장치(렌즈). 미지 대상이 정해지면 자동으로 정해진다</td><td>이 문항에는 따로 없음. 다른 문항에서는 개수 함수 g(t), 최댓값 함수 등</td></tr>
+<tr><td><b>숨은 조건</b></td><td>해석이 한 단계 이상 필요한 조건. 위장된 말로 대수적 사실 하나를 강제한다</td><td>|f(x)| = |sin x|(√(1+3cos²x) − 1) 와 '미분가능' → 구간마다 f = ±φ 중 하나</td></tr>
+<tr><td><b>직접 조건</b></td><td>그대로 등식·부등식인 조건. 남은 자유도와 갈래를 정리한다</td><td>두 적분의 부호 조건 → 남은 가지 하나 확정</td></tr>
+</tbody></table></div>
+<p>새 문항의 낯섦은 주로 <b>파생 대상</b>과 <b>숨은 조건</b>에서 나온다고 보고, 이 두 개를 새로 만드는 데 비용 대부분을 씁니다.</p>
+</div>
+</section>
+
+<section class="band alt" id="prep">
+<div class="in">
+<h2>0. 과목 준비: 기출을 분해해 DB로 만든다 (과목당 한 번)</h2>
+<div class="steps">
+<div class="step"><div class="k">a</div><div><h3 style="margin-top:0">스키마 추출</h3><p>킬러 기출 한 문항을 기준 풀이와 함께 LLM에 주고, 위 네 칸과 분기·배제, 해석 사슬(원문이 해석된 꼴로 바뀌는 단계)을 뽑습니다. 문항당 1회 호출입니다.</p></div></div>
+<div class="step"><div class="k">b</div><div><h3 style="margin-top:0">논리 유사도 판정</h3><p>서로 다른 문항의 파생 대상끼리, 숨은 조건끼리 "같은 렌즈인가, 같은 종착 꼴인가"를 판정합니다. 모든 쌍을 보지 않고 요약 → 후보 검색 → 후보만 판정하는 순서로 줄입니다.</p></div></div>
+<div class="step"><div class="k">c</div><div><h3 style="margin-top:0">관계형 DB</h3><p>문항, 항목, 유사 연결을 SQLite에 넣습니다. 드래프트 플로우는 여기서 세 가지를 꺼내 씁니다.</p>
+<div class="row"><div><b>베이스 팩</b>베이스 문항의 스키마, 논리 유사로 연결된 기출의 파생 대상</div><div><b>숨은 조건 금지 목록</b>베이스 숨은 조건과 논리가 같은 기출 숨은 조건들</div><div><b>기출 전체 목록</b>과목 기출의 파생 대상·숨은 조건 전부. 표면 겹침 검사용</div></div></div></div>
+</div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>과목</th><th>킬러 기출</th><th>파생 대상 · 숨은 조건</th><th>논리 유사 쌍</th><th>상태</th></tr></thead>
+<tbody>
+<tr><td>미적분I</td><td>90</td><td>—</td><td>—</td><td>DB 있음 (<code>schema_v03</code>)</td></tr>
+<tr><td>미적분II</td><td>99</td><td>184 · 113</td><td>651 / 후보 2,067</td><td>DB 있음 (<code>schema_calc2</code>), 약 $70</td></tr>
+<tr><td>대수</td><td>73</td><td>—</td><td>—</td><td>없음. 같은 절차로 약 $55</td></tr>
+</tbody></table></div>
+</div>
+</section>
+
+<section class="band" id="draft">
+<div class="in">
+<h2>드래프트 플로우: 낯선 장치 두 개를 만들고 문항으로 조립한다</h2>
+<p>베이스 기출 하나를 넣으면 드래프트 6개가 나옵니다. 모든 생성 프롬프트에 <span class="tag c">기하·운동 소재 금지</span>와 과목 범위·낯섦의 정의가 들어갑니다.</p>
+<div class="steps">
+
+<div class="step"><div class="k">①</div><div><h3 style="margin-top:0">파생 대상 6개 <span class="tag n">7회 호출</span></h3>
+<p>아이디어를 넓게 낸 뒤(발산) 6개를 골라 구체화하고, 비평 → 수정을 2라운드 돕니다. 마지막에 남은 6개를 <b>모두</b> 씁니다. 거르거나 채점하지 않습니다.</p>
+<div class="row"><div><b>입력</b>베이스 팩, 기출 파생 대상 전체 목록, 낯섦 정의</div><div><b>평가</b>비평 에이전트가 표면 겹침·낯섦·생각 요구·계열 유지·타당성을 지적</div><div><b>무엇에 쓰나</b>고치는 데만 씀. 떨어뜨리지 않음</div></div></div></div>
+
+<div class="step"><div class="k">②</div><div><h3 style="margin-top:0">미지 대상 <span class="tag n">1회</span></h3>
+<p>파생 대상마다 그 렌즈가 가장 잘 작동하는 미지 대상(함수의 꼴, 차수, 상수)을 정합니다.</p>
+<div class="row"><div><b>입력</b>베이스 문항, 파생 대상 6개</div><div><b>평가</b>없음</div></div></div></div>
+
+<div class="step"><div class="k">③</div><div><h3 style="margin-top:0">숨은 조건 → 하나 고르기 <span class="tag n">파생 대상마다 6회, 합계 36회</span></h3>
+<p>파생 대상마다 숨은 조건 후보를 만들고, 비평 → 수정 2라운드를 거친 뒤, <b>정답을 모르는 채점자</b>가 후보를 채점합니다. 성립하고 금지 목록과 논리가 겹치지 않는 후보 중 점수가 가장 높은 1개를 고릅니다.</p>
+<div class="row"><div><b>입력</b>베이스 팩, 금지 목록, 기출 숨은 조건 전체 목록, 파생 대상·미지 대상</div><div><b>채점 항목</b>표면겹침(DB) · 표면겹침(금지) · 논리겹침(금지) · 낯섦 · 어울림 · 생각요구 · 성립가능성</div><div><b>고르는 식</b>낯섦 + 어울림 + 생각요구 − 표면겹침(DB)</div></div>
+<p class="ex">드래프트 플로우에서 <b>후보를 실제로 고르는 곳은 여기 하나뿐</b>입니다.</p></div></div>
+
+<div class="step"><div class="k">④</div><div><h3 style="margin-top:0">쌍 만들기 <span class="tag n">호출 없음</span></h3>
+<p>파생 대상 하나와 ③에서 고른 자기 숨은 조건을 붙입니다. 6쌍이 그대로 6개 드래프트가 됩니다. 쌍 평가나 섞기(이식)는 하지 않습니다.</p></div></div>
+
+<div class="step"><div class="k">⑤</div><div><h3 style="margin-top:0">조립 <span class="tag n">쌍마다 1회, 6회</span></h3>
+<p>출제 위원 역할의 에이전트가 순서대로 정합니다: 남은 자유도 계산 → 직접 조건 1~2개 → 묻는 값(자연수 1~999) → 풀이 뼈대와 정답 → 평가원 문체 발문 → 바뀌면 안 되는 <b>핵심 장치 2개</b>(core).</p>
+<div class="row"><div><b>출력 (드래프트)</b>core, 수학 명세, 발문, 정답, 조립하며 확신 없던 점</div><div><b>평가</b>없음. 다음 단계에서 판정</div></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="opt">
+<div class="in">
+<h2>닫힌 최적화: 체크리스트를 네 그룹으로 나눠 차례로 판정하고 고친다</h2>
+<p>체크리스트 v1의 적용 범위 항목 102개(하드 59, 소프트 43)를 네 그룹으로 나눕니다. 그룹마다 고칠 수 있는 범위가 다르고, 앞 그룹의 결과가 다음 그룹의 입력이 됩니다. 반복은 1회입니다.</p>
+<figure>
+<svg viewBox="0 0 1000 170" role="img" aria-label="그룹 하나는 판정 두 번의 합집합으로 걸린 항목을 모아 수정 한 번을 하고, 걸린 항목이 없으면 그대로 넘긴다.">
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+<g font-family="Inter,Noto Sans KR,sans-serif" font-size="14" fill="currentColor">
+<rect x="10" y="50" width="150" height="66" rx="8" fill="none" stroke="currentColor"/><text x="85" y="78" text-anchor="middle" font-weight="600">직전 문항</text><text x="85" y="99" text-anchor="middle" font-size="12">명세 + 발문 + 정답</text>
+<line x1="162" y1="83" x2="208" y2="83" stroke="currentColor" stroke-width="1.5" marker-end="url(#b)"/>
+<rect x="212" y="20" width="150" height="50" rx="8" fill="none" stroke="currentColor"/><text x="287" y="50" text-anchor="middle">판정 1</text>
+<rect x="212" y="96" width="150" height="50" rx="8" fill="none" stroke="currentColor"/><text x="287" y="126" text-anchor="middle">판정 2</text>
+<line x1="364" y1="45" x2="420" y2="75" stroke="currentColor" stroke-width="1.5" marker-end="url(#b)"/><line x1="364" y1="121" x2="420" y2="91" stroke="currentColor" stroke-width="1.5" marker-end="url(#b)"/>
+<rect x="424" y="50" width="170" height="66" rx="8" fill="#ff6f59" stroke="none"/><text x="509" y="78" text-anchor="middle" fill="#fff" font-weight="600">걸린 항목 모으기</text><text x="509" y="99" text-anchor="middle" fill="#fff" font-size="12">한 번이라도 위반·경계</text>
+<line x1="596" y1="83" x2="642" y2="83" stroke="currentColor" stroke-width="1.5" marker-end="url(#b)"/>
+<rect x="646" y="40" width="170" height="86" rx="8" fill="none" stroke="currentColor"/><text x="731" y="70" text-anchor="middle" font-weight="600">수정 1번</text><text x="731" y="92" text-anchor="middle" font-size="12">그룹 범위 안에서만</text><text x="731" y="110" text-anchor="middle" font-size="12">난이도 하락 금지</text>
+<line x1="818" y1="83" x2="864" y2="83" stroke="currentColor" stroke-width="1.5" marker-end="url(#b)"/>
+<rect x="868" y="50" width="122" height="66" rx="8" fill="none" stroke="currentColor"/><text x="929" y="88" text-anchor="middle" font-weight="600">다음 그룹</text>
+<path d="M509 118 Q509 160 731 160 Q929 160 929 118" fill="none" stroke="currentColor" stroke-dasharray="4 4" marker-end="url(#b)"/><text x="720" y="152" text-anchor="middle" font-size="12">걸린 항목이 없으면 수정 없이 넘김</text>
+</g>
+</svg>
+<figcaption>그룹 하나의 처리. 따로 확인하는 단계는 없고, 고친 결과는 다음 그룹의 판정에서 다시 판정됩니다.</figcaption>
+</figure>
+
+<div class="scroll"><table class="stack">
+<thead><tr><th>그룹</th><th>무엇을 보나 (범주)</th><th>항목 수 (하드)</th><th>고칠 수 있는 범위</th></tr></thead>
+<tbody>
+<tr><td><b>G1 수학 구조</b></td><td>수학적 타당성·잘 정의됨(B), 미지 대상·자유도(G), 정답 형식 일부(H4·H9·H10)</td><td>22 (18)</td><td>수학 명세 전체와 발문. 수학을 바꾸면 발문·정답도 맞춤</td></tr>
+<tr><td><b>G2 교육과정</b></td><td>교육과정·과목 범위(A)</td><td>8 (7)</td><td>교육과정 밖 표현·수단만 안의 것으로 교체</td></tr>
+<tr><td><b>G3 조건 설계·사고</b></td><td>조건 설계(F), 사고 과정(I), 난이도·계산량(J), 독창성(K)</td><td>29 (4)</td><td>직접 조건, 수치, 묻는 값, 조건 배치, 발문</td></tr>
+<tr><td><b>G4 발문·표기</b></td><td>표기(C), 발문 문장(D), 조건 형식(E), 그림·형식(L·M), 나머지 H</td><td>43 (30)</td><td>발문만. 문장 단위로 기출 문체와 대조</td></tr>
+</tbody></table></div>
+
+<h3>모든 수정에 함께 거는 규칙</h3>
+<div class="row">
+<div><b>직전 상태를 준다</b>수정 에이전트는 바로 앞 그룹까지 고친 문항을 받는다</div>
+<div><b>난이도 하락 금지</b>해석 단계, 분기·배제, 숨은 조건의 숨김 정도를 줄이지 않는다. 숨은 조건을 직접 조건으로 풀어 쓰는 것도 금지</div>
+<div><b>핵심 장치 유지</b>⑤에서 정한 core 2개의 아이디어는 바꾸지 않는다</div>
+<div><b>기하·운동 소재 금지</b>수정 중에 넓이·거리·운동이 다시 들어오지 않게 한다</div>
+</div>
+
+<h3>최종 판정</h3>
+<p>네 그룹을 다 거친 뒤 그룹별로 1번씩 다시 판정해 점수를 남깁니다: <b>[하드 위반 수, 하드 경계 수, 소프트 가중 점수]</b>(상 3 · 중 2 · 하 1, 경계는 절반). 이 결과로 더 고치지는 않고 기록만 합니다.</p>
+</div>
+</section>
+
+<section class="band" id="eval">
+<div class="in">
+<h2>평가가 일어나는 곳은 다섯 군데, 고르는 곳은 한 군데</h2>
+<div class="ev">
+<div><i>① 비평 ×2</i><span>파생 대상 후보의 표면 겹침·낯섦·타당성 지적</span><span class="tag">고치기용</span></div>
+<div><i>③ 비평 ×2</i><span>숨은 조건 후보의 겹침·어울림·성립 지적</span><span class="tag">고치기용</span></div>
+<div><i>③ 블라인드 채점</i><span>7개 항목 채점 → 성립 + 논리겹침 없음 중 최고점 1개</span><span class="tag c">고르기용</span></div>
+<div><i>G1~G4 판정 ×2</i><span>체크리스트 102항목을 그룹별로. 한 번이라도 걸리면 수정</span><span class="tag">고치기용</span></div>
+<div><i>최종 판정 ×1</i><span>그룹별 재판정 → 점수</span><span class="tag n">기록용</span></div>
+</div>
+<p class="ex warn"><b>아직 하지 않는 평가:</b> 정답과 풀이가 수학적으로 맞는지 직접 계산하는 검증, 정규식 같은 자동 검사. "그럴듯한 틀을 먼저 짠다"는 결정에 따라 보류 중입니다.</p>
+</div>
+</section>
+
+<section class="band alt" id="trace">
+<div class="in">
+<h2>문항 하나의 경로: 미적분II P01</h2>
+<div class="steps">
+<div class="step"><div class="k">베이스</div><div><p>2027 수능 미적분 30. |f| = |sin x|(…) 와 미분가능성으로 구간마다 부호 가지를 고르는 문항.</p></div></div>
+<div class="step"><div class="k">①③</div><div><p><b>파생 대상:</b> 모든 x에서 4f³ − 3f = b cos x 를 만족하는 미분가능 함수 f. 3배각 공식 꼴이라 f는 cos((x+mπ)/3) 여섯 가지 중 하나가 된다.<br><b>숨은 조건:</b> "어떤 구간의 모든 x에서 f(x) &lt; f(x+2π)". 주기 2π인 등식의 해가 2π 옮겼더니 커진다는, 불가능해 보이는 부등식. |b|&lt;1을 지우고 가지 하나만 남긴다.</p></div></div>
+<div class="step"><div class="k">⑤</div><div><p>직접 조건 없이 (가)(나) 두 조건, 묻는 값 ∫₀^{3π} x f(x) dx, 정답 18로 조립.</p></div></div>
+<div class="step"><div class="k">G1·G2</div><div><p>걸린 항목 없음 → 수정 없이 통과.</p></div></div>
+<div class="step"><div class="k">G3</div><div><p>F7(조건 형태가 답을 암시) 위반, I2·J1 경계 → (나)의 구간을 (−π, 2π)에서 (π, 4π)로, 묻는 값을 ∫_{2π}^{5π} x f(x) dx로 바꿈. 정답 18 유지.</p></div></div>
+<div class="step"><div class="k">G4</div><div><p>H2(시험 체제·응답 형식) 경계 → 발문은 그대로 두고 자리 표기만 확정. (출제 자리 기본값 오류였고, 지금은 고침)</p></div></div>
+<div class="step"><div class="k">최종</div><div><p>점수 [0, 1, 7.5]: 하드 위반 0, 하드 경계 1(H2). 정답 검증은 안 됨.</p></div></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="cost">
+<div class="in">
+<h2>비용은 ③과 최적화가 대부분</h2>
+<p>베이스 1개로 6개를 만들 때의 호출 수입니다. 6개는 병렬로 돌아서, 1개만 만들어도 40분 정도는 걸립니다.</p>
+<div class="bars">
+<div><span>① 파생 대상</span><div class="bar" style="width:5%">7</div></div>
+<div><span>② 미지 대상</span><div class="bar" style="width:1%">1</div></div>
+<div><span>③ 숨은 조건</span><div class="bar" style="width:40%;background:#ff6f59">36</div></div>
+<div><span>⑤ 조립</span><div class="bar" style="width:7%">6</div></div>
+<div><span>G1~G4 판정</span><div class="bar" style="width:53%">48</div></div>
+<div><span>G1~G4 수정</span><div class="bar" style="width:21%">약 19</div></div>
+<div><span>최종 판정</span><div class="bar" style="width:27%">24</div></div>
+</div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>실행</th><th>드래프트</th><th>최적화</th><th>합계</th><th>문항당</th></tr></thead>
+<tbody>
+<tr><td>미적분I r4</td><td>약 35분 · $31</td><td>12분 · $22</td><td>약 50분 · $53</td><td>약 $9</td></tr>
+<tr><td>미적분II r1</td><td>$36 (한도 대기로 시간 왜곡)</td><td>18분 · $27</td><td>약 1시간 · $63</td><td>약 $10.5</td></tr>
+</tbody></table></div>
+<p style="font-size:14px;color:var(--mute)">금액은 claude CLI가 보고한 API 환산액입니다. 실제로는 구독 사용량에서 차감됩니다.</p>
+</div>
+</section>
+
+<section class="band alt" id="issues">
+<div class="in">
+<h2>알려진 문제와 다음에 고칠 곳</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>문제</th><th>근거 (최종 플로우 12개)</th><th>고칠 방법</th><th>상태</th></tr></thead>
+<tbody>
+<tr><td><b>G3이 너무 많이, 크게 고친다</b></td><td>12개 모두 G3 수정. 걸린 항목 대부분이 판단이 갈리는 소프트 경계(J1 10회, F7 9회). 정답이 바뀐 9번 중 5번이 G3</td><td>G3은 위반만 고치거나 두 판정 모두 걸린 항목만 고친다. 정답을 바꾸는 수정은 하드 위반일 때만</td><td><span class="tag c">미정</span></td></tr>
+<tr><td><b>뒤 그룹이 앞 그룹 수정을 되돌린다</b></td><td>미적분I P06: G2가 넣은 문장을 G3이 지움 → 최종에 교육과정 위반 재등장</td><td>앞 그룹의 변경 내역을 넘기고 "되돌리지 말 것"</td><td><span class="tag c">미정</span></td></tr>
+<tr><td><b>바뀐 정답을 아무도 확인하지 않는다</b></td><td>12개 중 6개에서 정답이 바뀜</td><td>최종 문항을 정답 모르는 채 따로 풀게 해 대조 (문항당 1~2회)</td><td><span class="tag n">보류 결정</span></td></tr>
+<tr><td>수정 중 기하 소재 재유입</td><td>미적분I P02에서 "도형의 넓이"</td><td>수정 프롬프트에 금지 블록</td><td><span class="tag">고침</span></td></tr>
+<tr><td>출제 자리 기본값 오류</td><td>미적분II 6개 모두 H2 경계</td><td>과목별 자리 설정</td><td><span class="tag">고침</span></td></tr>
+<tr><td>① 입력 누락</td><td>선택 단계에 베이스 정보, 상세화 단계에 기출 전체 목록이 빠짐</td><td>입력에 추가</td><td><span class="tag c">미정</span></td></tr>
+</tbody></table></div>
+<p style="font-size:14px;color:var(--mute)">코드: <code>tools/schema/extract.py</code>(스키마 추출), <code>tools/similarity/hybrid.py</code>(유사도), <code>tools/db/build_db.py</code>(DB), <code>tools/gen/pool.py</code>(드래프트 ①~⑤), <code>tools/opt/loop.py --once</code>(닫힌 최적화), <code>tools/subjects.py</code>(과목 설정, 환경변수 SUBJECT).</p>
+</div>
+</section>
+
+</body>
+</html>

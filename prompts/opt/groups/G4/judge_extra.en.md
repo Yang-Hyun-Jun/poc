@@ -1,0 +1,1 @@
+- Split the item stem (발문) into sentences and check each sentence against the items one at a time. Any sentence pattern or expression not seen in KICE (평가원) past exam item stems counts as `경계` or worse under the convention (관행) items.

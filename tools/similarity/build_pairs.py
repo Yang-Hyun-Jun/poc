@@ -6,13 +6,17 @@
 """
 import json, pathlib, random, itertools, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-SD = ROOT / "data/processed/killer/schema_v03"; OUT = SD / "similarity"
-sys.path.insert(0, str(ROOT / "tools/render")); from build_pairs_viewer import PAIRS
+sys.path.insert(0, str(ROOT / "tools")); import subjects as SUBJ
+SD = SUBJ.SD; OUT = SUBJ.SIM; OUT.mkdir(parents=True, exist_ok=True)
+if SUBJ.CODE == "calc1":
+    sys.path.insert(0, str(ROOT / "tools/render")); from build_pairs_viewer import PAIRS
+else:
+    PAIRS = []  # 정답 쌍은 미적분I에만 있다
 
 recs = [json.loads(l) for l in open(SD / "all.jsonl")]
 probs = {}
-for i in range(9):
-    for l in open(SD / f"input_{i}.jsonl"):
+for f_in in SUBJ.inputs():
+    for l in open(f_in):
         p = json.loads(l); probs[p["id"]] = p["problem"]
 
 items = {}

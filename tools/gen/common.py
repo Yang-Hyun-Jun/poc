@@ -1,57 +1,70 @@
 """생성 실험 공통: LLM 호출(claude CLI), JSON 추출, DB 레퍼런스 팩."""
-import json, sqlite3, subprocess, pathlib, re, time
+import json, sqlite3, subprocess, pathlib, re, time, os
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-SD = ROOT / "data/processed/killer/schema_v03"
-DB = SD / "calc1_killer.sqlite"
+import sys as _sys; _sys.path.insert(0, str(ROOT / "tools"))
+import subjects as SUBJ  # 환경변수 SUBJECT로 과목 선택
+SD, DB = SUBJ.SD, SUBJ.DB
 OUT = ROOT / "data/processed/killer/gen_exp"; OUT.mkdir(exist_ok=True)
 MODEL = "opus"
 
-NOVELTY = """### 참신함(낯섦)의 정의
-참신함은 **다르기만 한 것이 아니라 낯설어야 한다.**
-- 기출을 모두 풀어 본 학생이 처음 보고 "이런 건 처음 본다"고 느껴야 한다.
-- 그러면서도 수능 미적분I의 언어와 도구로 자연스럽게 해석할 수 있어야 한다.
-
-다음은 낯섦이 아니다.
-- 기출 장치에서 숫자, 차수, 구간, 문자만 바꾼 것
-- 기출 장치 두 개를 그대로 이어 붙인 것
-- 미적분I 범위 밖의 개념을 끌어온 것: 지수·로그·삼각함수, 수열, 미적분II 내용 등
-- 이유 없이 복잡하게만 만든 것
-
-낯섦 척도 (1~5)
-1. 기출 패턴 그대로다. 표현만 바뀌었다.
-2. 익숙한 장치의 변형이다. 숫자, 구간, 차수 수준.
-3. 익숙한 장치들의 새로운 조합이다.
-4. 처음 보는 장치나 관점이다. 다만 기출의 사고를 연장하면 닿는다.
-5. 처음 보는 장치나 관점이고, 해석하는 순간이 하나의 발견처럼 느껴진다.
-
-### 미적분I 범위
-- 다항함수 중심의 함수의 극한과 연속, 미분, 적분
-- 절댓값, 구간별 정의, 극한 기호, 정적분으로 정의한 함수, 개수 함수 등은 사용 가능하다."""
-
-DERIVED_DEF = """### 파생 대상과 논리 유사의 정의
-- **파생 대상**은 미지의 대상(주로 함수 f)을 특정 방식으로 비춰 보여 주는 장치(렌즈)다.
-  - 해석하면 어떤 작업 대상으로 환원된다.
-  - f의 어떤 성질(노출 성질)을 드러낸다. 예: 근의 위치, 근의 중복도, 근 간격, 부호 변화점, 극값의 위치와 높이, 접합점의 값과 미분계수, 교차점
-- 두 파생 대상이 **논리적으로 유사**하다는 것은 같은 렌즈이고 같은 노출 성질을 드러낸다는 뜻이다.
-- **사슬**: 원문에서 해석된 꼴까지 수학적 어휘가 바뀌는 번역 단계의 나열이다. 화살표 수 = 단계 수."""
+import prompts as _PR  # 정의 블록 원본: prompts/common/ (실험 1~3 스크립트가 이 상수를 쓴다)
+NOVELTY = _PR.render("common/novelty")
+DERIVED_DEF = _PR.render("common/derived_def")
 
 
-def llm(prompt, retries=2):
+# 백엔드 선택: 환경변수 LLM. 없으면 claude CLI(opus).
+#   LLM=deploy:deepseek-ai/deepseek-v4.1-flash-1214   → Deploy(deploy.com) OpenAI 호환 API
+# Deploy 키: 환경변수 DEPLOY_API_KEY 또는 ~/.config/celetial/deploy_api_key (저장소 밖)
+LLM = os.environ.get("LLM", "")
+DEPLOY_URL = "https://api-cdn.deploy.com/api/v1/chat/completions"
+DEPLOY_PRICE = {"deepseek-ai/deepseek-v4.1-flash-1214": (0.10, 0.35, 0.003),  # $/M 입력, 출력, 캐시 읽기 (2026-12-22 가격표)
+                "deepseek-ai/deepseek-v4.1-flash-1017": (0.10, 0.35, 0.003)}
+
+
+def _deploy_key():
+    k = os.environ.get("DEPLOY_API_KEY")
+    if k: return k.strip()
+    return (pathlib.Path.home() / ".config/celetial/deploy_api_key").read_text().strip()
+
+
+def _deploy(prompt, model):
+    """한 번 호출 → (본문 텍스트, 비용 $, usage). 사고 과정(reasoning_content)은 본문에 넣지 않는다."""
+    import urllib.request
+    body = json.dumps({"model": model, "messages": [{"role": "user", "content": prompt}],
+                       "reasoning_effort": os.environ.get("REASONING", "high")}).encode()
+    req = urllib.request.Request(DEPLOY_URL, body, {"Authorization": "Bearer " + _deploy_key(), "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=2400) as r: res = json.loads(r.read())
+    u = res.get("usage", {}); pi, po, pc = DEPLOY_PRICE.get(model, (0, 0, 0))
+    cached = (u.get("prompt_tokens_details") or {}).get("cached_tokens", 0) or 0
+    cost = ((u.get("prompt_tokens", 0) - cached) * pi + cached * pc + u.get("completion_tokens", 0) * po) / 1e6
+    return res["choices"][0]["message"].get("content") or "", cost, u
+
+
+def llm(prompt, retries=4):
     last = ""
     for _ in range(retries + 1):
-        r = subprocess.run(["claude", "-p", "--model", MODEL, "--output-format", "json", "--tools", ""],
-                           input=prompt, capture_output=True, text=True, cwd="/private/tmp", timeout=2400)
         try:
-            res = json.loads(r.stdout)
-            txt = res.get("result", "")
-            obj = extract_json(txt)
-            if obj is not None:
-                return obj, res.get("total_cost_usd", 0.0), txt
-            last = txt
+            if LLM.startswith("deploy:"):
+                txt, cost, _u = _deploy(prompt, LLM.split(":", 1)[1])
+                obj = extract_json(txt)
+                if obj is not None: return obj, cost, txt
+                last = txt
+            else:
+                r = subprocess.run(["claude", "-p", "--model", MODEL, "--output-format", "json", "--tools", ""],
+                                   input=prompt, capture_output=True, text=True, cwd="/private/tmp", timeout=2400)
+                try:
+                    res = json.loads(r.stdout)
+                    txt = res.get("result", "")
+                    obj = extract_json(txt)
+                    if obj is not None:
+                        return obj, res.get("total_cost_usd", 0.0), txt
+                    last = txt
+                except Exception as e:
+                    last = f"{e} {r.stdout[:300]} {r.stderr[:300]}"
         except Exception as e:
-            last = f"{e} {r.stdout[:300]} {r.stderr[:300]}"
-        time.sleep(2)
+            last = f"{type(e).__name__}: {e}"
+        time.sleep(5 * 3 ** _)  # 5, 15, 45, 135초: CLI 시작 지연·일시 오류에 대비
     raise RuntimeError("LLM JSON 실패: " + last[:500])
 
 

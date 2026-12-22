@@ -13,7 +13,9 @@
 import json, pathlib, random, subprocess, sys, argparse, itertools, concurrent.futures as cf
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-SIM = ROOT / "data/processed/killer/schema_v03/similarity"
+sys.path.insert(0, str(ROOT / "tools")); import subjects as SUBJ
+import prompts as PR  # 판정 기준 v1.1(과목 공통): prompts/db/judge (언어: PROMPT_LANG=ko|en)
+SIM = SUBJ.SIM
 G = 8
 _sub = next((sys.argv[i + 1] for i, a in enumerate(sys.argv) if a == "--subset"), None)
 SUBSET = set(json.load(open(SIM / _sub))) if _sub else None
@@ -42,7 +44,8 @@ def tiles():
     return out
 
 
-def build_prompt(kind, ps, seed):
+def build_vars(kind, ps, seed):
+    """prompts/db/judge 의 입력 데이터. 항목 순서와 쌍 순서·X/Y 방향을 seed로 섞는다."""
     rnd = random.Random(seed)
     keys = sorted({k for p in ps for k in (p["X"], p["Y"])})
     rnd.shuffle(keys)
@@ -56,10 +59,11 @@ def build_prompt(kind, ps, seed):
     for p in rnd.sample(ps, len(ps)):
         x, y = (p["X"], p["Y"]) if rnd.random() < .5 else (p["Y"], p["X"])
         plist.append(json.dumps({"pair_id": p["pair_id"], "종류": kind, "X": num[x], "Y": num[y]}, ensure_ascii=False))
-    return (open(SIM / "JUDGE_PROMPT.md").read()
-            + "\n\n---\n\n## 이번 입력\n\n항목 본문은 아래 `항목` 목록에 한 번씩만 있다. 쌍의 X, Y는 항목 번호로 참조한다.\n\n### 항목\n"
-            + "\n".join(blocks) + "\n\n### 판정할 쌍\n" + "\n".join(plist)
-            + f"\n\n위 {len(plist)}개 쌍을 모두 판정하여 쌍마다 JSON 한 줄씩 출력하라. JSON 줄 외의 텍스트는 쓰지 마라.")
+    return {"items": "\n".join(blocks), "pairs": "\n".join(plist), "n": len(plist)}
+
+
+def build_prompt(kind, ps, seed):
+    return PR.render("db/judge", **build_vars(kind, ps, seed))
 
 
 def run_tile(t, model):

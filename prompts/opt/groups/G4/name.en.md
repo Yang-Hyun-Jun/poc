@@ -1,0 +1,1 @@
+Item stem and notation

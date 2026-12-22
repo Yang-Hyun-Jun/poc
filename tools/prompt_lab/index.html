@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>프롬프트 실험실</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#fff; --ink:#1b1f24; --mute:#6a737d; --faint:#9aa3ad; --line:#e3e6ea; --line2:#eef0f3;
+  --acc:#2f5bea; --acc-bg:#eef2fe; --var:#8a3ffc; --var-bg:#f3ecff; --inc:#0b7a5c; --inc-bg:#e6f6f0;
+  --warn:#b54708; --warn-bg:#fff4e5; --err:#c0262d; --ok:#1a7f37;
+  --mono:"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;
+  --split:56%;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:14px/1.55 Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif}
+button,select,input{font:inherit;color:inherit}
+.app{display:grid;grid-template-rows:52px 1fr;height:100vh}
+header{display:flex;align-items:center;gap:14px;padding:0 16px;background:var(--panel);border-bottom:1px solid var(--line)}
+header h1{font-size:15px;font-weight:700;margin:0 8px 0 0;letter-spacing:-.01em}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.seg button{border:0;background:transparent;padding:5px 11px;cursor:pointer;font-size:13px;color:var(--mute)}
+.seg button.on{background:var(--ink);color:#fff}
+.sp{flex:1}
+.btn{border:1px solid var(--line);background:var(--panel);border-radius:7px;padding:5px 12px;cursor:pointer;font-size:13px}
+.btn:hover{border-color:#c9ced5}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+.btn.pri:disabled{opacity:.6;cursor:default}
+.btn:disabled{opacity:.5;cursor:default}
+.lbl{font-size:12px;color:var(--mute)}
+select{border:1px solid var(--line);border-radius:7px;padding:4px 8px;background:var(--panel)}
+.main{display:grid;grid-template-columns:236px minmax(0,1fr) minmax(0,1fr);min-height:0}
+nav{border-right:1px solid var(--line);overflow:auto;padding:10px 0 30px;background:#fbfbfc}
+nav .stage{font-size:12px;font-weight:700;color:var(--faint);letter-spacing:.04em;padding:12px 16px 4px}
+nav .it{display:flex;align-items:center;gap:6px;padding:5px 16px;cursor:pointer;font-size:13px;border-left:3px solid transparent}
+nav .it:hover{background:var(--line2)}
+nav .it.on{background:var(--acc-bg);border-left-color:var(--acc);font-weight:600}
+nav .it .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+nav .it .n{font-size:11px;color:var(--faint)}
+nav .it .dot{width:7px;height:7px;border-radius:50%;background:var(--warn);display:none}
+nav .it.dirty .dot{display:block}
+nav .blk{font-family:var(--mono);font-size:12px}
+nav details summary{cursor:pointer;list-style:none}
+nav details summary::-webkit-details-marker{display:none}
+.col{display:flex;flex-direction:column;min-height:0;min-width:0}
+.panel{background:var(--panel);display:flex;flex-direction:column;min-height:0}
+.ph{display:flex;align-items:center;gap:8px;padding:8px 14px;border-bottom:1px solid var(--line);flex-wrap:wrap;min-height:46px}
+.ph .t{font-weight:700;font-size:13px}
+.ph .path{font-family:var(--mono);font-size:12px;color:var(--mute)}
+.ph .dirty{font-size:12px;color:var(--warn);font-weight:600}
+.sub{padding:6px 14px;border-bottom:1px solid var(--line2);font-size:12px;color:var(--mute);display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.chip{display:inline-flex;align-items:center;font-family:var(--mono);font-size:11.5px;padding:1px 7px;border-radius:5px;cursor:pointer;border:1px solid transparent}
+.chip.inc{background:var(--inc-bg);color:var(--inc)} .chip.inc:hover{border-color:var(--inc)}
+.chip.var{background:var(--var-bg);color:var(--var)} .chip.var:hover{border-color:var(--var)}
+.chip.step{background:var(--acc-bg);color:var(--acc)}
+.body{flex:1;overflow:auto;min-height:0}
+textarea.ed{width:100%;height:100%;border:0;outline:0;resize:none;padding:16px 18px;font:13px/1.65 var(--mono);color:var(--ink);background:#fff;tab-size:2}
+.md{padding:14px 22px 40px;max-width:900px}
+.md h1,.md h2,.md h3,.md h4{line-height:1.3;margin:1.2em 0 .5em} .md h1{font-size:19px} .md h2{font-size:16.5px} .md h3{font-size:15px} .md h4{font-size:14px}
+.md p{margin:.55em 0} .md ul,.md ol{padding-left:1.4em;margin:.4em 0} .md li{margin:.15em 0}
+.md code{font-family:var(--mono);font-size:12.5px;background:var(--line2);padding:1px 4px;border-radius:4px}
+.md pre{background:#f7f8fa;border:1px solid var(--line2);border-radius:7px;padding:10px 12px;overflow:auto;white-space:pre-wrap;word-break:break-word}
+.md pre code{background:none;padding:0}
+.md hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+.md .chip{font-size:12px}
+.md .val{white-space:pre-wrap;background:#f4f0fb;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.md .val.miss{color:var(--err);font-family:var(--mono)}
+.md .inc-open{display:block;margin:8px 0;border:1px dashed var(--inc);border-radius:8px;padding:2px 14px 6px;background:#fbfefd}
+.md .inc-open>.cap{font-family:var(--mono);font-size:11px;color:var(--inc);margin:6px 0 0}
+.right{display:grid;grid-template-rows:var(--split) 6px minmax(0,1fr);min-height:0;border-left:1px solid var(--line)}
+.split{background:var(--line);cursor:row-resize} .split:hover{background:#c9ced5}
+.tabs{display:inline-flex;gap:2px}
+.tabs button{border:0;background:transparent;padding:4px 10px;border-radius:6px;cursor:pointer;font-size:13px;color:var(--mute)}
+.tabs button.on{background:var(--line2);color:var(--ink);font-weight:600}
+pre.out{margin:0;padding:14px 16px;font:12.5px/1.6 var(--mono);white-space:pre-wrap;word-break:break-word}
+.meta{display:flex;gap:12px;flex-wrap:wrap;padding:8px 16px;border-bottom:1px solid var(--line2);font-size:12px;color:var(--mute)}
+.meta b{color:var(--ink);font-weight:600}
+.empty{padding:28px 18px;color:var(--faint);font-size:13px}
+.err{color:var(--err)}
+.vars{padding:8px 12px 30px}
+.vc{border:1px solid var(--line);border-radius:8px;margin:8px 0;overflow:hidden}
+.vc.flash{box-shadow:0 0 0 2px var(--var)}
+.vc .vh{display:flex;align-items:center;gap:8px;padding:6px 10px;background:#fafbfc;cursor:pointer;font-size:12.5px}
+.vc .vh .k{font-family:var(--mono);color:var(--var);font-weight:600}
+.vc .vh .len{color:var(--faint);font-size:11.5px}
+.vc pre{margin:0;padding:8px 10px;font:12px/1.55 var(--mono);white-space:pre-wrap;word-break:break-word;max-height:150px;overflow:auto;border-top:1px solid var(--line2)}
+.vc.open pre{max-height:none}
+.note{font-size:12px;color:var(--mute);padding:6px 16px}
+.hist{padding:6px 0}
+.hist .h{display:grid;grid-template-columns:150px 40px 60px 1fr 70px;gap:8px;padding:7px 16px;font-size:12.5px;cursor:pointer;border-bottom:1px solid var(--line2)}
+.hist .h:hover{background:var(--line2)} .hist .h.on{background:var(--acc-bg)}
+.badge{display:inline-block;font-size:11px;padding:0 6px;border-radius:4px;background:var(--line2);color:var(--mute)}
+.badge.w{background:var(--warn-bg);color:var(--warn)}
+.spin{display:inline-block;width:10px;height:10px;border:2px solid #fff;border-right-color:transparent;border-radius:50%;animation:r .8s linear infinite;vertical-align:-1px;margin-right:5px}
+@keyframes r{to{transform:rotate(360deg)}}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:.92}
+.json .k{color:#0550ae} .json .s{color:#0a3069} .json .n{color:#953800} .json .b{color:#8250df}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>프롬프트 실험실</h1>
+    <span class="lbl">언어</span>
+    <div class="seg" id="lang"><button data-v="ko" class="on">한국어</button><button data-v="en">English</button></div>
+    <span class="sp"></span>
+    <span class="lbl" id="runTarget"></span>
+    <span class="lbl">모델</span><select id="model"></select>
+    <button class="btn pri" id="run" title="⌘/Ctrl + Enter">실행</button>
+  </header>
+  <div class="main">
+    <nav id="nav"></nav>
+    <section class="col panel" id="left">
+      <div class="ph">
+        <span class="t" id="fTitle"></span><span class="path" id="fPath"></span><span class="dirty" id="fDirty"></span>
+        <span class="sp"></span>
+        <div class="seg" id="mode"><button data-v="render" class="on">렌더</button><button data-v="edit">편집</button></div>
+        <button class="btn" id="revert" disabled>되돌리기</button>
+        <button class="btn" id="save" disabled title="⌘/Ctrl + S">저장</button>
+      </div>
+      <div class="sub" id="fSub"></div>
+      <div class="body" id="fBody"></div>
+    </section>
+    <section class="right" id="right">
+      <div class="col panel">
+        <div class="ph">
+          <span class="t">LLM 답변</span>
+          <div class="tabs" id="rTabs"><button data-v="now" class="on">이번 실행</button><button data-v="orig">원래 답변</button><button data-v="hist">실행 기록</button></div>
+          <span class="sp"></span>
+          <div class="seg" id="rView"><button data-v="json" class="on">JSON</button><button data-v="text">텍스트</button></div>
+        </div>
+        <div class="body" id="rBody"></div>
+      </div>
+      <div class="split" id="split"></div>
+      <div class="col panel">
+        <div class="ph">
+          <span class="t">입력 데이터</span>
+          <select id="sample" style="max-width:340px"></select>
+          <span class="sp"></span>
+          <div class="tabs" id="iTabs"><button data-v="vars" class="on">변수</button><button data-v="final">최종 프롬프트</button></div>
+        </div>
+        <div class="body" id="iBody"></div>
+      </div>
+    </section>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const api = async (path, body) => {
+  const r = await fetch(path, body ? {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)} : {});
+  const j = await r.json(); if (!r.ok && !j.error) j.error = r.statusText; return j;
+};
+const toast = m => { const t = $("#toast"); t.textContent = m; t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 1800); };
+
+const S = {
+  cat:null, lang:"ko", mode:"render", step:null, file:null,
+  files:{},            // name -> {ko, en, includes, used_by}
+  buf:{},              // "name.lang" -> edited text (only when different from disk)
+  samples:{}, sampleSel:{}, sampleData:{},
+  rTab:"now", rView:"json", iTab:"vars",
+  last:{},             // step -> last run record shown
+  running:{},          // step -> start time
+  render:null, renderErr:null,
+};
+const key = (n, l) => `${n}.${l}`;
+const disk = (n, l) => (S.files[n] || {})[l];
+const cur = (n, l) => key(n, l) in S.buf ? S.buf[key(n, l)] : disk(n, l);
+const isDirty = (n, l) => key(n, l) in S.buf;
+const isStep = n => S.cat.steps.some(s => s.name === n);
+const stepInfo = n => S.cat.steps.find(s => s.name === n);
+
+async function loadFile(n, force) {
+  if (!S.files[n] || force) S.files[n] = await api("/api/file?name=" + encodeURIComponent(n));
+  return S.files[n];
+}
+
+// ───────── nav ─────────
+function drawNav() {
+  let h = "", stage = null;
+  for (const s of S.cat.steps) {
+    if (s.stage !== stage) { stage = s.stage; h += `<div class="stage">${esc(stage)}</div>`; }
+    h += item(s.name, `${esc(s.title)}`, s.n_samples ? `<span class="n">${s.n_samples}</span>` : "");
+  }
+  const groups = {};
+  for (const b of S.cat.blocks) { const g = b.split("/").slice(0, b.startsWith("opt/groups/") ? 3 : 1).join("/"); (groups[g] = groups[g] || []).push(b); }
+  h += `<div class="stage">블록 (다른 프롬프트에 포함)</div>`;
+  for (const [g, bs] of Object.entries(groups)) {
+    const open = bs.includes(S.file) ? " open" : "";
+    h += `<details${open}><summary class="it blk"><span class="nm">▸ ${esc(g)}/</span></summary>` + bs.map(b => item(b, esc(b.slice(g.length + 1)), "", "blk")).join("") + `</details>`;
+  }
+  $("#nav").innerHTML = h;
+  function item(n, label, extra, cls = "") {
+    const d = S.cat.langs.some(l => isDirty(n, l)) ? " dirty" : "";
+    return `<div class="it ${cls}${n === S.file ? " on" : ""}${d}" data-n="${esc(n)}"><span class="nm">${label}</span><span class="dot"></span>${extra}</div>`;
+  }
+}
+$("#nav").addEventListener("click", e => { const it = e.target.closest(".it[data-n]"); if (it) open(it.dataset.n); });
+
+async function open(n) {
+  await loadFile(n);
+  S.file = n;
+  if (isStep(n)) S.step = n;
+  else if (!S.step || !S.files[n].used_by.includes(S.step)) { const u = S.files[n].used_by.find(isStep); if (u) S.step = u; }
+  if (S.step) await ensureSamples(S.step);
+  await preload(n);
+  drawNav(); drawFile(); drawRight(); refreshRender();
+}
+
+// ───────── left: prompt ─────────
+function resolvePath(p) {
+  const v = sampleVars();
+  return p.replace(/\$(\w+)/g, (m, k) => v && v[k] != null ? v[k] : m);
+}
+function drawFile() {
+  const n = S.file, l = S.lang, f = S.files[n];
+  const st = stepInfo(n);
+  $("#fTitle").textContent = st ? st.title : "블록";
+  $("#fPath").textContent = `prompts/${n}.${l}.md`;
+  $("#fDirty").textContent = isDirty(n, l) ? "● 저장 안 됨" : "";
+  $("#save").disabled = $("#revert").disabled = !isDirty(n, l);
+  let sub = "";
+  if (st) sub += `<span>${esc(st.desc)}</span><span class="badge">${esc(st.code)}</span>`;
+  else if (f.used_by.length) sub += `쓰는 곳: ` + f.used_by.map(u => `<span class="chip ${isStep(u) ? "step" : "inc"}" data-open="${esc(u)}">${esc(u)}</span>`).join(" ");
+  if (S.step && S.step !== n) sub += ` <span class="sp"></span><span>실행 단계: <span class="chip step" data-open="${esc(S.step)}">${esc(S.step)}</span></span>`;
+  $("#fSub").innerHTML = sub || `<span>이 블록을 쓰는 프롬프트가 없다</span>`;
+  const text = cur(n, l);
+  const body = $("#fBody");
+  if (text == null) { body.innerHTML = `<div class="empty">${l === "en" ? "영어" : "한국어"} 파일이 아직 없다. 편집에서 쓰고 저장하면 만들어진다.</div>`; if (S.mode !== "edit") return; }
+  if (S.mode === "edit") {
+    body.innerHTML = `<textarea class="ed" spellcheck="false"></textarea>`;
+    const ta = body.firstChild; ta.value = text ?? "";
+    ta.addEventListener("input", () => {
+      if (ta.value === (disk(n, l) ?? "")) delete S.buf[key(n, l)]; else S.buf[key(n, l)] = ta.value;
+      $("#fDirty").textContent = isDirty(n, l) ? "● 저장 안 됨" : ""; $("#save").disabled = $("#revert").disabled = !isDirty(n, l);
+      markNavDirty(); refreshRenderSoon();
+    });
+  } else body.innerHTML = `<div class="md">${mdTemplate(text ?? "")}</div>`, typeset(body);
+}
+async function preload(n, depth = 0) {
+  if (depth > 6) return;
+  const t = cur(n, S.lang); if (t == null) return;
+  for (const m of t.matchAll(/\{\{>\s*([^}\s]+)\s*\}\}/g)) {
+    const p = resolvePath(m[1]); if (p.includes("$")) continue;
+    try { await loadFile(p); await preload(p, depth + 1); } catch (e) {}
+  }
+}
+function markNavDirty() {
+  document.querySelectorAll("#nav .it[data-n]").forEach(el => el.classList.toggle("dirty", S.cat.langs.some(l => isDirty(el.dataset.n, l))));
+}
+function expandText(t, depth = 0) {
+  t = t.replace(/^[ \t]*(\{\{>\s*[^}\s]+\s*\}\})[ \t]*\n/gm, (m, inc) => { const x = expandText(inc, depth); return x === "" ? "" : x + "\n"; });  // 혼자 있는 줄이 비면 줄째 없앤다
+  return t.replace(/\{\{>\s*([^}\s]+)\s*\}\}/g, (m, p) => {
+    const rp = resolvePath(p);
+    if (depth > 6 || !S.files[rp]) return m;
+    const inner = cur(rp, S.lang); return inner == null ? m : expandText(inner.replace(/\n+$/, ""), depth + 1);
+  });
+}
+function fillVars(t) {
+  // 변수 자리에 실제 값을 그대로 넣는다. JSON 값은 보기 좋게 json 코드 블록으로.
+  const sv = sampleVars() || {}, subj = (S.render && S.render.subject_vars) || {};
+  return t.replace(/\{\{([A-Za-z_]\w*)\}\}/g, (m, v) => {
+    const val = v in sv ? String(sv[v]) : subj[v];
+    if (val == null) return m;
+    const x = val.trim();
+    if (/^[\[{]/.test(x)) {
+      try { return "\n```json\n" + JSON.stringify(JSON.parse(x), null, 2) + "\n```\n"; } catch (e) {}
+      // JSON 한 줄씩(JSONL): 줄마다 객체 하나를 "키: 값" 목록으로 풀어 쓴다. 문자열의 이스케이프가 풀려 LaTeX가 제대로 렌더된다.
+      try { return "\n\n" + x.split("\n").filter(l => l.trim()).map(l => objMd(JSON.parse(l))).join("\n\n---\n\n") + "\n\n"; } catch (e) {}
+    }
+    return val;
+  });
+}
+function objMd(o) {
+  if (typeof o !== "object" || o === null || Array.isArray(o)) return "`" + JSON.stringify(o) + "`";
+  const v = x => typeof x === "string" ? x.trim()
+    : Array.isArray(x) && x.every(y => typeof y === "string") ? x.map(y => y.trim()).join(" → ")
+    : x == null ? "" : typeof x === "object" ? "`" + JSON.stringify(x) + "`" : String(x);
+  return Object.entries(o).map(([k, x]) => `**${k}**: ${v(x)}`).join("  \n");
+}
+function mdTemplate(t) {
+  // 포함 블록·변수를 실제 내용으로 채운 뒤 전체를 마크다운으로 렌더한다. 수식($...$)은 마크다운이 망가뜨리지 않게 보호했다가 KaTeX로 그린다.
+  t = fillVars(expandText(t));
+  const math = [];
+  t = t.replace(/```[\s\S]*?```|`[^`\n]*`/g, m => { math.push(m); return `@@M${math.length - 1}@@`; })   // 코드는 그대로 둔다
+       .replace(/\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g, m => { math.push(m); return `@@M${math.length - 1}@@`; });
+  const restore = h => h.replace(/@@M(\d+)@@/g, (m, i) => math[+i].startsWith("`") ? marked.parse(math[+i]).replace(/^<p>|<\/p>\n?$/g, "") : esc(math[+i]));
+  return restore(marked.parse(t, {gfm:true, breaks:true}));
+}
+function typeset(el) {
+  if (window.renderMathInElement) try { renderMathInElement(el, {delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}], throwOnError:false, ignoredTags:["textarea","pre","code"]}); } catch (e) {}
+}
+document.addEventListener("click", e => {
+  const o = e.target.closest("[data-open]"); if (o) { if (!o.dataset.open.includes("$")) open(o.dataset.open); return; }
+  const v = e.target.closest(".chip.var[data-var]"); if (v) showVar(v.dataset.var);
+});
+$("#mode").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; S.mode = b.dataset.v; seg("#mode", S.mode); drawFile(); });
+$("#lang").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; S.lang = b.dataset.v; seg("#lang", S.lang); drawFile(); refreshRender(); drawRun(); });
+function seg(sel, v) { document.querySelectorAll(sel + " button").forEach(b => b.classList.toggle("on", b.dataset.v === v)); }
+$("#save").addEventListener("click", save);
+$("#revert").addEventListener("click", () => { delete S.buf[key(S.file, S.lang)]; drawFile(); markNavDirty(); refreshRender(); });
+async function save() {
+  const n = S.file, l = S.lang; if (!isDirty(n, l)) return;
+  const r = await api("/api/file", {name:n, lang:l, text:S.buf[key(n, l)]});
+  if (r.error) return toast("저장 실패: " + r.error);
+  delete S.buf[key(n, l)]; S.files = {};   // 포함 관계가 바뀌었을 수 있다
+  await loadFile(n); drawFile(); markNavDirty(); refreshRender(); toast("저장: " + r.saved);
+}
+window.addEventListener("keydown", e => {
+  if ((e.metaKey || e.ctrlKey) && e.key === "s") { e.preventDefault(); save(); }
+  if ((e.metaKey || e.ctrlKey) && e.key === "Enter") { e.preventDefault(); run(); }
+});
+window.addEventListener("beforeunload", e => { if (Object.keys(S.buf).length) { e.preventDefault(); e.returnValue = ""; } });
+
+// ───────── samples / render ─────────
+async function ensureSamples(step) {
+  if (!S.samples[step]) S.samples[step] = await api("/api/samples?name=" + encodeURIComponent(step));
+  if (!S.sampleSel[step] && S.samples[step].length) S.sampleSel[step] = S.samples[step][0].id;
+  const id = S.sampleSel[step];
+  if (id && !S.sampleData[step + "|" + id]) S.sampleData[step + "|" + id] = await api(`/api/sample?name=${encodeURIComponent(step)}&id=${encodeURIComponent(id)}`);
+}
+function curSample() { return S.step && S.sampleSel[S.step] ? S.sampleData[S.step + "|" + S.sampleSel[S.step]] : null; }
+function sampleVars() { const s = curSample(); return s && s.vars; }
+$("#sample").addEventListener("change", async e => {
+  S.sampleSel[S.step] = e.target.value; await ensureSamples(S.step); await preload(S.file);
+  drawFile(); drawRight(); refreshRender();
+});
+let rt;
+function refreshRenderSoon() { clearTimeout(rt); rt = setTimeout(refreshRender, 500); }
+async function refreshRender() {
+  if (!S.step) { S.render = null; drawInput(); return; }
+  const r = await api("/api/render", {name:S.step, lang:S.lang, sample:S.sampleSel[S.step], over:S.buf});
+  if (r.error) { S.renderErr = r; S.render = null; } else { S.render = r; S.renderErr = null; }
+  drawInput(); drawRun();
+}
+
+// ───────── right: input data ─────────
+$("#iTabs").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; S.iTab = b.dataset.v; seg("#iTabs", S.iTab); drawInput(); });
+function drawInput() {
+  const sel = $("#sample"), list = S.step ? S.samples[S.step] || [] : [];
+  sel.innerHTML = list.length ? list.map(s => `<option value="${esc(s.id)}"${s.id === S.sampleSel[S.step] ? " selected" : ""}>${esc(s.label)}</option>`).join("") : `<option>샘플 없음</option>`;
+  sel.disabled = !list.length;
+  const b = $("#iBody"), s = curSample();
+  if (!S.step) return b.innerHTML = `<div class="empty">실행할 단계가 없다.</div>`;
+  if (!list.length) return b.innerHTML = `<div class="empty">이 단계의 입력 데이터 샘플이 없다.<br><code>SUBJECT=calc2 python3 tools/prompt_lab/samples.py</code> 로 만든다.</div>`;
+  let h = s ? `<div class="note">출처: <code>${esc(s.source)}</code> · 과목 ${esc(s.subject)}</div>` : "";
+  if (S.renderErr) h += `<div class="note err">${esc(S.renderErr.error)}</div>`;
+  if (S.iTab === "final") {
+    if (S.render) h += `<div class="note">${S.render.chars.toLocaleString()}자 · ${S.lang === "ko" ? "한국어" : "English"} 템플릿${Object.keys(S.buf).length ? " (저장 안 된 편집 포함)" : ""} <button class="btn" id="copyP" style="margin-left:8px;padding:1px 8px">복사</button></div><pre class="out">${esc(S.render.prompt)}</pre>`;
+    b.innerHTML = h; const c = $("#copyP"); if (c) c.onclick = () => navigator.clipboard.writeText(S.render.prompt).then(() => toast("복사했다"));
+    return;
+  }
+  const fields = S.render ? S.render.fields : (S.renderErr && S.renderErr.fields) || [];
+  const sv = (S.render && S.render.subject_vars) || {};
+  h += `<div class="vars">`;
+  const ord = [...fields.filter(f => !(f in sv) || (s && f in s.vars)), ...fields.filter(f => f in sv && !(s && f in s.vars))];
+  for (const f of ord) {
+    const val = s && s.vars[f] != null ? String(s.vars[f]) : sv[f];
+    const auto = !(s && f in s.vars) && f in sv;
+    h += `<div class="vc" id="v-${esc(f)}"><div class="vh"><span class="k">{{${esc(f)}}}</span>${auto ? `<span class="badge">과목 설정</span>` : ""}<span class="len">${val == null ? `<span class="err">없음</span>` : val.length.toLocaleString() + "자"}</span><span class="sp" style="flex:1"></span><span class="len">펼치기</span></div><pre>${esc(val ?? "")}</pre></div>`;
+  }
+  const unused = s ? Object.keys(s.vars).filter(k => !fields.includes(k)) : [];
+  if (unused.length) h += `<div class="note">이 언어의 템플릿이 쓰지 않는 입력: ${unused.map(esc).join(", ")}</div>`;
+  b.innerHTML = h + `</div>`;
+}
+$("#iBody").addEventListener("click", e => { const vh = e.target.closest(".vh"); if (vh) vh.parentNode.classList.toggle("open"); });
+function showVar(v) {
+  if (S.iTab !== "vars") { S.iTab = "vars"; seg("#iTabs", "vars"); drawInput(); }
+  const el = document.getElementById("v-" + v); if (!el) return;
+  el.scrollIntoView({block:"nearest", behavior:"smooth"}); el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 1200);
+}
+
+// ───────── right: response ─────────
+$("#rTabs").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; S.rTab = b.dataset.v; seg("#rTabs", S.rTab); drawResp(); });
+$("#rView").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; S.rView = b.dataset.v; seg("#rView", S.rView); drawResp(); });
+function drawRight() { drawInput(); drawResp(); drawRun(); }
+function jsonHTML(o) {
+  const s = JSON.stringify(o, null, 2);
+  return esc(s).replace(/(&quot;(?:[^&]|&(?!quot;))*?&quot;)(\s*:)?|\b(true|false|null)\b|(-?\d+(?:\.\d+)?)/g, (m, str, colon, b, n) =>
+    str ? `<span class="${colon ? "k" : "s"}">${str}</span>${colon || ""}` : b ? `<span class="b">${b}</span>` : `<span class="n">${n}</span>`);
+}
+function outBody(json, text) {
+  if (S.rView === "json" && json != null) return `<pre class="out json">${jsonHTML(json)}</pre>`;
+  if (text != null) return `<pre class="out">${esc(text)}</pre>`;
+  if (json != null) return `<pre class="out json">${jsonHTML(json)}</pre>`;
+  return `<div class="empty">내용 없음</div>`;
+}
+async function drawResp() {
+  const b = $("#rBody");
+  if (!S.step) return b.innerHTML = `<div class="empty">왼쪽에서 단계를 고른다.</div>`;
+  if (S.rTab === "orig") {
+    const s = curSample();
+    if (!s) return b.innerHTML = `<div class="empty">샘플이 없다.</div>`;
+    return b.innerHTML = `<div class="meta"><span>그때 파이프라인이 받은 답변</span><span><code>${esc(s.source)}</code></span></div>` +
+      (s.original == null ? `<div class="empty">저장된 답변이 없다.</div>` : outBody(s.original, typeof s.original === "string" ? s.original : JSON.stringify(s.original, null, 2)));
+  }
+  if (S.rTab === "hist") {
+    const list = await api("/api/runs?name=" + encodeURIComponent(S.step));
+    if (!list.length) return b.innerHTML = `<div class="empty">아직 실행 기록이 없다.</div>`;
+    const lastId = S.last[S.step] && S.last[S.step].id;
+    b.innerHTML = `<div class="hist">` + list.map(r => `<div class="h${r.id === lastId ? " on" : ""}" data-id="${esc(r.id)}"><span>${esc(r.at.replace("T", " "))}</span><span>${esc(r.lang)}</span><span>${esc(r.model)}</span><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(r.sample || "")}${r.error ? ` <span class="badge w">오류</span>` : ""}</span><span>${r.cost != null ? "$" + r.cost.toFixed(3) : ""}</span></div>`).join("") + `</div>`;
+    return;
+  }
+  if (S.running[S.step]) return b.innerHTML = `<div class="empty">실행 중… ${Math.round((Date.now() - S.running[S.step].t) / 1000)}초 (${esc(S.running[S.step].lang)}, ${esc(S.running[S.step].model)})</div>`;
+  const r = S.last[S.step];
+  if (!r) return b.innerHTML = `<div class="empty">아직 실행하지 않았다. 위의 <b>실행</b>(⌘/Ctrl+Enter)을 누르면 지금 편집 중인 템플릿과 선택한 입력 데이터로 claude CLI를 부른다.<br><br>그때의 답변은 <b>원래 답변</b> 탭에 있다.</div>`;
+  const meta = `<div class="meta"><span><b>${esc(r.at.replace("T", " "))}</b></span><span>${esc(r.lang)} · ${esc(r.model)}</span><span>${(r.secs || 0).toFixed(0)}초</span><span>${r.cost != null ? "$" + r.cost.toFixed(3) : ""}</span><span>${esc(r.sample || "")}</span>${r.edited && r.edited.length ? `<span class="badge w" title="${esc(r.edited.join(", "))}">저장 안 된 편집으로 실행</span>` : ""}</div>`;
+  b.innerHTML = meta + (r.error ? `<pre class="out err">${esc(r.error)}</pre>` : outBody(r.json, r.text));
+}
+$("#rBody").addEventListener("click", async e => {
+  const h = e.target.closest(".hist .h"); if (!h) return;
+  S.last[S.step] = await api(`/api/run?name=${encodeURIComponent(S.step)}&id=${encodeURIComponent(h.dataset.id)}`);
+  S.rTab = "now"; seg("#rTabs", "now"); drawResp();
+});
+
+// ───────── run ─────────
+function drawRun() {
+  const btn = $("#run"), st = S.step && stepInfo(S.step);
+  $("#runTarget").innerHTML = st ? `실행: <b>${esc(st.title)}</b> · ${S.lang === "ko" ? "한국어" : "English"}` : "";
+  const busy = S.step && S.running[S.step];
+  btn.disabled = !S.step || !S.render || !!busy;
+  btn.innerHTML = busy ? `<span class="spin"></span>실행 중` : "실행";
+}
+async function run() {
+  const step = S.step; if (!step || !S.render || S.running[step]) return;
+  const model = $("#model").value, lang = S.lang;
+  S.running[step] = {t:Date.now(), lang, model};
+  S.rTab = "now"; seg("#rTabs", "now"); drawRun(); drawResp();
+  const tick = setInterval(() => { if (S.step === step && S.rTab === "now") drawResp(); }, 1000);
+  const r = await api("/api/exec", {name:step, lang, sample:S.sampleSel[step], over:S.buf, model});
+  clearInterval(tick); delete S.running[step];
+  if (r.error && !r.id) r.at = new Date().toISOString().slice(0, 19), r.lang = lang, r.model = model;
+  S.last[step] = r;
+  if (S.step === step) { drawRun(); drawResp(); }
+  toast(r.error ? "실행 오류" : `완료 · $${(r.cost || 0).toFixed(3)}`);
+}
+$("#run").addEventListener("click", run);
+
+// ───────── split ─────────
+$("#split").addEventListener("mousedown", e => {
+  const R = $("#right").getBoundingClientRect();
+  const mv = ev => { const p = Math.min(85, Math.max(15, (ev.clientY - R.top) / R.height * 100)); document.documentElement.style.setProperty("--split", p + "%"); };
+  const up = () => { removeEventListener("mousemove", mv); removeEventListener("mouseup", up); };
+  addEventListener("mousemove", mv); addEventListener("mouseup", up);
+});
+
+(async () => {
+  S.cat = await api("/api/catalog");
+  $("#model").innerHTML = S.cat.models.map(m => `<option>${m}</option>`).join("");
+  const h = decodeURIComponent(location.hash.slice(1));
+  await open(h && (S.cat.steps.some(s => s.name === h) || S.cat.blocks.includes(h)) ? h : S.cat.steps[0].name);
+  addEventListener("hashchange", () => { const n = decodeURIComponent(location.hash.slice(1)); if (n && n !== S.file) open(n); });
+})();
+</script>
+</body>
+</html>
