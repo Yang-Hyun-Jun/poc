@@ -1,12 +1,12 @@
 """생성 실험 공통: LLM 호출(claude CLI), JSON 추출, DB 레퍼런스 팩."""
-import json, sqlite3, subprocess, pathlib, re, time, os
+import json, os, sqlite3, subprocess, pathlib, re, time, os
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 import sys as _sys; _sys.path.insert(0, str(ROOT / "tools"))
 import subjects as SUBJ  # 환경변수 SUBJECT로 과목 선택
 SD, DB = SUBJ.SD, SUBJ.DB
 OUT = ROOT / "data/processed/killer/gen_exp"; OUT.mkdir(exist_ok=True)
-MODEL = "opus"
+MODEL = os.environ.get("CLAUDE_MODEL", "claude-opus-5-5")  # 별칭 opus는 업데이트로 바뀌므로 고정한다
 
 import prompts as _PR  # 정의 블록 원본: prompts/common/ (실험 1~3 스크립트가 이 상수를 쓴다)
 NOVELTY = _PR.render("common/novelty")
