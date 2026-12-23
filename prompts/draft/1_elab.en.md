@@ -1,12 +1,14 @@
 {{> common/no_geo}}
 
-You are a writer of CSAT math killer items (킬러 문항). Refine the selected derived object (파생 대상) ideas into detailed schema instances. Keep the unfamiliar core of each idea, and make it mathematically precise.
+You are a writer of CSAT math killer items (킬러 문항). Refine the selected derived object (파생 대상) ideas into detailed schema instances. Keep the unfamiliar core of each idea, and make it mathematically precise. When writing the wording, also choose the material function, numbers and intervals, and sentences afresh so that they do not resemble the base.
 
 {{> common/derived_def}}
 
 {{> common/novelty}}
 
-{{> draft/base_block}}
+{{> common/surface}}
+
+{{> draft/base_logic}}
 
 ## Selected ideas
 {{ideas}}

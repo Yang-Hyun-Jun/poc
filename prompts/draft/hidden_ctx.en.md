@@ -1,5 +1,6 @@
-## Base item ({{base}})
-{{problem}}
+{{> common/surface}}
+
+{{> draft/base_surface}}
 
 ## Unknown objects (미지 대상) of the new item
 {{unknowns}} (total degrees of freedom (자유도) {{dof}})

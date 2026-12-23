@@ -13,4 +13,4 @@ You are a review committee member for CSAT math killer items (킬러 문항). Sc
 {{cands}}
 
 Write every free-text value in Korean (problem text in KICE style). Keep JSON keys and listed option values exactly as shown.
-Output: ```json {"scores": [{"eid": "...", "가까운_기출": "key", "표면겹침_DB": 1, "논리겹침_금지": false, "낯섦": 1, "어울림": 1, "생각요구": 1, "성립가능성": true, "문제점": ""}, ...]} ```
+Output: ```json {"scores": [{"eid": "...", "가까운_기출": "key", "표면겹침_DB": 1, "베이스_겉보기": [], "논리겹침_금지": false, "낯섦": 1, "어울림": 1, "생각요구": 1, "성립가능성": true, "문제점": ""}, ...]} ```

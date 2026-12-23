@@ -29,6 +29,8 @@ def derived_vars(bp):
     return dict(base=bp["base"], problem=bp["problem"], schema=bp["schema"],
                 base_derived=fmt_items(bp["base_derived"], ("원문", "해석된꼴", "요약")),
                 linked_derived=fmt_items(bp["linked_derived"], ("원문", "해석된꼴", "요약")),
+                base_logic=fmt_items(bp["base_derived"], ("라벨", "요약", "성질")),  # 겉보기(원문·식) 없이 논리만: draft/base_logic
+                linked_logic=fmt_items(bp["linked_derived"], ("라벨", "요약", "성질")),
                 all_derived=ref_list("파생 대상"))
 
 
@@ -124,7 +126,7 @@ class Pool:
             V = hidden_vars(base_pack(combo["base"]), combo)
             sc = {x["eid"]: x for x in s.ask("draft/3_eval", **V, cands=J([strip(c) for c in cands]))["scores"]}
             for c in cands: c["score"] = sc.get(c["hid"])
-            good = lambda c: c["score"] and c["score"]["성립가능성"] and not c["score"]["논리겹침_금지"]
+            good = lambda c: c["score"] and c["score"]["성립가능성"] and not c["score"]["논리겹침_금지"] and not c["score"].get("베이스_겉보기")
             val = lambda c: c["score"]["낯섦"] + c["score"]["어울림"] + c["score"]["생각요구"] - c["score"]["표면겹침_DB"]
             return combo["cid"], {"all": cands, "top": sorted([c for c in cands if good(c)], key=lambda c: -val(c))[:s.a.N]}
         with cf.ThreadPoolExecutor(min(6, len(combos))) as ex:

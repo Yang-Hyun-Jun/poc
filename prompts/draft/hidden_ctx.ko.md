@@ -1,5 +1,6 @@
-## 베이스 문항 ({{base}})
-{{problem}}
+{{> common/surface}}
+
+{{> draft/base_surface}}
 
 ## 새 문항의 미지 대상
 {{unknowns}} (자유도 합 {{dof}})
